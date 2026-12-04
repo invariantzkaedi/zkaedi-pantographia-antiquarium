@@ -1,4 +1,4 @@
-name: PANTOGRAPHIA & ANTIQUARIUM Independent Verification
+name: PANTOGRAPHIA v5.0 & ANTIQUARIUM Verification, Sigstore & Pages
 
 on:
   push:
@@ -8,6 +8,16 @@ on:
     branches:
       - main
   workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+  attestations: write
+  pages: write
+
+concurrency:
+  group: pages-and-verify
+  cancel-in-progress: false
 
 jobs:
   verify-all-releases:
@@ -21,12 +31,12 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Set up Node.js 22 (Ed25519, WebGL JS checks, HTTP/2 gRPC)
+      - name: Set up Node.js 22 (Ed25519, WebGL JS checks, HTTP/2 gRPC, Edge Worker)
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Verify PANTOGRAPHIA v4.6.0 (-O -B, Ed25519, SHA256SUMS, Ledger)
+      - name: Verify PANTOGRAPHIA v5.0 (-O -B, Ed25519, SHA256SUMS, Ledger, 64D, 12/12)
         run: python -O -B pantographia/PANTOGRAPHIA_INDEPENDENT_VERIFIER.py
 
       - name: Verify PANTOGRAPHIA MCP server stdio & negative controls (-O -B)
@@ -43,8 +53,49 @@ jobs:
           go build -o /tmp/sdk_go_ci pantographia/sdks/pantographia_sdk.go
           python -c "import json,subprocess; r=json.loads(subprocess.check_output(['/tmp/sdk_rs_ci','--diff','pantographia/sdks/wasm_vectors_1024.json'],text=True)); g=json.loads(subprocess.check_output(['/tmp/sdk_go_ci','--diff','pantographia/sdks/wasm_vectors_1024.json'],text=True)); assert len(r)==1024 and r==g, f'mismatch len={len(r)}'; print('CI_RUST_GO_1024_PARITY_OK')"
 
+      - name: Verify Cloudflare Edge Worker & Stripe/x402/BTC Payment Rails
+        run: node antiquarium/edge_deploy/test_edge_and_payments.mjs
+
       - name: Verify preserved CARTOGRAPHIA baseline
         run: python chartographia/CARTOGRAPHER_INDEPENDENT_VERIFIER.py
 
-      - name: Verify ANTIQUARIUM GENESIS (-O -B, Ed25519, Provenance, Commerce)
+      - name: Verify ANTIQUARIUM GENESIS (-O -B, Ed25519, Provenance, Commerce, Unlocks)
         run: python -O -B antiquarium/ANTIQUARIUM_INDEPENDENT_VERIFIER.py
+
+      - name: Attest Build Provenance via Sigstore OIDC
+        if: github.event_name != 'pull_request'
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            pantographia/PANTOGRAPHIA_RELEASE_MANIFEST.json
+            pantographia/PANTOGRAPHIA_RELEASE_SIGNATURE.json
+            pantographia/SHA256SUMS
+            antiquarium/ANTIQUARIUM_RELEASE_MANIFEST.json
+            antiquarium/ANTIQUARIUM_RELEASE_SIGNATURE.json
+            antiquarium/SHA256SUMS
+
+      - name: Stage static GitHub Pages bundle
+        if: github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p _site
+          cp site/index.html _site/index.html
+          cp pantographia/PANTOGRAPHIA_OBSERVATORY.html _site/PANTOGRAPHIA_OBSERVATORY.html
+          cp antiquarium/AURORA_DIVINITY_STUDIO.html _site/AURORA_DIVINITY_STUDIO.html
+
+      - name: Upload GitHub Pages artifact
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+  deploy-pages:
+    needs: verify-all-releases
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy Studios to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

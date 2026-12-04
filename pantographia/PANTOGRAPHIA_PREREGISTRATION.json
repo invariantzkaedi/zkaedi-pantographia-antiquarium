@@ -55,7 +55,7 @@
       "size_bytes": 9549
     }
   ],
-  "generated_at": "2026-12-04T12:31:33Z",
+  "generated_at": "2026-12-04T14:30:19Z",
   "preregistered_thresholds": {
     "campaign_limits": {
       "global_rpm": 30,
@@ -104,7 +104,7 @@
     }
   },
   "runtime_inventory": {
-    "captured_at": "2026-12-04T12:31:33Z",
+    "captured_at": "2026-12-04T14:30:18Z",
     "cpu_count": 16,
     "machine": "AMD64",
     "platform": "Windows-11-10.0.26300-SP0",

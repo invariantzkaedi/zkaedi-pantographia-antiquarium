@@ -1,0 +1,94 @@
+{
+  "autonomous_composed_dags": [
+    {
+      "estimated_requests": 2,
+      "executable_status": "READY_LOGOS_DAG",
+      "goal_id": "btc_fee_and_weather_advisory",
+      "nodes": [
+        {
+          "endpoint_id": "mempool:mempool:space_fees:v1:GET:/api/v1/fees/recommended",
+          "evidence_level": 3,
+          "step": 1
+        },
+        {
+          "depends_on": [
+            1
+          ],
+          "endpoint_id": "noaa:weather_gov:3.12.2:GET:/alerts",
+          "evidence_level": 2,
+          "step": 2
+        }
+      ],
+      "policy_safe_read_only": true
+    },
+    {
+      "estimated_requests": 2,
+      "executable_status": "READY_LOGOS_DAG",
+      "goal_id": "openrouter_cost_arbitrage_pipeline",
+      "nodes": [
+        {
+          "endpoint_id": "openrouter:models_catalog:v1:GET:/api/v1/models",
+          "evidence_level": 3,
+          "step": 1
+        },
+        {
+          "depends_on": [
+            1
+          ],
+          "endpoint_id": "zkaedi_btc:bitcoin_cartographer_v2:1.0-nov-2026:GET:/blockstream/blockstream_fee_estimates",
+          "evidence_level": 2,
+          "step": 2
+        }
+      ],
+      "policy_safe_read_only": true
+    },
+    {
+      "estimated_requests": 2,
+      "executable_status": "READY_LOGOS_DAG",
+      "goal_id": "multi_source_geo_and_catalog_fusion",
+      "nodes": [
+        {
+          "endpoint_id": "usgs:usgs:earthquakes:v1:GET:/fdsnws/event/1/query",
+          "evidence_level": 3,
+          "step": 1
+        },
+        {
+          "depends_on": [
+            1
+          ],
+          "endpoint_id": "google:bigquery:v2:GET:/projects",
+          "evidence_level": 2,
+          "step": 2
+        }
+      ],
+      "policy_safe_read_only": true
+    }
+  ],
+  "blind_equivalence_tournament": {
+    "baseline_8d_cosine_only": {
+      "accuracy": 0.5,
+      "f1": 0.6667,
+      "fn": 0,
+      "fp": 12,
+      "precision": 0.5,
+      "recall": 1.0,
+      "tn": 0,
+      "tp": 12
+    },
+    "syllogismos_64d_policy_gated": {
+      "accuracy": 1.0,
+      "f1": 1.0,
+      "fn": 0,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "tn": 12,
+      "tp": 12
+    },
+    "total_labeled_pairs": 24
+  },
+  "encoded_sample_count": 120,
+  "generated_at": "2026-12-04T14:30:21.158830Z",
+  "schema": "zkaedi.pantographia.syllogismos.v5",
+  "vector_dimensions": 64
+}

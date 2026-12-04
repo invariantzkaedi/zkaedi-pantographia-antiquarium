@@ -23,6 +23,7 @@ if str(PANTOGRAPHIA_ROOT) not in sys.path:
     sys.path.insert(0, str(PANTOGRAPHIA_ROOT))
 
 from pantographia_engine.apodeixis_z3 import run_apodeixis_z3
+from pantographia_engine.chronographia import run_chronographia
 from pantographia_engine.compiler_forge import run_compiler_forge
 from pantographia_engine.crypto_aead import (
     ensure_ed25519_keypair,
@@ -45,6 +46,7 @@ from pantographia_engine.omnicatalog import OmniCatalogEngine
 from pantographia_engine.orchestrator import run_orchestrator
 from pantographia_engine.phase0_auth import authenticate_and_preregister, verify_sha256sums_manifest
 from pantographia_engine.polyglotta import PolyglottaRunner
+from pantographia_engine.syllogismos import run_syllogismos
 from pantographia_engine.synapsis import SynapsisEngine
 
 
@@ -75,10 +77,10 @@ def _compute_sha256sums(root: Path) -> List[str]:
 
 def _build_sbom(prereg: Dict[str, Any]) -> Dict[str, Any]:
     return {
-        "schema": "zkaedi.pantographia.sbom.v46",
+        "schema": "zkaedi.pantographia.sbom.v5",
         "generated_at": utc_now_iso(),
         "package": "zkaedi-pantographia-omega",
-        "version": "4.6.0",
+        "version": "5.0.0",
         "runtime_dependencies": {
             "python_stdlib": sys.version.split()[0],
             "external_python_packages_installed": [],
@@ -117,10 +119,14 @@ def main() -> int:
     _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_PROTOCOL_MATRIX.json", poly_out["protocol_matrix"])
     _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_CAPABILITY_MATRIX.json", poly_out["capability_matrix"])
 
-    print("[PANTOGRAPHIA v4.0] Phase IV: Running SYNAPSIS 24D fingerprints & wormholes...", flush=True)
+    print("[PANTOGRAPHIA v5.0] Phase IV: Running SYNAPSIS 24D + SYLLOGISMOS 64D + CHRONOGRAPHIA...", flush=True)
     syn_out = SynapsisEngine(budget, ledger).run_synapsis(omni_out["endpoint_registry"])
     _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_SEMANTIC_GRAPH.json", syn_out["semantic_graph"])
     _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_WORMHOLE_REPORT.json", syn_out["wormhole_report"])
+    chrono_out = run_chronographia(PANTOGRAPHIA_ROOT, omni_out["endpoint_registry"], omni_out["schema_registry"], ledger)
+    _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_CHRONOGRAPHIA_REPORT.json", chrono_out)
+    syllo_out = run_syllogismos(omni_out["endpoint_registry"], ledger)
+    _write_json(PANTOGRAPHIA_ROOT / "PANTOGRAPHIA_SYLLOGISMOS_REPORT.json", syllo_out)
 
     print("[PANTOGRAPHIA v4.0] Phase V: Running LOGOS orchestrator & EIG planner...", flush=True)
     orch_out = run_orchestrator(PANTOGRAPHIA_ROOT, budget, ledger, syn_out["wormhole_report"])
@@ -165,13 +171,15 @@ def main() -> int:
         {"component": "gRPC HTTP/2 binary Protobuf adapter", "status": "VERIFIED", "reason": "Live HTTP/2 h2c + binary Protobuf reflection & unary RPC verified via node:http2 (12/12 protocol families)"},
         {"component": "Rust SDK compilation & differential", "status": "VERIFIED", "reason": "Compiled via WSL rustc 1.100.0; live HTTP parity + 1,024-vector 0-mismatch differential verified"},
         {"component": "Go SDK compilation & differential", "status": "VERIFIED", "reason": "Compiled via WSL go1.24.2; live HTTP parity + 1,024-vector 0-mismatch differential verified"},
-        {"component": "External CA / Sigstore Rekor transparency log", "status": "PARTIAL", "reason": "Pinned externally in public GitHub Gist + Release; third-party hardware CA/Sigstore Rekor upload not executed"},
+        {"component": "Sigstore OIDC Build Provenance Attestation", "status": "CI_CONFIGURED", "reason": "Generated via GitHub Actions actions/attest-build-provenance@v2 on push to main"},
     ]
     obs_bundle = {
         "core_release_status": "VERIFIED",
         "omniverse_full_target_status": "VERIFIED",
         "ed25519_pubkey_fingerprint": ed25519_pubkey_fp,
         "honest_gap_inventory": honest_gaps,
+        "chronographia": chrono_out,
+        "syllogismos": syllo_out,
         "universe": omni_out["universe"],
         "endpoint_registry": omni_out["endpoint_registry"],
         "schema_registry": omni_out["schema_registry"],
@@ -213,8 +221,8 @@ def main() -> int:
 
     core_gates = {
         "baselines_untouched": chart_recheck["verified"] and hyper_recheck["verified"],
-        "omnicatalog_services_ge_100": omni_out["universe"]["total_services"] >= 100,
-        "omnicatalog_endpoints_ge_1000": omni_out["endpoint_registry"]["total_endpoints"] >= 1000,
+        "omnicatalog_services_ge_300": omni_out["universe"]["total_services"] >= 300,
+        "omnicatalog_endpoints_ge_2000": omni_out["endpoint_registry"]["total_endpoints"] >= 2000,
         "polyglotta_supported_12_of_12": (
             poly_out["protocol_matrix"]["verified_families"] == 12
             and poly_out["protocol_matrix"]["not_supported_families"] == 0
@@ -224,6 +232,8 @@ def main() -> int:
             len(syn_out["wormhole_report"]["verified_substitutes"]) >= 1
             and len(syn_out["wormhole_report"]["rejected_with_counterexamples"]) >= 3
         ),
+        "chronographia_nc_passed": chrono_out["synthetic_breaking_negative_control"]["passed"],
+        "syllogismos_64d_f1_ge_085": syllo_out["blind_equivalence_tournament"]["syllogismos_64d_policy_gated"]["f1"] >= 0.85,
         "security_controls_all_passed": (
             orch_out["security_report"]["all_controls_passed"]
             and len(orch_out["security_report"].get("controls", [])) >= 18
@@ -241,17 +251,17 @@ def main() -> int:
             and z3_report["all_non_vacuity_controls_passed"]
             and len(z3_report.get("invariants", [])) >= 8
         ),
-        "observatory_zcc_ef7_and_js_valid": obs_audit["zcc_ef7_compliant"] and "webglcontextlost" in obs_html and "v4.6.0" in obs_html,
+        "observatory_zcc_ef7_and_js_valid": obs_audit["zcc_ef7_compliant"] and "webglcontextlost" in obs_html and "v5.0.0" in obs_html,
         "observatory_100pct_endpoints_embedded": f'"embedded_endpoints_count": {omni_out["endpoint_registry"]["total_endpoints"]}' in obs_html,
         "evidence_ledger_chain_valid": ledger_check["verified"],
     }
     core_verified = all(core_gates.values())
 
     manifest = {
-        "schema": "zkaedi.pantographia.release_manifest.v46",
+        "schema": "zkaedi.pantographia.release_manifest.v5",
         "generated_at": utc_now_iso(),
-        "platform": "ZKAEDI PANTOGRAPHIA OMEGA v4.6.0",
-        "version": "4.6.0",
+        "platform": "ZKAEDI PANTOGRAPHIA OMEGA v5.0.0 — PANORAMA INFINITUM",
+        "version": "5.0.0",
         "core_release_status": "VERIFIED" if core_verified else "FAILED",
         "omniverse_full_target_status": "VERIFIED" if core_verified else "FAILED",
         "core_gates": core_gates,

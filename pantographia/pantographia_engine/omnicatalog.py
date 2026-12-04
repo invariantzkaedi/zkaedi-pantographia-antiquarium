@@ -306,8 +306,8 @@ class OmniCatalogEngine:
         guru_list, gl_meta = self._fetch_json_cached("https://api.apis.guru/v2/list.json", depth=0, phase="discovery")
         fetch_observations.append({"target": "apis_guru_list", **gl_meta})
         if isinstance(guru_list, dict):
-            # Take up to 85 diverse preferred APIs deterministically
-            selected_keys = sorted(guru_list.keys())[:85]
+            # Take up to 220 diverse preferred APIs deterministically
+            selected_keys = sorted(guru_list.keys())[:220]
             spec_candidates = 0
             for k in selected_keys:
                 entry = guru_list[k]
@@ -337,8 +337,8 @@ class OmniCatalogEngine:
                     "catalog_sha256": gl_meta.get("sha256"),
                     "evidence_level": int(EvidenceLevel.E2_DOCUMENTED if swagger_url else EvidenceLevel.E1_OBSERVED),
                 }
-                # Queue up to 20 real OpenAPI JSON specs hosted on api.apis.guru
-                if spec_candidates < 20 and isinstance(swagger_url, str) and swagger_url.startswith("https://api.apis.guru/"):
+                # Queue up to 40 real OpenAPI JSON specs hosted on api.apis.guru
+                if spec_candidates < 40 and isinstance(swagger_url, str) and swagger_url.startswith("https://api.apis.guru/"):
                     spec_queue.append((swagger_url, 1, "openapi", {"service": k, "provider": k.split(":")[0], "version": pref}))
                     spec_candidates += 1
 
@@ -352,6 +352,8 @@ class OmniCatalogEngine:
                 "oauth2", "discovery", "dns", "books", "translate",
                 "calendar", "drive", "gmail", "sheets", "docs",
                 "youtube", "blogger", "storage", "pubsub", "bigquery",
+                "cloudresourcemanager", "iam", "kms", "secretmanager",
+                "tasks", "slides", "forms", "people", "fitness", "classroom",
             }
             g_spec_count = 0
             for idx_g, it in enumerate(preferred_items):
@@ -359,8 +361,8 @@ class OmniCatalogEngine:
                 ver = str(it.get("version", "v1"))
                 svc_id = f"google:{name}"
                 durl = str(it.get("discoveryRestUrl") or "")
-                want_deep = (name in deep_google_targets and durl.startswith("https://") and g_spec_count < 15)
-                if idx_g < 40 or want_deep:
+                want_deep = (name in deep_google_targets and durl.startswith("https://") and g_spec_count < 25)
+                if idx_g < 140 or want_deep:
                     services[svc_id] = {
                         "service_id": svc_id,
                         "provider": "google",

@@ -151,8 +151,8 @@
       "D_differential_agreement": 1.0,
       "E_evidence_strength": 0.88,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 1.0,
-      "W_composite": 0.88,
+      "S_similarity": 0.999999,
+      "W_composite": 0.879999,
       "counterexample": null,
       "policy_reasons": [],
       "source": "lab_primary:items:v1:GET:/v1/items",
@@ -163,8 +163,8 @@
       "D_differential_agreement": 0.2,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.946088,
-      "W_composite": 0.132452,
+      "S_similarity": 0.946112,
+      "W_composite": 0.132456,
       "counterexample": {
         "only_a": [
           "name",
@@ -185,7 +185,7 @@
       "D_differential_agreement": 0.0,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 0.0,
-      "S_similarity": 0.825283,
+      "S_similarity": 0.825282,
       "W_composite": 0.0,
       "counterexample": {
         "a_method": "GET",
@@ -203,8 +203,8 @@
       "D_differential_agreement": 0.1,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.999991,
-      "W_composite": 0.069999,
+      "S_similarity": 1.0,
+      "W_composite": 0.07,
       "counterexample": {
         "a_amount": 1.25,
         "a_unit": "USD",
@@ -960,7 +960,7 @@
       "verified_substitute": false
     }
   ],
-  "generated_at": "2026-12-04T12:31:35.223771Z",
+  "generated_at": "2026-12-04T14:30:21.110086Z",
   "node_count": 126,
   "nodes": [
     {
@@ -4930,7 +4930,7 @@
       "observed_dims": 22,
       "provider": "lab_primary",
       "vector_24d": [
-        0.001167,
+        0.019129,
         0.8,
         0.1,
         0.2,
@@ -4963,7 +4963,7 @@
       "observed_dims": 22,
       "provider": "lab_secondary",
       "vector_24d": [
-        0.0008359999999999999,
+        0.015317,
         0.8,
         0.1,
         0.2,
@@ -4996,7 +4996,7 @@
       "observed_dims": 22,
       "provider": "lab_v2",
       "vector_24d": [
-        0.01713,
+        0.014652,
         0.8,
         0.1,
         0.2,
@@ -5029,7 +5029,7 @@
       "observed_dims": 22,
       "provider": "lab_secondary",
       "vector_24d": [
-        0.000905,
+        0.011963,
         0.8,
         0.4,
         0.2,
@@ -5062,7 +5062,7 @@
       "observed_dims": 22,
       "provider": "lab_primary",
       "vector_24d": [
-        0.000877,
+        0.000998,
         0.8,
         0.1,
         0.2,
@@ -5095,7 +5095,7 @@
       "observed_dims": 22,
       "provider": "lab_primary",
       "vector_24d": [
-        0.012109,
+        0.000753,
         0.8,
         0.1,
         0.2,

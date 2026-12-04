@@ -1,0 +1,380 @@
+{
+  "generated_at": "2026-12-04T14:31:05.613790Z",
+  "museum_cc0_artifacts": [
+    {
+      "artifact_id": "artic_594",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "Second Intermediate Period, Dynasty 15 (about 1650\u20131550 BCE)",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold and green jasper",
+      "origin": "Egypt",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/594",
+      "title": "Ring with a Scarab Bezel"
+    },
+    {
+      "artifact_id": "artic_845",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "3rd century",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/845",
+      "title": "Fragment of a Necklace"
+    },
+    {
+      "artifact_id": "artic_807",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "2nd-3rd century",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold, garnet, and emerald",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/807",
+      "title": "Necklace with Pendant"
+    },
+    {
+      "artifact_id": "artic_5704",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "239 (late July-December), issued by Gordian III",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Rome",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/5704",
+      "title": "Aureus (Coin) Portraying Emperor Gordian III"
+    },
+    {
+      "artifact_id": "artic_5616",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "69 (January-April), issued by Otho",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Rome",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/5616",
+      "title": "Aureus (Coin) Portraying Emperor Otho"
+    },
+    {
+      "artifact_id": "artic_182871",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "120-123, issued by Hadrian",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/182871",
+      "title": "Aureus (Coin) Portraying Emperor Hadrian"
+    },
+    {
+      "artifact_id": "artic_10006",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "138",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/10006",
+      "title": "Aureus (Coin) Portraying Emperor Antoninus Pius"
+    }
+  ],
+  "museum_ingestion_sources": [
+    {
+      "cc0_count": 7,
+      "connected_peer_ip": "2606:4700:10::6814:2852",
+      "http_status": 200,
+      "source": "Art Institute of Chicago Public API",
+      "url": "https://api.artic.edu/api/v1/artworks/search?q=ancient+gold&limit=8&fields=id,title,date_display,artist_display,is_public_domain,place_of_origin,medium_display,api_link"
+    },
+    {
+      "cc0_count": 0,
+      "connected_peer_ip": "45.60.77.20",
+      "http_status": 410,
+      "source": "Metropolitan Museum of Art Open Access API",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/search?isPublicDomain=true&q=astrolabe"
+    }
+  ],
+  "policy_statement": "All museum items ingested are strictly filtered to CC0 1.0 Public Domain. All generated SVGs and celestial charts are explicitly marked LOCAL_COMPUTATIONAL_SYNTHESIS and are never marketed as authentic historical artifacts.",
+  "schema": "zkaedi.antiquarium.license_provenance.v1",
+  "synthesized_relics": [
+    {
+      "category": "MATHEMATICAL_RELIC",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_phyllotaxis_phi.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_phyllotaxis_phi",
+      "sha256": "51e65add9cc26de6664920d2f6bb6f6544a724894399968b03235d2f4e7b2bd2",
+      "title": "Golden-Ratio Phyllotaxis Medallion"
+    },
+    {
+      "category": "MATHEMATICAL_RELIC",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_metatron_lattice.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_metatron_lattice",
+      "sha256": "febbe2cd5fe8b232a6625812071924f76ee9ab3cdbb23737d8aa45d576aa4525",
+      "title": "Metatron Rose-Gold Sacred Lattice"
+    },
+    {
+      "category": "ANIMATED_SVG",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_animated_astrolabe.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_animated_astrolabe",
+      "sha256": "b10f955011f2db2eaae1736494d80681a7dc29d336c71e6fa3c279b7e30624f2",
+      "title": "Obsidian Orbital Astrolabe (Animated SVG)"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 43.74,
+          "heliocentric_lon_deg": 226.002,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 21.05,
+          "heliocentric_lon_deg": 347.083,
+          "zodiac_sign": "Aries"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 44.76,
+          "heliocentric_lon_deg": 224.756,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 329.84,
+          "heliocentric_lon_deg": 286.027,
+          "zodiac_sign": "Aquarius"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 219.71,
+          "heliocentric_lon_deg": 220.647,
+          "zodiac_sign": "Scorpio"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 355.95,
+          "heliocentric_lon_deg": 351.454,
+          "zodiac_sign": "Pisces"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_alexandria_331bce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_alexandria_331bce",
+      "sha256": "9bc0cf0a4672442a67896d5e01fc83a377dab40094a4205dbc7f9a1baa068a93",
+      "title": "Keplerian Celestial Map \u2014 Alexandria 331 BCE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 75.14,
+          "heliocentric_lon_deg": 52.332,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 125.91,
+          "heliocentric_lon_deg": 228.946,
+          "zodiac_sign": "Leo"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 81.96,
+          "heliocentric_lon_deg": 261.96,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 200.94,
+          "heliocentric_lon_deg": 237.013,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 46.62,
+          "heliocentric_lon_deg": 39.843,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 304.44,
+          "heliocentric_lon_deg": 300.508,
+          "zodiac_sign": "Aquarius"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_antikythera_100bce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_antikythera_100bce",
+      "sha256": "3b68cd3525151053f132665cdfac3b2c099243b881f9706914b1249d0fa3eb85",
+      "title": "Keplerian Celestial Map \u2014 Antikythera 100 BCE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 56.41,
+          "heliocentric_lon_deg": 337.877,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 97.63,
+          "heliocentric_lon_deg": 125.818,
+          "zodiac_sign": "Cancer"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 78.1,
+          "heliocentric_lon_deg": 258.102,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 88.79,
+          "heliocentric_lon_deg": 95.597,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 208.16,
+          "heliocentric_lon_deg": 216.382,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 229.85,
+          "heliocentric_lon_deg": 232.635,
+          "zodiac_sign": "Scorpio"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_copernicus_1543ce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_copernicus_1543ce",
+      "sha256": "7be582dc090ab8b0b75e83ed38befc7c63a2d90bc8bda06af23667c4760931a6",
+      "title": "Keplerian Celestial Map \u2014 Copernicus 1543 CE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 236.77,
+          "heliocentric_lon_deg": 198.174,
+          "zodiac_sign": "Scorpio"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 209.68,
+          "heliocentric_lon_deg": 96.89,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 251.97,
+          "heliocentric_lon_deg": 71.967,
+          "zodiac_sign": "Sagittarius"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 152.81,
+          "heliocentric_lon_deg": 116.065,
+          "zodiac_sign": "Virgo"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 146.57,
+          "heliocentric_lon_deg": 136.289,
+          "zodiac_sign": "Leo"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 7.67,
+          "heliocentric_lon_deg": 13.079,
+          "zodiac_sign": "Aries"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_modern_2026ce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_modern_2026ce",
+      "sha256": "d77f763c99e882eaafec09282f71acf3d7046fa54718ce2e43162a561100b9a7",
+      "title": "Keplerian Celestial Map \u2014 Modern Epoch 2026 CE"
+    },
+    {
+      "category": "FRACTAL_ARCHITECTURE",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/fractal_sacred_ziggurat.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "fractal_sacred_ziggurat",
+      "sha256": "245be381d86d81c9372b4ff759bae94e50f20a0df1d6fbf40b8e20d7a3c0c440",
+      "title": "Recursive Sierpinski Ziggurat Elevation"
+    }
+  ]
+}

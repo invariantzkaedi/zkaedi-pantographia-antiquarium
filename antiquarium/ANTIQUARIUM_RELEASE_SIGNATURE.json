@@ -2,14 +2,14 @@
   "algorithm": "Ed25519",
   "pubkey_file": "ANTIQUARIUM_RELEASE_PUBKEY.pem",
   "schema": "zkaedi.antiquarium.ed25519_signature.v1",
-  "signature_b64": "GvnATq5WyoYniEF8xCExCE1Z5TQ1Eh+WJZGBrYrVUJ6/ak8N4VS92hBzNkT2FrHKKGNM8LKR+XuDMa95pMKOBQ==",
-  "signed_at": "2026-12-04T12:31:58.399306Z",
+  "signature_b64": "G38J3s8vruG9DbggK9clbyjQ1xEDnRq6CDgsc/bDbGE5C5T0q30Mx30qoXIfsK8V/FzDbRA9HKD+DNX1mKU4Ag==",
+  "signed_at": "2026-12-04T14:31:10.537296Z",
   "signed_payload": {
     "catalog_sha256": "2149d8ae78492894afdfd6cea7d18351f656d4e8375525f31b9bd3027a242f21",
-    "ledger_sha256": "39041f9245557201eb6043bb845b539a8e88b805050a0f48cf99d867ecc4057b",
-    "manifest_sha256": "16e9bb0a34f4aac3fb6c7778c8e71bad63bc9c49b297edb20d903cb4df3b9983",
-    "provenance_sha256": "b86722fb84daa06630bb06292a654fa2b0519d15960406918317e6a4513eaa3f",
+    "ledger_sha256": "68fd1ea8cb5a92b8a079f10a1a4072c3e87d2fb75fb84eed67fe32ef81ca2bf2",
+    "manifest_sha256": "2994a945ca971b9887e1e4ae83a4c30c039754e59966ea1637e4338328ba9137",
+    "provenance_sha256": "3675ff81fdbfca28d58f08abd81bf377910a8adb59568dfa1e0b8c1b0cfa20ad",
     "pubkey_fingerprint": "e892b8034084a8463d011c89",
-    "studio_sha256": "3c5981a4e6d987b8cf2529db6716c2ca43c2c27f4249d9285aaabc26ad4f6bdb"
+    "studio_sha256": "427de27057b6b2c656804f042a13966f28ba29685a4feea117f37616798ba7a2"
   }
 }

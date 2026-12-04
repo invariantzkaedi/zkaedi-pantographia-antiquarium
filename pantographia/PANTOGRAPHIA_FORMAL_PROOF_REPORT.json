@@ -1,7 +1,7 @@
 {
   "all_invariants_proven": true,
   "all_non_vacuity_controls_passed": true,
-  "generated_at": "2026-12-04T12:31:44.670349Z",
+  "generated_at": "2026-12-04T14:30:32.098723Z",
   "invariants": [
     {
       "invariant_id": "INV-1_UNAUTHORIZED_DISPATCH",

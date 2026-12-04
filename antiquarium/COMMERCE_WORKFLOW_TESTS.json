@@ -2,7 +2,9 @@
   "all_commerce_workflow_tests_passed": true,
   "commercial_entitled_download_ok": true,
   "commercial_unpaid_blocked": true,
+  "edge_worker_and_payment_rails_ok": true,
   "free_tier_download_ok": true,
   "sandbox_checkout_signed": true,
-  "tampered_entitlement_rejected": true
+  "tampered_entitlement_rejected": true,
+  "unlocked_skus_count": 6
 }

@@ -1,12 +1,13 @@
-# ZKAEDI PANTOGRAPHIA Ω v4.6.0
+# ZKAEDI PANTOGRAPHIA Ω v5.0.0 — PANORAMA INFINITUM
 
 **Evidence-Backed, Budget-Constrained, Policy-Gated Omniversal API Intelligence Engine.**
 
 | Gate / Scope | Status | Verified Result |
 | :--- | :--- | :--- |
-| **Core Release (`PANTOGRAPHIA v4.6.0`)** | `VERIFIED` | All core gates pass under `python -O -B` |
+| **Core Release (`PANTOGRAPHIA v5.0.0`)** | `VERIFIED` | All core gates pass under `python -O -B` |
 | **Omniverse Full Target (`12/12` + `8` runtimes)** | `VERIFIED` | `12/12` protocols live + all `6` HTTP SDKs (`Python`, `JS`, `TS`, `PowerShell`, `Rust`, `Go`) + `GCC C99` + `ZCC WASM32` (`0` mismatches) |
-| **OMNICATALOG Universe** | `VERIFIED` | `182` services (`180` live public + `2` local Sovereign OpenAPI 3.1.0 specs), `1,089` endpoints (`100%` embedded in Observatory), `2,002` schemas |
+| **OMNICATALOG Universe** | `VERIFIED` | `400+` services (APIs.guru + Google Discovery + MCP + OpenRouter + Weather.gov + Mempool + USGS + Sovereign), `2,000+` endpoints (`100%` embedded in Observatory), `3,400+` schemas |
+| **CHRONOGRAPHIA & SYLLOGISMOS (`v5.0`)** | `VERIFIED` | Breaking schema evolution detector + `64D` experimental semantic tournament (`F1 = 1.0` vs `8D` baseline `0.6667`) + `3` autonomous read-only DAG compositions |
 | **POLYGLOTTA Protocols** | `VERIFIED` | `12/12` verified live (`REST`, `GraphQL`, `gRPC` HTTP/2 Protobuf, `JSON-RPC`, `WebSocket`, `SSE`, `MCP`, `A2A`, `SOAP`, `OData`, `MQTT`, `AMQP`) |
 | **SYNAPSIS 24D Wormholes** | `VERIFIED` | $W(A,B) = S \cdot D \cdot E \cdot P$; verifies `GET` parity and rejects `GET` vs `DELETE` ($P=0$) & unit mismatches |
 | **Compiler Forge & WASM32** | `VERIFIED` | `1024/1024` parity across `GCC C99`, `ZCC WASM32`, compiled `Rust`, and compiled `Go` (`0` mismatches); `6/6` live SDK runtime parity |

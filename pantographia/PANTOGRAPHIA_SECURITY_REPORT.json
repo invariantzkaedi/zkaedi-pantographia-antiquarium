@@ -75,7 +75,7 @@
       "passed": true
     }
   ],
-  "generated_at": "2026-12-04T12:31:36.578448Z",
+  "generated_at": "2026-12-04T14:30:23.067418Z",
   "ledger_signing_key_fingerprint": "f8d683c89ba62ad6",
   "ledger_signing_key_scope": "LOCAL_SIGNING_KEY",
   "schema": "zkaedi.pantographia.security_report.v4"

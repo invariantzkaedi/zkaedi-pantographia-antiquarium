@@ -1,6 +1,6 @@
 {
   "failed_families": 0,
-  "generated_at": "2026-12-04T12:31:34.171502Z",
+  "generated_at": "2026-12-04T14:30:20.025443Z",
   "not_supported_families": 0,
   "protocols": {
     "A2A": {
@@ -124,7 +124,7 @@
         "classification": "BUFFERED_OR_FAKE_SSE",
         "event_count": 3,
         "incremental_streaming_verified": false,
-        "spread_ms": 0.024
+        "spread_ms": 0.007
       },
       "protocol": "SSE",
       "source_provenance": "LAB_FIXTURE",
@@ -133,7 +133,7 @@
         "classification": "INCREMENTAL_SSE_VERIFIED",
         "event_count": 3,
         "incremental_streaming_verified": true,
-        "spread_ms": 64.746
+        "spread_ms": 65.125
       }
     },
     "WebSocket": {

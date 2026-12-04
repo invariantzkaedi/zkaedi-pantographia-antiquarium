@@ -120,9 +120,18 @@ def main() -> int:
     sent_out = ReleaseSentinelEngine(ANTIQUARIUM_ROOT, PANTOGRAPHIA_ROOT, policy_osv, budget, ledger).run_sentinel()
     _write_json(ANTIQUARIUM_ROOT / "EXOMARTYRIA_SENTINEL_REPORT.json", sent_out)
 
-    print("[ANTIQUARIUM GENESIS] Phase 5: Running Sandbox Commerce & Unit Economics...", flush=True)
+    print("[ANTIQUARIUM GENESIS] Phase 5: Running Sandbox Commerce, Commercial Pack Unlock & Edge Payment Verification...", flush=True)
     commerce_eng = SandboxCommerceEngine(ANTIQUARIUM_ROOT, priv_key_path, pub_key_path, ledger, runtime_dir=RUNTIME_DIR)
     comm_out = commerce_eng.run_commerce_tests_and_economics(budget.snapshot(), relic_out)
+    unlock_out = commerce_eng.unlock_all_commercial_packs(relic_out, chry_out, sent_out)
+    edge_chk = subprocess.run(
+        ["node", str(ANTIQUARIUM_ROOT / "edge_deploy" / "test_edge_and_payments.mjs")],
+        capture_output=True, text=True, timeout=15,
+    )
+    if edge_chk.returncode != 0 or "EDGE_AND_PAYMENTS_TEST_PASSED" not in edge_chk.stdout:
+        raise RuntimeError(f"Edge payment rails test failed: {edge_chk.stderr} {edge_chk.stdout}")
+    comm_out["workflow_tests"]["edge_worker_and_payment_rails_ok"] = True
+    comm_out["workflow_tests"]["unlocked_skus_count"] = unlock_out["unlocked_skus"]
     _write_json(ANTIQUARIUM_ROOT / "PRODUCT_CATALOG.json", {"schema": "zkaedi.antiquarium.catalog.v1", "products": PRODUCT_CATALOG})
     _write_json(ANTIQUARIUM_ROOT / "UNIT_ECONOMICS_REPORT.json", comm_out["unit_economics"])
     _write_json(ANTIQUARIUM_ROOT / "COMMERCE_WORKFLOW_TESTS.json", comm_out["workflow_tests"])

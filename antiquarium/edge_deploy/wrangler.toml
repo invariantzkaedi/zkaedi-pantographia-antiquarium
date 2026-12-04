@@ -1,0 +1,17 @@
+name = "zkaedi-antiquarium-edge"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+DEPLOYMENT_MODE = "READY_TO_DEPLOY_TESTED_LOCALLY"
+PAYEE_BTC_ADDRESS = "bc1qzkaediantiquarium000000000000000000000000"
+PAYEE_BASE_USDC_ADDRESS = "0x0000000000000000000000000000000000000000"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "antiquarium_commerce"
+database_id = "CONFIGURE_BEFORE_DEPLOY"
+
+[[r2_buckets]]
+binding = "ASSETS_BUCKET"
+bucket_name = "antiquarium-assets"

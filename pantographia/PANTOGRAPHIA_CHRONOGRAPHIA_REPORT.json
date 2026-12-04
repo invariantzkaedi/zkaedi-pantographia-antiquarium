@@ -1,0 +1,23 @@
+{
+  "endpoints_tracked": 2049,
+  "generated_at": "2026-12-04T14:30:21.152529Z",
+  "schema": "zkaedi.pantographia.chronographia.v5",
+  "schemas_tracked": 3482,
+  "self_consistency_diff": {
+    "addition_count": 0,
+    "breaking_changes": [],
+    "breaking_count": 0,
+    "classification": "COMPATIBLE",
+    "deprecation_count": 0,
+    "deprecations": [],
+    "non_breaking_additions_sample": []
+  },
+  "snapshot_root_sha256": "005c5d3f5e75a070a588a408c279c3cea955ed45f485c8bc8d4afd3fd75f3c47",
+  "synthetic_breaking_negative_control": {
+    "classification": "BREAKING_MIGRATION_REQUIRED",
+    "detected_breaking_count": 2,
+    "passed": true,
+    "removed_endpoint": "1forge.com:1forge.com:0.0.1:GET:/quotes",
+    "tightened_schema": "weather_gov:ATSUIdentifier"
+  }
+}

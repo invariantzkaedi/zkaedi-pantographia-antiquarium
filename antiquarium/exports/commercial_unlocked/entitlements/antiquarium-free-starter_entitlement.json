@@ -1,0 +1,33 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "3b016adb0038d1bd1095c757ba0f2ec001a365650af258af96138bb2b1864fc1",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "relic_phyllotaxis_phi.svg",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "antiquarium-free-starter",
+      "tier": "FREE"
+    },
+    "sku": "antiquarium-free-starter",
+    "tier": "FREE"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "relic_phyllotaxis_phi.svg",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "issued_at": "2026-12-04T14:31:09.628995Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-FB626D022C57",
+      "sku": "antiquarium-free-starter",
+      "tier": "FREE"
+    },
+    "signature_b64": "+FdeKHV9bARthwo3RXm1F6XUwSlP2EXD1bm5zLHExAAoTo9dcgnKmgQSm3Py4BHDEdtkeD4KoAM4AOWXhDf8DA=="
+  }
+}

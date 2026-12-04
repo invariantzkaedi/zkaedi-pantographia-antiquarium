@@ -50,6 +50,10 @@ REQUIRED_DELIVERABLES = [
     "COMMERCIAL_READINESS_REPORT.md",
     "LICENSING_AND_PROVENANCE.md",
     "exports/relic_packs/LICENSE_PROVENANCE.json",
+    "exports/commercial_unlocked/UNLOCK_MANIFEST.json",
+    "edge_deploy/worker.mjs",
+    "edge_deploy/wrangler.toml",
+    "edge_deploy/schema.sql",
 ]
 
 
@@ -211,8 +215,19 @@ def main() -> int:
         failures.append("Honest revenue constraint violated")
 
     cw = json.loads((ANTIQUARIUM_ROOT / "COMMERCE_WORKFLOW_TESTS.json").read_text(encoding="utf-8"))
-    if not cw.get("all_commerce_workflow_tests_passed"):
-        failures.append(f"Commerce workflow gate failed: {cw}")
+    if not cw.get("all_commerce_workflow_tests_passed") or not cw.get("edge_worker_and_payment_rails_ok"):
+        failures.append(f"Commerce/edge workflow gate failed: {cw}")
+
+    unlock_man = json.loads((ANTIQUARIUM_ROOT / "exports/commercial_unlocked/UNLOCK_MANIFEST.json").read_text(encoding="utf-8"))
+    if unlock_man.get("unlocked_skus", 0) < 6:
+        failures.append(f"Commercial pack unlock incomplete: {unlock_man.get('unlocked_skus')}")
+
+    edge_proc = subprocess.run(
+        ["node", str(ANTIQUARIUM_ROOT / "edge_deploy" / "test_edge_and_payments.mjs")],
+        capture_output=True, text=True, timeout=15,
+    )
+    if edge_proc.returncode != 0 or "EDGE_AND_PAYMENTS_TEST_PASSED" not in edge_proc.stdout:
+        failures.append(f"Edge payment rails verification failed: {edge_proc.stderr}")
 
     ui_html = (ANTIQUARIUM_ROOT / "AURORA_DIVINITY_STUDIO.html").read_text(encoding="utf-8")
     scripts = re.findall(r"<script\b[^>]*>", ui_html, flags=re.IGNORECASE)

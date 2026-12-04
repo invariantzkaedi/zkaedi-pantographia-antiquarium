@@ -47,11 +47,11 @@
     "unreachable": 166
   },
   "cache_stats": {
-    "hits": 44,
+    "hits": 73,
     "misses": 0
   },
-  "deprecated_versions_tracked": 64,
-  "endpoints_per_service": 5.98,
+  "deprecated_versions_tracked": 74,
+  "endpoints_per_service": 4.93,
   "fetch_observations": [
     {
       "cached": true,
@@ -258,6 +258,146 @@
     },
     {
       "cached": true,
+      "sha256": "0bde9a2721d3a8fda87ad85a190e3a52d29db2fcf2c2cca8575a0819235ccc70",
+      "status": 200,
+      "target": "recursive_adyen.com:FundService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/FundService/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "db76302b52ef9ed0fba596430b6a8b91467f0aa511d1bfbd39f1d1a539be833d",
+      "status": 200,
+      "target": "recursive_adyen.com:HopService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/HopService/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "42c7a8f89663ddad422e0d8c24f00492feeaf18bfb26103c34d4a71b1943eff0",
+      "status": 200,
+      "target": "recursive_adyen.com:LegalEntityService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/LegalEntityService/3/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "e752b517145f5dee113331294fe1d2095ce04c338ce227fd84f54ec9da737503",
+      "status": 200,
+      "target": "recursive_adyen.com:ManagementNotificationService-v1",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/ManagementNotificationService-v1/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "64581e597b39b01239da056b7b3838df544e3fc9d2c53e5b5b8188a85a7db667",
+      "status": 200,
+      "target": "recursive_adyen.com:ManagementService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/ManagementService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "aee3a73fbb817ab8c664e5b38df16a985fb8552ff959a24aac35ee106200f391",
+      "status": 200,
+      "target": "recursive_adyen.com:MarketPayNotificationService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/MarketPayNotificationService/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "35e473e631da3d144a3e20b16f6e09b35dd1f0a239538458bbb84159ffa70a0e",
+      "status": 200,
+      "target": "recursive_adyen.com:NotificationConfigurationService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/NotificationConfigurationService/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "350affd704fc16ef15304985a3aea67725baaae0c17617e3504bf7e593ced4ff",
+      "status": 200,
+      "target": "recursive_adyen.com:PaymentService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/PaymentService/68/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "647c4d36bccd00bb6c4e4ecba282615c3ab395a6cb93b8c16a653054e284f7ef",
+      "status": 200,
+      "target": "recursive_adyen.com:PayoutService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/PayoutService/68/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "b94b4e0f64a448083d90760a282dc86ecc1621bc5c33e0e67c160a6700763294",
+      "status": 200,
+      "target": "recursive_adyen.com:RecurringService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/RecurringService/68/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "a9172107c9fb1bd9db5a2291d673a125b84fb2fbb506d83d951b43f62931b3af",
+      "status": 200,
+      "target": "recursive_adyen.com:StoredValueService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/StoredValueService/46/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "9bc53b6c0228ea410176d3c9ce625e82190bf9c7d826b8464a6589dca9c65ba2",
+      "status": 200,
+      "target": "recursive_adyen.com:TestCardService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/TestCardService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "f0af3b1ed1e14634e2be426dd09a1579dcc58d43d27e234661f6731eeb06ab8a",
+      "status": 200,
+      "target": "recursive_adyen.com:TfmAPIService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/TfmAPIService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "9e98283ab4506278d10387d64ba20177a380c3dbcf0f625f8fe7b823112a401a",
+      "status": 200,
+      "target": "recursive_adyen.com:TransferService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/TransferService/3/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "2e65e9a42a64b77c8e914093742b03d865fbf6f1c4c3db30781dc3056ecd7b20",
+      "status": 200,
+      "target": "recursive_afterbanks.com",
+      "url": "https://api.apis.guru/v2/specs/afterbanks.com/3.0.0/swagger.json"
+    },
+    {
+      "cached": true,
+      "sha256": "cfefeea428cb467d5f5c040bd89db18d74b7876c8485170d051a81f3407564cc",
+      "status": 200,
+      "target": "recursive_agco-ats.com",
+      "url": "https://api.apis.guru/v2/specs/agco-ats.com/v1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "fbbe2cd40c65f879291da010f73428f6009e6ee3b54eb0b636d35402a79e8d6c",
+      "status": 200,
+      "target": "recursive_aiception.com",
+      "url": "https://api.apis.guru/v2/specs/aiception.com/1.0.0/swagger.json"
+    },
+    {
+      "cached": true,
+      "sha256": "ea13f9366724dd101d7181cf78a5aa39326090c2da7bc29579080cb169796c22",
+      "status": 200,
+      "target": "recursive_airbyte.local:config",
+      "url": "https://api.apis.guru/v2/specs/airbyte.local/config/1.0.0/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "8680a59129879e79d6bac507c3b2b63bf55b4cc36e567560a1b2fbed2cdcc867",
+      "status": 200,
+      "target": "recursive_airport-web.appspot.com",
+      "url": "https://api.apis.guru/v2/specs/airport-web.appspot.com/v1/swagger.json"
+    },
+    {
+      "cached": true,
+      "sha256": "cdd79743b9d041f3a1f4266bac4c25f6cc0981e9cf52d33c0bf3ab52ab9bc332",
+      "status": 200,
+      "target": "recursive_akeneo.com",
+      "url": "https://api.apis.guru/v2/specs/akeneo.com/1.0.0/swagger.json"
+    },
+    {
+      "cached": true,
       "sha256": "b9cbbd2c78381717f0ac8e5d40a1af3bd10829d066ac97eda958aad30bc3693c",
       "status": 200,
       "target": "recursive_bigquery",
@@ -283,6 +423,20 @@
       "status": 200,
       "target": "recursive_calendar",
       "url": "https://calendar-json.googleapis.com/$discovery/rest?version=v3"
+    },
+    {
+      "cached": true,
+      "sha256": "897dd4f16438ffb9a5e5e4a82cb0ba5069c855592034bc0fbb85f81008e9ee63",
+      "status": 200,
+      "target": "recursive_classroom",
+      "url": "https://classroom.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "78d32d4728f49ac23ef316549110f5c2856193d868a083b0ec0c4486a7598a23",
+      "status": 200,
+      "target": "recursive_cloudresourcemanager",
+      "url": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v3"
     },
     {
       "cached": true,
@@ -314,10 +468,31 @@
     },
     {
       "cached": true,
+      "sha256": "74c43c77bf23741123e469503530e5a9b35b0b1db8e2cb566cc91a3a5697c2f4",
+      "status": 200,
+      "target": "recursive_fitness",
+      "url": "https://fitness.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "3056fb39df663a515c85fa10357f16077ca7aa083d97b87137ba6990a715005f",
+      "status": 200,
+      "target": "recursive_forms",
+      "url": "https://forms.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
       "sha256": "6d57958d3fd0af5b3112e52ef5601d0ed030459a67f36bb040d5afcc4c74693c",
       "status": 200,
       "target": "recursive_gmail",
       "url": "https://gmail.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "7893475a918559bdfcadb4d8d75f9e9636d64cbf5af7b879322c637ca8bbf8f5",
+      "status": 200,
+      "target": "recursive_iam",
+      "url": "https://iam.googleapis.com/$discovery/rest?version=v2"
     },
     {
       "cached": true,
@@ -328,10 +503,24 @@
     },
     {
       "cached": true,
+      "sha256": "359817df6b9c1d62d937a2b4440a5d3b8565677e00e81962508114bb9c60bbe2",
+      "status": 200,
+      "target": "recursive_people",
+      "url": "https://people.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
       "sha256": "89fa7c9e7c10a68953cff5c172c246340fba36a66d95b9324fa99030b2ed963d",
       "status": 200,
       "target": "recursive_pubsub",
       "url": "https://pubsub.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "d334f0a0a78448ef8d8248d02928676262919fca1f25459fc74c27ca129bf833",
+      "status": 200,
+      "target": "recursive_secretmanager",
+      "url": "https://secretmanager.googleapis.com/$discovery/rest?version=v1"
     },
     {
       "cached": true,
@@ -342,10 +531,24 @@
     },
     {
       "cached": true,
+      "sha256": "70cc30d54cfd0509a8c8828faf35d392a06d3f4c8106f2f4b56ce63680807bfe",
+      "status": 200,
+      "target": "recursive_slides",
+      "url": "https://slides.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
       "sha256": "194be32da7d9c368a48a1ecd8d7204ab9e4322053dda5fe563b2b28dbc37483f",
       "status": 200,
       "target": "recursive_storage",
       "url": "https://storage.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "2c28cc2ebc11d0c76ac4d0263b6976a2d15fdadfdf78df0f03d25cd557b6bf42",
+      "status": 200,
+      "target": "recursive_tasks",
+      "url": "https://tasks.googleapis.com/$discovery/rest?version=v1"
     },
     {
       "cached": true,
@@ -362,8 +565,8 @@
       "url": "https://youtube.googleapis.com/$discovery/rest?version=v3"
     }
   ],
-  "generated_at": "2026-12-04T12:31:33.337079Z",
-  "live_public_services": 180,
+  "generated_at": "2026-12-04T14:30:19.175506Z",
+  "live_public_services": 414,
   "local_sovereign_services": 2,
   "openrouter_sample_models": [
     {
@@ -2827,6 +3030,2581 @@
     },
     {
       "all_versions": [
+        "2020-08-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appflow",
+      "preferred_version": "2020-08-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appflow",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appflow/2020-08-23/openapi.json",
+      "title": "Amazon Appflow"
+    },
+    {
+      "all_versions": [
+        "2020-07-29"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appintegrations",
+      "preferred_version": "2020-07-29",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appintegrations",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appintegrations/2020-07-29/openapi.json",
+      "title": "Amazon AppIntegrations Service"
+    },
+    {
+      "all_versions": [
+        "2016-02-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:application-autoscaling",
+      "preferred_version": "2016-02-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:application-autoscaling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/application-autoscaling/2016-02-06/openapi.json",
+      "title": "Application Auto Scaling"
+    },
+    {
+      "all_versions": [
+        "2018-11-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:application-insights",
+      "preferred_version": "2018-11-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:application-insights",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/application-insights/2018-11-25/openapi.json",
+      "title": "Amazon CloudWatch Application Insights"
+    },
+    {
+      "all_versions": [
+        "2020-09-10"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:applicationcostprofiler",
+      "preferred_version": "2020-09-10",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:applicationcostprofiler",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/applicationcostprofiler/2020-09-10/openapi.json",
+      "title": "AWS Application Cost Profiler"
+    },
+    {
+      "all_versions": [
+        "2018-10-01",
+        "2019-01-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 1,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appmesh",
+      "preferred_version": "2019-01-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appmesh",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appmesh/2019-01-25/openapi.json",
+      "title": "AWS App Mesh"
+    },
+    {
+      "all_versions": [
+        "2020-05-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:apprunner",
+      "preferred_version": "2020-05-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:apprunner",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/apprunner/2020-05-15/openapi.json",
+      "title": "AWS App Runner"
+    },
+    {
+      "all_versions": [
+        "2016-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appstream",
+      "preferred_version": "2016-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appstream",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appstream/2016-12-01/openapi.json",
+      "title": "Amazon AppStream"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appsync",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appsync",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appsync/2017-07-25/openapi.json",
+      "title": "AWS AppSync"
+    },
+    {
+      "all_versions": [
+        "2017-05-18"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:athena",
+      "preferred_version": "2017-05-18",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:athena",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/athena/2017-05-18/openapi.json",
+      "title": "Amazon Athena"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:auditmanager",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:auditmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/auditmanager/2017-07-25/openapi.json",
+      "title": "AWS Audit Manager"
+    },
+    {
+      "all_versions": [
+        "2011-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:autoscaling",
+      "preferred_version": "2011-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:autoscaling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/autoscaling/2011-01-01/openapi.json",
+      "title": "Auto Scaling"
+    },
+    {
+      "all_versions": [
+        "2018-01-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:autoscaling-plans",
+      "preferred_version": "2018-01-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:autoscaling-plans",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/autoscaling-plans/2018-01-06/openapi.json",
+      "title": "AWS Auto Scaling Plans"
+    },
+    {
+      "all_versions": [
+        "2018-11-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:backup",
+      "preferred_version": "2018-11-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:backup",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/backup/2018-11-15/openapi.json",
+      "title": "AWS Backup"
+    },
+    {
+      "all_versions": [
+        "2016-08-10"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:batch",
+      "preferred_version": "2016-08-10",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:batch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/batch/2016-08-10/openapi.json",
+      "title": "AWS Batch"
+    },
+    {
+      "all_versions": [
+        "2019-09-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:braket",
+      "preferred_version": "2019-09-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:braket",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/braket/2019-09-01/openapi.json",
+      "title": "Braket"
+    },
+    {
+      "all_versions": [
+        "2016-10-20"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:budgets",
+      "preferred_version": "2016-10-20",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:budgets",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/budgets/2016-10-20/openapi.json",
+      "title": "AWS Budgets"
+    },
+    {
+      "all_versions": [
+        "2017-10-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ce",
+      "preferred_version": "2017-10-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ce",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ce/2017-10-25/openapi.json",
+      "title": "AWS Cost Explorer Service"
+    },
+    {
+      "all_versions": [
+        "2018-05-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:chime",
+      "preferred_version": "2018-05-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:chime",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/chime/2018-05-01/openapi.json",
+      "title": "Amazon Chime"
+    },
+    {
+      "all_versions": [
+        "2017-09-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloud9",
+      "preferred_version": "2017-09-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloud9",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloud9/2017-09-23/openapi.json",
+      "title": "AWS Cloud9"
+    },
+    {
+      "all_versions": [
+        "2016-05-10",
+        "2017-01-11"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 1,
+      "evidence_level": 2,
+      "name": "amazonaws.com:clouddirectory",
+      "preferred_version": "2017-01-11",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:clouddirectory",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/clouddirectory/2017-01-11/openapi.json",
+      "title": "Amazon CloudDirectory"
+    },
+    {
+      "all_versions": [
+        "2010-05-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudformation",
+      "preferred_version": "2010-05-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudformation",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudformation/2010-05-15/openapi.json",
+      "title": "AWS CloudFormation"
+    },
+    {
+      "all_versions": [
+        "2016-11-25",
+        "2017-03-25",
+        "2017-10-30",
+        "2018-06-18",
+        "2018-11-05",
+        "2019-03-26",
+        "2020-05-31"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 6,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudfront",
+      "preferred_version": "2020-05-31",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudfront",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudfront/2020-05-31/openapi.json",
+      "title": "Amazon CloudFront"
+    },
+    {
+      "all_versions": [
+        "2014-05-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudhsm",
+      "preferred_version": "2014-05-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudhsm",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudhsm/2014-05-30/openapi.json",
+      "title": "Amazon CloudHSM"
+    },
+    {
+      "all_versions": [
+        "2017-04-28"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudhsmv2",
+      "preferred_version": "2017-04-28",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudhsmv2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudhsmv2/2017-04-28/openapi.json",
+      "title": "AWS CloudHSM V2"
+    },
+    {
+      "all_versions": [
+        "2011-02-01",
+        "2013-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 1,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudsearch",
+      "preferred_version": "2013-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudsearch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudsearch/2013-01-01/openapi.json",
+      "title": "Amazon CloudSearch"
+    },
+    {
+      "all_versions": [
+        "2013-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudsearchdomain",
+      "preferred_version": "2013-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudsearchdomain",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudsearchdomain/2013-01-01/openapi.json",
+      "title": "Amazon CloudSearch Domain"
+    },
+    {
+      "all_versions": [
+        "2013-11-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cloudtrail",
+      "preferred_version": "2013-11-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cloudtrail",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cloudtrail/2013-11-01/openapi.json",
+      "title": "AWS CloudTrail"
+    },
+    {
+      "all_versions": [
+        "2018-09-22"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codeartifact",
+      "preferred_version": "2018-09-22",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codeartifact",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codeartifact/2018-09-22/openapi.json",
+      "title": "CodeArtifact"
+    },
+    {
+      "all_versions": [
+        "2016-10-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codebuild",
+      "preferred_version": "2016-10-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codebuild",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codebuild/2016-10-06/openapi.json",
+      "title": "AWS CodeBuild"
+    },
+    {
+      "all_versions": [
+        "2015-04-13"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codecommit",
+      "preferred_version": "2015-04-13",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codecommit",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codecommit/2015-04-13/openapi.json",
+      "title": "AWS CodeCommit"
+    },
+    {
+      "all_versions": [
+        "2014-10-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codedeploy",
+      "preferred_version": "2014-10-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codedeploy",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codedeploy/2014-10-06/openapi.json",
+      "title": "AWS CodeDeploy"
+    },
+    {
+      "all_versions": [
+        "2019-09-19"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codeguru-reviewer",
+      "preferred_version": "2019-09-19",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codeguru-reviewer",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codeguru-reviewer/2019-09-19/openapi.json",
+      "title": "Amazon CodeGuru Reviewer"
+    },
+    {
+      "all_versions": [
+        "2019-07-18"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codeguruprofiler",
+      "preferred_version": "2019-07-18",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codeguruprofiler",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codeguruprofiler/2019-07-18/openapi.json",
+      "title": "Amazon CodeGuru Profiler"
+    },
+    {
+      "all_versions": [
+        "2015-07-09"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codepipeline",
+      "preferred_version": "2015-07-09",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codepipeline",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codepipeline/2015-07-09/openapi.json",
+      "title": "AWS CodePipeline"
+    },
+    {
+      "all_versions": [
+        "2017-04-19"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codestar",
+      "preferred_version": "2017-04-19",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codestar",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codestar/2017-04-19/openapi.json",
+      "title": "AWS CodeStar"
+    },
+    {
+      "all_versions": [
+        "2019-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codestar-connections",
+      "preferred_version": "2019-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codestar-connections",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codestar-connections/2019-12-01/openapi.json",
+      "title": "AWS CodeStar connections"
+    },
+    {
+      "all_versions": [
+        "2019-10-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:codestar-notifications",
+      "preferred_version": "2019-10-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:codestar-notifications",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/codestar-notifications/2019-10-15/openapi.json",
+      "title": "AWS CodeStar Notifications"
+    },
+    {
+      "all_versions": [
+        "2014-06-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cognito-identity",
+      "preferred_version": "2014-06-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cognito-identity",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cognito-identity/2014-06-30/openapi.json",
+      "title": "Amazon Cognito Identity"
+    },
+    {
+      "all_versions": [
+        "2016-04-18"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cognito-idp",
+      "preferred_version": "2016-04-18",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cognito-idp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cognito-idp/2016-04-18/openapi.json",
+      "title": "Amazon Cognito Identity Provider"
+    },
+    {
+      "all_versions": [
+        "2014-06-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cognito-sync",
+      "preferred_version": "2014-06-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cognito-sync",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cognito-sync/2014-06-30/openapi.json",
+      "title": "Amazon Cognito Sync"
+    },
+    {
+      "all_versions": [
+        "2017-11-27"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:comprehend",
+      "preferred_version": "2017-11-27",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:comprehend",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/comprehend/2017-11-27/openapi.json",
+      "title": "Amazon Comprehend"
+    },
+    {
+      "all_versions": [
+        "2018-10-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:comprehendmedical",
+      "preferred_version": "2018-10-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:comprehendmedical",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/comprehendmedical/2018-10-30/openapi.json",
+      "title": "AWS Comprehend Medical"
+    },
+    {
+      "all_versions": [
+        "2019-11-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:compute-optimizer",
+      "preferred_version": "2019-11-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:compute-optimizer",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/compute-optimizer/2019-11-01/openapi.json",
+      "title": "AWS Compute Optimizer"
+    },
+    {
+      "all_versions": [
+        "2014-11-12"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:config",
+      "preferred_version": "2014-11-12",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:config",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/config/2014-11-12/openapi.json",
+      "title": "AWS Config"
+    },
+    {
+      "all_versions": [
+        "2017-08-08"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:connect",
+      "preferred_version": "2017-08-08",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:connect",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/connect/2017-08-08/openapi.json",
+      "title": "Amazon Connect Service"
+    },
+    {
+      "all_versions": [
+        "2020-08-21"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:connect-contact-lens",
+      "preferred_version": "2020-08-21",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:connect-contact-lens",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/connect-contact-lens/2020-08-21/openapi.json",
+      "title": "Amazon Connect Contact Lens"
+    },
+    {
+      "all_versions": [
+        "2018-09-07"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:connectparticipant",
+      "preferred_version": "2018-09-07",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:connectparticipant",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/connectparticipant/2018-09-07/openapi.json",
+      "title": "Amazon Connect Participant Service"
+    },
+    {
+      "all_versions": [
+        "2017-01-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:cur",
+      "preferred_version": "2017-01-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:cur",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/cur/2017-01-06/openapi.json",
+      "title": "AWS Cost and Usage Report Service"
+    },
+    {
+      "all_versions": [
+        "2020-08-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:customer-profiles",
+      "preferred_version": "2020-08-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:customer-profiles",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/customer-profiles/2020-08-15/openapi.json",
+      "title": "Amazon Connect Customer Profiles"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:databrew",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:databrew",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/databrew/2017-07-25/openapi.json",
+      "title": "AWS Glue DataBrew"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:dataexchange",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:dataexchange",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/dataexchange/2017-07-25/openapi.json",
+      "title": "AWS Data Exchange"
+    },
+    {
+      "all_versions": [
+        "2012-10-29"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:datapipeline",
+      "preferred_version": "2012-10-29",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:datapipeline",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/datapipeline/2012-10-29/openapi.json",
+      "title": "AWS Data Pipeline"
+    },
+    {
+      "all_versions": [
+        "2018-11-09"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:datasync",
+      "preferred_version": "2018-11-09",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:datasync",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/datasync/2018-11-09/openapi.json",
+      "title": "AWS DataSync"
+    },
+    {
+      "all_versions": [
+        "2017-04-19"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:dax",
+      "preferred_version": "2017-04-19",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:dax",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/dax/2017-04-19/openapi.json",
+      "title": "Amazon DynamoDB Accelerator (DAX)"
+    },
+    {
+      "all_versions": [
+        "2018-10-26"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:detective",
+      "preferred_version": "2018-10-26",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:detective",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/detective/2018-10-26/openapi.json",
+      "title": "Amazon Detective"
+    },
+    {
+      "all_versions": [
+        "2015-06-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:devicefarm",
+      "preferred_version": "2015-06-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:devicefarm",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/devicefarm/2015-06-23/openapi.json",
+      "title": "AWS Device Farm"
+    },
+    {
+      "all_versions": [
+        "2020-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:devops-guru",
+      "preferred_version": "2020-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:devops-guru",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/devops-guru/2020-12-01/openapi.json",
+      "title": "Amazon DevOps Guru"
+    },
+    {
+      "all_versions": [
+        "2012-10-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:directconnect",
+      "preferred_version": "2012-10-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:directconnect",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/directconnect/2012-10-25/openapi.json",
+      "title": "AWS Direct Connect"
+    },
+    {
+      "all_versions": [
+        "2015-11-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:discovery",
+      "preferred_version": "2015-11-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:discovery",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/discovery/2015-11-01/openapi.json",
+      "title": "AWS Application Discovery Service"
+    },
+    {
+      "all_versions": [
+        "2018-01-12"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:dlm",
+      "preferred_version": "2018-01-12",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:dlm",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/dlm/2018-01-12/openapi.json",
+      "title": "Amazon Data Lifecycle Manager"
+    },
+    {
+      "all_versions": [
+        "2016-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:dms",
+      "preferred_version": "2016-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:dms",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/dms/2016-01-01/openapi.json",
+      "title": "AWS Database Migration Service"
+    },
+    {
+      "all_versions": [
+        "2014-10-31"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:docdb",
+      "preferred_version": "2014-10-31",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:docdb",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/docdb/2014-10-31/openapi.json",
+      "title": "Amazon DocumentDB with MongoDB compatibility"
+    },
+    {
+      "all_versions": [
+        "2015-04-16"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ds",
+      "preferred_version": "2015-04-16",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ds",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ds/2015-04-16/openapi.json",
+      "title": "AWS Directory Service"
+    },
+    {
+      "all_versions": [
+        "2011-12-05",
+        "2012-08-10"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 1,
+      "evidence_level": 2,
+      "name": "amazonaws.com:dynamodb",
+      "preferred_version": "2012-08-10",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:dynamodb",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/dynamodb/2012-08-10/openapi.json",
+      "title": "Amazon DynamoDB"
+    },
+    {
+      "all_versions": [
+        "2019-11-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ebs",
+      "preferred_version": "2019-11-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ebs",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ebs/2019-11-02/openapi.json",
+      "title": "Amazon Elastic Block Store"
+    },
+    {
+      "all_versions": [
+        "2016-11-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ec2",
+      "preferred_version": "2016-11-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ec2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ec2/2016-11-15/openapi.json",
+      "title": "Amazon Elastic Compute Cloud"
+    },
+    {
+      "all_versions": [
+        "2018-04-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ec2-instance-connect",
+      "preferred_version": "2018-04-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ec2-instance-connect",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ec2-instance-connect/2018-04-02/openapi.json",
+      "title": "AWS EC2 Instance Connect"
+    },
+    {
+      "all_versions": [
+        "2015-09-21"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ecr",
+      "preferred_version": "2015-09-21",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ecr",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ecr/2015-09-21/openapi.json",
+      "title": "Amazon EC2 Container Registry"
+    },
+    {
+      "all_versions": [
+        "2020-10-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ecr-public",
+      "preferred_version": "2020-10-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ecr-public",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ecr-public/2020-10-30/openapi.json",
+      "title": "Amazon Elastic Container Registry Public"
+    },
+    {
+      "all_versions": [
+        "2014-11-13"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ecs",
+      "preferred_version": "2014-11-13",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ecs",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ecs/2014-11-13/openapi.json",
+      "title": "Amazon EC2 Container Service"
+    },
+    {
+      "all_versions": [
+        "2017-11-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:eks",
+      "preferred_version": "2017-11-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:eks",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/eks/2017-11-01/openapi.json",
+      "title": "Amazon Elastic Kubernetes Service"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elastic-inference",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elastic-inference",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elastic-inference/2017-07-25/openapi.json",
+      "title": "Amazon Elastic  Inference"
+    },
+    {
+      "all_versions": [
+        "2015-02-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticache",
+      "preferred_version": "2015-02-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticache",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticache/2015-02-02/openapi.json",
+      "title": "Amazon ElastiCache"
+    },
+    {
+      "all_versions": [
+        "2010-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticbeanstalk",
+      "preferred_version": "2010-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticbeanstalk",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticbeanstalk/2010-12-01/openapi.json",
+      "title": "AWS Elastic Beanstalk"
+    },
+    {
+      "all_versions": [
+        "2015-02-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticfilesystem",
+      "preferred_version": "2015-02-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticfilesystem",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticfilesystem/2015-02-01/openapi.json",
+      "title": "Amazon Elastic File System"
+    },
+    {
+      "all_versions": [
+        "2012-06-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticloadbalancing",
+      "preferred_version": "2012-06-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticloadbalancing",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticloadbalancing/2012-06-01/openapi.json",
+      "title": "Elastic Load Balancing"
+    },
+    {
+      "all_versions": [
+        "2015-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticloadbalancingv2",
+      "preferred_version": "2015-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticloadbalancingv2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticloadbalancingv2/2015-12-01/openapi.json",
+      "title": "Elastic Load Balancing"
+    },
+    {
+      "all_versions": [
+        "2009-03-31"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elasticmapreduce",
+      "preferred_version": "2009-03-31",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elasticmapreduce",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elasticmapreduce/2009-03-31/openapi.json",
+      "title": "Amazon EMR"
+    },
+    {
+      "all_versions": [
+        "2012-09-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:elastictranscoder",
+      "preferred_version": "2012-09-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:elastictranscoder",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/elastictranscoder/2012-09-25/openapi.json",
+      "title": "Amazon Elastic Transcoder"
+    },
+    {
+      "all_versions": [
+        "2010-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:email",
+      "preferred_version": "2010-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:email",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/email/2010-12-01/openapi.json",
+      "title": "Amazon Simple Email Service"
+    },
+    {
+      "all_versions": [
+        "2020-10-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:emr-containers",
+      "preferred_version": "2020-10-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:emr-containers",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/emr-containers/2020-10-01/openapi.json",
+      "title": "Amazon EMR Containers"
+    },
+    {
+      "all_versions": [
+        "2017-01-11"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:entitlement.marketplace",
+      "preferred_version": "2017-01-11",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:entitlement.marketplace",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/entitlement.marketplace/2017-01-11/openapi.json",
+      "title": "AWS Marketplace Entitlement Service"
+    },
+    {
+      "all_versions": [
+        "2015-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:es",
+      "preferred_version": "2015-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:es",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/es/2015-01-01/openapi.json",
+      "title": "Amazon Elasticsearch Service"
+    },
+    {
+      "all_versions": [
+        "2015-10-07"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:eventbridge",
+      "preferred_version": "2015-10-07",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:eventbridge",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/eventbridge/2015-10-07/openapi.json",
+      "title": "Amazon EventBridge"
+    },
+    {
+      "all_versions": [
+        "2015-10-07"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:events",
+      "preferred_version": "2015-10-07",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:events",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/events/2015-10-07/openapi.json",
+      "title": "Amazon CloudWatch Events"
+    },
+    {
+      "all_versions": [
+        "2021-03-12"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:finspace",
+      "preferred_version": "2021-03-12",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:finspace",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/finspace/2021-03-12/openapi.json",
+      "title": "FinSpace User Environment Management service"
+    },
+    {
+      "all_versions": [
+        "2020-07-13"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:finspace-data",
+      "preferred_version": "2020-07-13",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:finspace-data",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/finspace-data/2020-07-13/openapi.json",
+      "title": "FinSpace Public API"
+    },
+    {
+      "all_versions": [
+        "2015-08-04"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:firehose",
+      "preferred_version": "2015-08-04",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:firehose",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/firehose/2015-08-04/openapi.json",
+      "title": "Amazon Kinesis Firehose"
+    },
+    {
+      "all_versions": [
+        "2020-12-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:fis",
+      "preferred_version": "2020-12-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:fis",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/fis/2020-12-01/openapi.json",
+      "title": "AWS Fault Injection Simulator"
+    },
+    {
+      "all_versions": [
+        "2018-01-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:fms",
+      "preferred_version": "2018-01-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:fms",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/fms/2018-01-01/openapi.json",
+      "title": "Firewall Management Service"
+    },
+    {
+      "all_versions": [
+        "2018-06-26"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:forecast",
+      "preferred_version": "2018-06-26",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:forecast",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/forecast/2018-06-26/openapi.json",
+      "title": "Amazon Forecast Service"
+    },
+    {
+      "all_versions": [
+        "2018-06-26"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:forecastquery",
+      "preferred_version": "2018-06-26",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:forecastquery",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/forecastquery/2018-06-26/openapi.json",
+      "title": "Amazon Forecast Query Service"
+    },
+    {
+      "all_versions": [
+        "2019-11-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:frauddetector",
+      "preferred_version": "2019-11-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:frauddetector",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/frauddetector/2019-11-15/openapi.json",
+      "title": "Amazon Fraud Detector"
+    },
+    {
+      "all_versions": [
+        "2018-03-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:fsx",
+      "preferred_version": "2018-03-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:fsx",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/fsx/2018-03-01/openapi.json",
+      "title": "Amazon FSx"
+    },
+    {
+      "all_versions": [
+        "2015-10-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:gamelift",
+      "preferred_version": "2015-10-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:gamelift",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/gamelift/2015-10-01/openapi.json",
+      "title": "Amazon GameLift"
+    },
+    {
+      "all_versions": [
+        "2012-06-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:glacier",
+      "preferred_version": "2012-06-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:glacier",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/glacier/2012-06-01/openapi.json",
+      "title": "Amazon Glacier"
+    },
+    {
+      "all_versions": [
+        "2018-08-08"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:globalaccelerator",
+      "preferred_version": "2018-08-08",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:globalaccelerator",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/globalaccelerator/2018-08-08/openapi.json",
+      "title": "AWS Global Accelerator"
+    },
+    {
+      "all_versions": [
+        "2017-03-31"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:glue",
+      "preferred_version": "2017-03-31",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:glue",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/glue/2017-03-31/openapi.json",
+      "title": "AWS Glue"
+    },
+    {
+      "all_versions": [
+        "2017-06-07"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:greengrass",
+      "preferred_version": "2017-06-07",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:greengrass",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/greengrass/2017-06-07/openapi.json",
+      "title": "AWS Greengrass"
+    },
+    {
+      "all_versions": [
+        "2020-11-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:greengrassv2",
+      "preferred_version": "2020-11-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:greengrassv2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/greengrassv2/2020-11-30/openapi.json",
+      "title": "AWS IoT Greengrass V2"
+    },
+    {
+      "all_versions": [
+        "2019-05-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:groundstation",
+      "preferred_version": "2019-05-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:groundstation",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/groundstation/2019-05-23/openapi.json",
+      "title": "AWS Ground Station"
+    },
+    {
+      "all_versions": [
+        "2017-11-28"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:guardduty",
+      "preferred_version": "2017-11-28",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:guardduty",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/guardduty/2017-11-28/openapi.json",
+      "title": "Amazon GuardDuty"
+    },
+    {
+      "all_versions": [
+        "2016-08-04"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:health",
+      "preferred_version": "2016-08-04",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:health",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/health/2016-08-04/openapi.json",
+      "title": "AWS Health APIs and Notifications"
+    },
+    {
+      "all_versions": [
+        "2017-07-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:healthlake",
+      "preferred_version": "2017-07-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:healthlake",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/healthlake/2017-07-01/openapi.json",
+      "title": "Amazon HealthLake"
+    },
+    {
+      "all_versions": [
+        "2020-03-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:honeycode",
+      "preferred_version": "2020-03-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:honeycode",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/honeycode/2020-03-01/openapi.json",
+      "title": "Amazon Honeycode"
+    },
+    {
+      "all_versions": [
+        "2010-05-08"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iam",
+      "preferred_version": "2010-05-08",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iam",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iam/2010-05-08/openapi.json",
+      "title": "AWS Identity and Access Management"
+    },
+    {
+      "all_versions": [
+        "2020-06-15"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:identitystore",
+      "preferred_version": "2020-06-15",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:identitystore",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/identitystore/2020-06-15/openapi.json",
+      "title": "AWS SSO Identity Store"
+    },
+    {
+      "all_versions": [
+        "2019-12-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:imagebuilder",
+      "preferred_version": "2019-12-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:imagebuilder",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/imagebuilder/2019-12-02/openapi.json",
+      "title": "EC2 Image Builder"
+    },
+    {
+      "all_versions": [
+        "2010-06-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:importexport",
+      "preferred_version": "2010-06-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:importexport",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/importexport/2010-06-01/openapi.json",
+      "title": "AWS Import/Export"
+    },
+    {
+      "all_versions": [
+        "2016-02-16"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:inspector",
+      "preferred_version": "2016-02-16",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:inspector",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/inspector/2016-02-16/openapi.json",
+      "title": "Amazon Inspector"
+    },
+    {
+      "all_versions": [
+        "2015-05-28"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iot",
+      "preferred_version": "2015-05-28",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iot",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iot/2015-05-28/openapi.json",
+      "title": "AWS IoT"
+    },
+    {
+      "all_versions": [
+        "2015-05-28"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iot-data",
+      "preferred_version": "2015-05-28",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iot-data",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iot-data/2015-05-28/openapi.json",
+      "title": "AWS IoT Data Plane"
+    },
+    {
+      "all_versions": [
+        "2017-09-29"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iot-jobs-data",
+      "preferred_version": "2017-09-29",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iot-jobs-data",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iot-jobs-data/2017-09-29/openapi.json",
+      "title": "AWS IoT Jobs Data Plane"
+    },
+    {
+      "all_versions": [
+        "2018-05-14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iot1click-devices",
+      "preferred_version": "2018-05-14",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iot1click-devices",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iot1click-devices/2018-05-14/openapi.json",
+      "title": "AWS IoT 1-Click Devices Service"
+    },
+    {
+      "all_versions": [
+        "2018-05-14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iot1click-projects",
+      "preferred_version": "2018-05-14",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iot1click-projects",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iot1click-projects/2018-05-14/openapi.json",
+      "title": "AWS IoT 1-Click Projects Service"
+    },
+    {
+      "all_versions": [
+        "2017-11-27"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotanalytics",
+      "preferred_version": "2017-11-27",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotanalytics",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotanalytics/2017-11-27/openapi.json",
+      "title": "AWS IoT Analytics"
+    },
+    {
+      "all_versions": [
+        "2020-09-18"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotdeviceadvisor",
+      "preferred_version": "2020-09-18",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotdeviceadvisor",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotdeviceadvisor/2020-09-18/openapi.json",
+      "title": "AWS IoT Core Device Advisor"
+    },
+    {
+      "all_versions": [
+        "2018-07-27"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotevents",
+      "preferred_version": "2018-07-27",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotevents",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotevents/2018-07-27/openapi.json",
+      "title": "AWS IoT Events"
+    },
+    {
+      "all_versions": [
+        "2018-10-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotevents-data",
+      "preferred_version": "2018-10-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotevents-data",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotevents-data/2018-10-23/openapi.json",
+      "title": "AWS IoT Events Data"
+    },
+    {
+      "all_versions": [
+        "2020-11-03"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotfleethub",
+      "preferred_version": "2020-11-03",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotfleethub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotfleethub/2020-11-03/openapi.json",
+      "title": "AWS IoT Fleet Hub"
+    },
+    {
+      "all_versions": [
+        "2018-10-05"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotsecuretunneling",
+      "preferred_version": "2018-10-05",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotsecuretunneling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotsecuretunneling/2018-10-05/openapi.json",
+      "title": "AWS IoT Secure Tunneling"
+    },
+    {
+      "all_versions": [
+        "2019-12-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotsitewise",
+      "preferred_version": "2019-12-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotsitewise",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotsitewise/2019-12-02/openapi.json",
+      "title": "AWS IoT SiteWise"
+    },
+    {
+      "all_versions": [
+        "2018-09-06"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotthingsgraph",
+      "preferred_version": "2018-09-06",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotthingsgraph",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotthingsgraph/2018-09-06/openapi.json",
+      "title": "AWS IoT Things Graph"
+    },
+    {
+      "all_versions": [
+        "2020-11-22"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:iotwireless",
+      "preferred_version": "2020-11-22",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:iotwireless",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/iotwireless/2020-11-22/openapi.json",
+      "title": "AWS IoT Wireless"
+    },
+    {
+      "all_versions": [
+        "2020-07-14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:ivs",
+      "preferred_version": "2020-07-14",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:ivs",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/ivs/2020-07-14/openapi.json",
+      "title": "Amazon Interactive Video Service"
+    },
+    {
+      "all_versions": [
+        "2018-11-14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kafka",
+      "preferred_version": "2018-11-14",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kafka",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kafka/2018-11-14/openapi.json",
+      "title": "Managed Streaming for Kafka"
+    },
+    {
+      "all_versions": [
+        "2019-02-03"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kendra",
+      "preferred_version": "2019-02-03",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kendra",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kendra/2019-02-03/openapi.json",
+      "title": "AWSKendraFrontendService"
+    },
+    {
+      "all_versions": [
+        "2013-12-02"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesis",
+      "preferred_version": "2013-12-02",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesis",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesis/2013-12-02/openapi.json",
+      "title": "Amazon Kinesis"
+    },
+    {
+      "all_versions": [
+        "2017-09-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesis-video-archived-media",
+      "preferred_version": "2017-09-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesis-video-archived-media",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesis-video-archived-media/2017-09-30/openapi.json",
+      "title": "Amazon Kinesis Video Streams Archived Media"
+    },
+    {
+      "all_versions": [
+        "2017-09-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesis-video-media",
+      "preferred_version": "2017-09-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesis-video-media",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesis-video-media/2017-09-30/openapi.json",
+      "title": "Amazon Kinesis Video Streams Media"
+    },
+    {
+      "all_versions": [
+        "2019-12-04"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesis-video-signaling",
+      "preferred_version": "2019-12-04",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesis-video-signaling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesis-video-signaling/2019-12-04/openapi.json",
+      "title": "Amazon Kinesis Video Signaling Channels"
+    },
+    {
+      "all_versions": [
+        "2015-08-14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesisanalytics",
+      "preferred_version": "2015-08-14",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesisanalytics",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesisanalytics/2015-08-14/openapi.json",
+      "title": "Amazon Kinesis Analytics"
+    },
+    {
+      "all_versions": [
+        "2018-05-23"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesisanalyticsv2",
+      "preferred_version": "2018-05-23",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesisanalyticsv2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesisanalyticsv2/2018-05-23/openapi.json",
+      "title": "Amazon Kinesis Analytics"
+    },
+    {
+      "all_versions": [
+        "2017-09-30"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:kinesisvideo",
+      "preferred_version": "2017-09-30",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:kinesisvideo",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/kinesisvideo/2017-09-30/openapi.json",
+      "title": "Amazon Kinesis Video Streams"
+    },
+    {
+      "all_versions": [
         "v1"
       ],
       "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
@@ -3587,6 +6365,120 @@
     },
     {
       "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "authorizedbuyersmarketplace",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:authorizedbuyersmarketplace",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://authorizedbuyersmarketplace.googleapis.com/$discovery/rest?version=v1",
+      "title": "Authorized Buyers Marketplace API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "backupdr",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:backupdr",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://backupdr.googleapis.com/$discovery/rest?version=v1",
+      "title": "Backup and DR Service API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "baremetalsolution",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:baremetalsolution",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://baremetalsolution.googleapis.com/$discovery/rest?version=v2",
+      "title": "Bare Metal Solution API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "batch",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:batch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://batch.googleapis.com/$discovery/rest?version=v1",
+      "title": "Batch API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "beyondcorp",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:beyondcorp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://beyondcorp.googleapis.com/$discovery/rest?version=v1",
+      "title": "BeyondCorp API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "biglake",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:biglake",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://biglake.googleapis.com/$discovery/rest?version=v1",
+      "title": "Lakehouse API"
+    },
+    {
+      "all_versions": [
         "v2"
       ],
       "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
@@ -3603,6 +6495,158 @@
       "spec_format": "google-discovery-v1",
       "spec_url": "https://bigquery.googleapis.com/$discovery/rest?version=v2",
       "title": "BigQuery API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigqueryconnection",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:bigqueryconnection",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigqueryconnection.googleapis.com/$discovery/rest?version=v1",
+      "title": "BigQuery Connection API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigquerydatapolicy",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:bigquerydatapolicy",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigquerydatapolicy.googleapis.com/$discovery/rest?version=v2",
+      "title": "BigQuery Data Policy API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigquerydatatransfer",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:bigquerydatatransfer",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigquerydatatransfer.googleapis.com/$discovery/rest?version=v1",
+      "title": "BigQuery Data Transfer API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigqueryreservation",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:bigqueryreservation",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigqueryreservation.googleapis.com/$discovery/rest?version=v1",
+      "title": "BigQuery Reservation API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigtableadmin",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:bigtableadmin",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigtableadmin.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Bigtable Admin API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "billingbudgets",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:billingbudgets",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://billingbudgets.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Billing Budget API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "binaryauthorization",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:binaryauthorization",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://binaryauthorization.googleapis.com/$discovery/rest?version=v1",
+      "title": "Binary Authorization API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "blockchainnodeengine",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:blockchainnodeengine",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://blockchainnodeengine.googleapis.com/$discovery/rest?version=v1",
+      "title": "Blockchain Node Engine API"
     },
     {
       "all_versions": [
@@ -3644,6 +6688,25 @@
     },
     {
       "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "businessprofileperformance",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:businessprofileperformance",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://businessprofileperformance.googleapis.com/$discovery/rest?version=v1",
+      "title": "Business Profile Performance API"
+    },
+    {
+      "all_versions": [
         "v3"
       ],
       "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
@@ -3671,6 +6734,1298 @@
       ],
       "deprecated_versions": 0,
       "evidence_level": 2,
+      "name": "certificatemanager",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:certificatemanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://certificatemanager.googleapis.com/$discovery/rest?version=v1",
+      "title": "Certificate Manager API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "ces",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:ces",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://ces.googleapis.com/$discovery/rest?version=v1",
+      "title": "Gemini Enterprise for Customer Experience API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "chat",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:chat",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://chat.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Chat API"
+    },
+    {
+      "all_versions": [
+        "v1alpha"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "checks",
+      "preferred_version": "v1alpha",
+      "provider": "google",
+      "service_id": "google:checks",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://checks.googleapis.com/$discovery/rest?version=v1alpha",
+      "title": "Checks API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "chromemanagement",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:chromemanagement",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://chromemanagement.googleapis.com/$discovery/rest?version=v1",
+      "title": "Chrome Management API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "chromepolicy",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:chromepolicy",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://chromepolicy.googleapis.com/$discovery/rest?version=v1",
+      "title": "Chrome Policy API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "chromeuxreport",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:chromeuxreport",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://chromeuxreport.googleapis.com/$discovery/rest?version=v1",
+      "title": "Chrome UX Report API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "chromewebstore",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:chromewebstore",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://chromewebstore.googleapis.com/$discovery/rest?version=v2",
+      "title": "Chrome Web Store API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "civicinfo",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:civicinfo",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://civicinfo.googleapis.com/$discovery/rest?version=v2",
+      "title": "Google Civic Information API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "classroom",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:classroom",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://classroom.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Classroom API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudasset",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudasset",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudasset.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Asset API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudbilling",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudbilling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudbilling.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Billing API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudbuild",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudbuild",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudbuild.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Build API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudchannel",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudchannel",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudchannel.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Channel API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudcommerceprocurement",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudcommerceprocurement",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudcommerceprocurement.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Commerce Partner Procurement API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudcontrolspartner",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudcontrolspartner",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudcontrolspartner.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Controls Partner API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "clouddeploy",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:clouddeploy",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://clouddeploy.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Deploy API"
+    },
+    {
+      "all_versions": [
+        "v1beta1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "clouderrorreporting",
+      "preferred_version": "v1beta1",
+      "provider": "google",
+      "service_id": "google:clouderrorreporting",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://clouderrorreporting.googleapis.com/$discovery/rest?version=v1beta1",
+      "title": "Error Reporting API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudfunctions",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudfunctions",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudfunctions.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Functions API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudidentity",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudidentity",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudidentity.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Identity API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudkms",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudkms",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudkms.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Key Management Service (KMS) API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudlocationfinder",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudlocationfinder",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudlocationfinder.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Location Finder API"
+    },
+    {
+      "all_versions": [
+        "v1alpha"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudnumberregistry",
+      "preferred_version": "v1alpha",
+      "provider": "google",
+      "service_id": "google:cloudnumberregistry",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudnumberregistry.googleapis.com/$discovery/rest?version=v1alpha",
+      "title": "Cloud Number Registry API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudproductregistry",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudproductregistry",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudproductregistry.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Product Registry API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudprofiler",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudprofiler",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudprofiler.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Profiler API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudresourcemanager",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:cloudresourcemanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudresourcemanager.googleapis.com/$discovery/rest?version=v3",
+      "title": "Cloud Resource Manager API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudscheduler",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudscheduler",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudscheduler.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Scheduler API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudsearch",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudsearch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudsearch.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Search API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudshell",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:cloudshell",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudshell.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Shell API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudsupport",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudsupport",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudsupport.googleapis.com/$discovery/rest?version=v2",
+      "title": "Google Cloud Support API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudtasks",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudtasks",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudtasks.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Tasks API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "cloudtrace",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:cloudtrace",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://cloudtrace.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Trace API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "colaboratory",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:colaboratory",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://colaboratory.googleapis.com/$discovery/rest?version=v1",
+      "title": "Colab API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "composer",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:composer",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://composer.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Composer API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "compute",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:compute",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://www.googleapis.com/discovery/v1/apis/compute/v1/rest",
+      "title": "Compute Engine API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "config",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:config",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://config.googleapis.com/$discovery/rest?version=v1",
+      "title": "Infrastructure Manager API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "connectors",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:connectors",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://connectors.googleapis.com/$discovery/rest?version=v2",
+      "title": "Connectors API"
+    },
+    {
+      "all_versions": [
+        "v1alpha1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "contactcenteraiplatform",
+      "preferred_version": "v1alpha1",
+      "provider": "google",
+      "service_id": "google:contactcenteraiplatform",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://contactcenteraiplatform.googleapis.com/$discovery/rest?version=v1alpha1",
+      "title": "Contact Center AI Platform API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "contactcenterinsights",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:contactcenterinsights",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://contactcenterinsights.googleapis.com/$discovery/rest?version=v1",
+      "title": "Contact Center AI Insights API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "container",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:container",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://container.googleapis.com/$discovery/rest?version=v1",
+      "title": "Kubernetes Engine API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "containeranalysis",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:containeranalysis",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://containeranalysis.googleapis.com/$discovery/rest?version=v1",
+      "title": "Container Analysis API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "contentwarehouse",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:contentwarehouse",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://contentwarehouse.googleapis.com/$discovery/rest?version=v1",
+      "title": "Document AI Warehouse API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "css",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:css",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://css.googleapis.com/$discovery/rest?version=v1",
+      "title": "CSS API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "curationpartners",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:curationpartners",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://curationpartners.googleapis.com/$discovery/rest?version=v1",
+      "title": "Curation Partners API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "customsearch",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:customsearch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://customsearch.googleapis.com/$discovery/rest?version=v1",
+      "title": "Custom Search API"
+    },
+    {
+      "all_versions": [
+        "v1beta"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "databasecenter",
+      "preferred_version": "v1beta",
+      "provider": "google",
+      "service_id": "google:databasecenter",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://databasecenter.googleapis.com/$discovery/rest?version=v1beta",
+      "title": "Database Center API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datacatalog",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datacatalog",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datacatalog.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Cloud Data Catalog API"
+    },
+    {
+      "all_versions": [
+        "v1b3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dataflow",
+      "preferred_version": "v1b3",
+      "provider": "google",
+      "service_id": "google:dataflow",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dataflow.googleapis.com/$discovery/rest?version=v1b3",
+      "title": "Dataflow API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dataform",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:dataform",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dataform.googleapis.com/$discovery/rest?version=v1",
+      "title": "Dataform API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datafusion",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datafusion",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datafusion.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Data Fusion API"
+    },
+    {
+      "all_versions": [
+        "v1beta1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datalabeling",
+      "preferred_version": "v1beta1",
+      "provider": "google",
+      "service_id": "google:datalabeling",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datalabeling.googleapis.com/$discovery/rest?version=v1beta1",
+      "title": "Data Labeling API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datalineage",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datalineage",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datalineage.googleapis.com/$discovery/rest?version=v1",
+      "title": "Data Lineage API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datamanager",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datamanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datamanager.googleapis.com/$discovery/rest?version=v1",
+      "title": "Data Manager API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datamigration",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datamigration",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datamigration.googleapis.com/$discovery/rest?version=v1",
+      "title": "Database Migration API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datapipelines",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datapipelines",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datapipelines.googleapis.com/$discovery/rest?version=v1",
+      "title": "Data pipelines API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dataplex",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:dataplex",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dataplex.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Dataplex API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dataportability",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:dataportability",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dataportability.googleapis.com/$discovery/rest?version=v1",
+      "title": "Data Portability API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dataproc",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:dataproc",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dataproc.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Dataproc API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datastore",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datastore",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datastore.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Datastore API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "datastream",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:datastream",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://datastream.googleapis.com/$discovery/rest?version=v1",
+      "title": "Datastream API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "deepreview",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:deepreview",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://deepreview.googleapis.com/$discovery/rest?version=v1",
+      "title": "Deep Review API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "deploymentmanager",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:deploymentmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://deploymentmanager.googleapis.com/$discovery/rest?version=v2",
+      "title": "Cloud Deployment Manager V2 API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "developerconnect",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:developerconnect",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://developerconnect.googleapis.com/$discovery/rest?version=v1",
+      "title": "Developer Connect API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "developerknowledge",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:developerknowledge",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://developerknowledge.googleapis.com/$discovery/rest?version=v1",
+      "title": "Developer Knowledge API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "devicerun",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:devicerun",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://devicerun.googleapis.com/$discovery/rest?version=v1",
+      "title": "Device Run API"
+    },
+    {
+      "all_versions": [
+        "v5"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dfareporting",
+      "preferred_version": "v5",
+      "provider": "google",
+      "service_id": "google:dfareporting",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dfareporting.googleapis.com/$discovery/rest?version=v5",
+      "title": "Campaign Manager 360 API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dialogflow",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:dialogflow",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dialogflow.googleapis.com/$discovery/rest?version=v3",
+      "title": "Dialogflow API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "digitalassetlinks",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:digitalassetlinks",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://digitalassetlinks.googleapis.com/$discovery/rest?version=v1",
+      "title": "Digital Asset Links API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
       "name": "discovery",
       "preferred_version": "v1",
       "provider": "google",
@@ -3679,6 +8034,63 @@
       "spec_format": "google-discovery-v1",
       "spec_url": "https://discovery.googleapis.com/$discovery/rest?version=v1",
       "title": "API Discovery Service"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "discoveryengine",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:discoveryengine",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://discoveryengine.googleapis.com/$discovery/rest?version=v1",
+      "title": "Discovery Engine API"
+    },
+    {
+      "all_versions": [
+        "v5"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "displayvideo",
+      "preferred_version": "v5",
+      "provider": "google",
+      "service_id": "google:displayvideo",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://displayvideo.googleapis.com/$discovery/rest?version=v5",
+      "title": "Display & Video 360 API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dlp",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:dlp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dlp.googleapis.com/$discovery/rest?version=v2",
+      "title": "Sensitive Data Protection (DLP)"
     },
     {
       "all_versions": [
@@ -3720,6 +8132,82 @@
     },
     {
       "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "documentai",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:documentai",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://documentai.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Document AI API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "domains",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:domains",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://domains.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Domains API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "doubleclickbidmanager",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:doubleclickbidmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://doubleclickbidmanager.googleapis.com/$discovery/rest?version=v2",
+      "title": "DoubleClick Bid Manager API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "doubleclicksearch",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:doubleclicksearch",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://doubleclicksearch.googleapis.com/$discovery/rest?version=v2",
+      "title": "Search Ads 360 API"
+    },
+    {
+      "all_versions": [
         "v3"
       ],
       "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
@@ -3736,6 +8224,82 @@
       "spec_format": "google-discovery-v1",
       "spec_url": "https://www.googleapis.com/discovery/v1/apis/drive/v3/rest",
       "title": "Drive API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "driveactivity",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:driveactivity",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://driveactivity.googleapis.com/$discovery/rest?version=v2",
+      "title": "Drive Activity API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "drivelabels",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:drivelabels",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://drivelabels.googleapis.com/$discovery/rest?version=v2",
+      "title": "Drive Labels API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "fitness",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:fitness",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://fitness.googleapis.com/$discovery/rest?version=v1",
+      "title": "Fitness API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "forms",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:forms",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://forms.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Forms API"
     },
     {
       "all_versions": [
@@ -3766,6 +8330,25 @@
       ],
       "deprecated_versions": 0,
       "evidence_level": 2,
+      "name": "iam",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:iam",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://iam.googleapis.com/$discovery/rest?version=v2",
+      "title": "Identity and Access Management (IAM) API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
       "name": "oauth2",
       "preferred_version": "v2",
       "provider": "google",
@@ -3785,6 +8368,25 @@
       ],
       "deprecated_versions": 0,
       "evidence_level": 2,
+      "name": "people",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:people",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://people.googleapis.com/$discovery/rest?version=v1",
+      "title": "People API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
       "name": "pubsub",
       "preferred_version": "v1",
       "provider": "google",
@@ -3793,6 +8395,25 @@
       "spec_format": "google-discovery-v1",
       "spec_url": "https://pubsub.googleapis.com/$discovery/rest?version=v1",
       "title": "Cloud Pub/Sub API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "secretmanager",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:secretmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://secretmanager.googleapis.com/$discovery/rest?version=v1",
+      "title": "Secret Manager API"
     },
     {
       "all_versions": [
@@ -3823,6 +8444,25 @@
       ],
       "deprecated_versions": 0,
       "evidence_level": 2,
+      "name": "slides",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:slides",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://slides.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Slides API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
       "name": "storage",
       "preferred_version": "v1",
       "provider": "google",
@@ -3831,6 +8471,25 @@
       "spec_format": "google-discovery-v1",
       "spec_url": "https://storage.googleapis.com/$discovery/rest?version=v1",
       "title": "Cloud Storage API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "tasks",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:tasks",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://tasks.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Tasks API"
     },
     {
       "all_versions": [
@@ -4671,5 +9330,5 @@
       "title": "ZKAEDI ZCC Sovereign Blackwell AI API"
     }
   ],
-  "total_services": 182
+  "total_services": 416
 }

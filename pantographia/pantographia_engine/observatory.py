@@ -81,9 +81,12 @@ def render_observatory_html(bundle: Dict[str, Any]) -> str:
             "security_controls_passed": len([c for c in security.get("controls", []) if c.get("passed")]),
             "security_controls_total": len(security.get("controls", [])),
             "ed25519_pubkey_fingerprint": bundle.get("ed25519_pubkey_fingerprint", "LOCAL_ONLY"),
+            "chronographia_nc_passed": ((bundle.get("chronographia") or {}).get("synthetic_breaking_negative_control") or {}).get("passed", False),
+            "syllogismos_64d_f1": (((bundle.get("syllogismos") or {}).get("blind_equivalence_tournament") or {}).get("syllogismos_64d_policy_gated") or {}).get("f1", 0.0),
+            "syllogismos_dags": len((bundle.get("syllogismos") or {}).get("autonomous_composed_dags") or []),
             "evidence_distribution": ev_counts,
         },
-        "services": universe.get("services", [])[:220],
+        "services": universe.get("services", [])[:480],
         "endpoints": compact_endpoints,
         "nodes_24d": semantic_graph.get("nodes", [])[:120],
         "wormholes": (wormholes.get("verified_substitutes", []) + wormholes.get("rejected_with_counterexamples", []))[:60],
@@ -109,7 +112,7 @@ def render_observatory_html(bundle: Dict[str, Any]) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
-<title>ZKAEDI PANTOPTES v4.6.0 — Aurora Ascension Observatory</title>
+<title>ZKAEDI PANTOPTES v5.0.0 — PANORAMA INFINITUM Observatory</title>
 <style>
 :root {{
   --bg: #070b12;
@@ -271,7 +274,7 @@ summary {{ cursor: pointer; color: var(--muted); font-size: 12px; margin-top: 8p
 <header>
   <div class="brand">
     <div class="brand-row">
-      <h1>ZKAEDI PANTOPTES Ω v4.6.0 — AURORA ASCENSION</h1>
+      <h1>ZKAEDI PANTOPTES Ω v5.0.0 — PANORAMA INFINITUM</h1>
       <span id="corePill" class="badge ok">CORE: VERIFIED</span>
       <span id="omniPill" class="badge ok">OMNIVERSE: VERIFIED</span>
     </div>
@@ -485,6 +488,7 @@ function renderKpis() {{
 
   document.getElementById("auroraGuide").innerHTML =
     "<div><b>Observed Universe:</b> " + esc(m.total_services) + " services, " + esc(m.total_endpoints) + " endpoints (" + esc(m.endpoints_per_service) + "/svc), " + esc(m.total_schemas) + " schemas, " + esc(m.total_edges) + " $ref edges.</div>" +
+    "<div><b>PANORAMA INFINITUM v5.0:</b> 64D Policy-Gated F1 = " + esc(m.syllogismos_64d_f1) + ", " + esc(m.syllogismos_dags) + " autonomous DAGs, Chronographia breaking-drift NC = " + esc(m.chronographia_nc_passed) + ".</div>" +
     "<div><b>Trust Boundary:</b> RFC 8439 ChaCha20-Poly1305 AEAD vault, Ed25519 pubkey <span class='mono'>" + esc(m.ed25519_pubkey_fingerprint) + "</span>, TOCTOU DNS IP-pinning, SQLite WAL durable budget, allowlist-only HTTP serving.</div>" +
     "<div><b>Verification:</b> " + esc(m.security_controls_passed) + "/" + esc(m.security_controls_total) + " security controls, " + esc(m.z3_proven) + "/8 Z3 invariants, " + esc(m.mutants_killed) + "/" + esc(m.mutants_total) + " AST mutants, " + esc(m.wasm_mismatches) + " WASM32 mismatches.</div>";
 }}

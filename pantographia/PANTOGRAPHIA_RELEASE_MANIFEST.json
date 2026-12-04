@@ -3,21 +3,23 @@
     "ast_mutants_zero_critical_survived": true,
     "baselines_untouched": true,
     "boss_battles_10_of_10": true,
+    "chronographia_nc_passed": true,
     "evidence_ledger_chain_valid": true,
     "nemesis_1m_zero_failures": true,
     "observatory_100pct_endpoints_embedded": true,
     "observatory_zcc_ef7_and_js_valid": true,
-    "omnicatalog_endpoints_ge_1000": true,
-    "omnicatalog_services_ge_100": true,
+    "omnicatalog_endpoints_ge_2000": true,
+    "omnicatalog_services_ge_300": true,
     "polyglotta_supported_12_of_12": true,
     "sdk_live_parity_6_runtimes": true,
     "security_controls_all_passed": true,
+    "syllogismos_64d_f1_ge_085": true,
     "synapsis_verified_wormhole_and_counterexamples": true,
     "wasm32_1024_zero_mismatches": true,
     "z3_8_invariants_and_2_nc": true
   },
   "core_release_status": "VERIFIED",
-  "generated_at": "2026-12-04T12:31:44.734847Z",
+  "generated_at": "2026-12-04T14:30:32.177374Z",
   "honest_gap_inventory": [
     {
       "component": "gRPC HTTP/2 binary Protobuf adapter",
@@ -35,31 +37,31 @@
       "status": "VERIFIED"
     },
     {
-      "component": "External CA / Sigstore Rekor transparency log",
-      "reason": "Pinned externally in public GitHub Gist + Release; third-party hardware CA/Sigstore Rekor upload not executed",
-      "status": "PARTIAL"
+      "component": "Sigstore OIDC Build Provenance Attestation",
+      "reason": "Generated via GitHub Actions actions/attest-build-provenance@v2 on push to main",
+      "status": "CI_CONFIGURED"
     }
   ],
   "metrics_summary": {
     "ast_mutants_killed": "28/28",
     "bosses_defeated": 10,
-    "endpoints_per_service": 5.98,
-    "ledger_entries": 125,
-    "ledger_tail_sha256": "344eb9e486db867eacdee05ce3c8a7cc2191f11b1f2138f45c1eaa2e7a2864dc",
-    "live_public_services": 180,
+    "endpoints_per_service": 4.93,
+    "ledger_entries": 156,
+    "ledger_tail_sha256": "c17f21cc88b7ccf9d2b2c27f3c5546d3215a4c029829a1c8ef3cf5f045ae697b",
+    "live_public_services": 414,
     "local_sovereign_services": 2,
     "nemesis_cases": 1000000,
     "protocols_not_supported": 0,
     "protocols_verified": 12,
     "security_controls_passed": 18,
-    "total_endpoints": 1089,
-    "total_schemas": 2002,
-    "total_services": 182,
+    "total_endpoints": 2049,
+    "total_schemas": 3482,
+    "total_services": 416,
     "wasm32_parity": "1024/1024 (mismatches=0)",
     "z3_invariants_proven": "8/8"
   },
   "omniverse_full_target_status": "VERIFIED",
-  "platform": "ZKAEDI PANTOGRAPHIA OMEGA v4.6.0",
+  "platform": "ZKAEDI PANTOGRAPHIA OMEGA v5.0.0 \u2014 PANORAMA INFINITUM",
   "preserved_baselines": {
     "chartographia": {
       "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia",
@@ -80,7 +82,7 @@
       "verified": true
     }
   },
-  "schema": "zkaedi.pantographia.release_manifest.v46",
+  "schema": "zkaedi.pantographia.release_manifest.v5",
   "signing_metadata": {
     "asymmetric_algorithm": "Ed25519 (RFC 8032)",
     "ed25519_pubkey_file": "PANTOGRAPHIA_RELEASE_PUBKEY.pem",
@@ -89,5 +91,5 @@
     "ledger_hmac_key_fingerprint": "f8d683c89ba62ad6",
     "scope": "LOCAL_ED25519_ASYMMETRIC_AND_HMAC_LEDGER"
   },
-  "version": "4.6.0"
+  "version": "5.0.0"
 }

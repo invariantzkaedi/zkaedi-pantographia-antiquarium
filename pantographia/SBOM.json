@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:31:44.726783Z",
+  "generated_at": "2026-12-04T14:30:32.168798Z",
   "package": "zkaedi-pantographia-omega",
   "runtime_dependencies": {
     "compilers_absent_not_supported": [],
@@ -16,7 +16,7 @@
       "z3-solver"
     ]
   },
-  "schema": "zkaedi.pantographia.sbom.v46",
-  "version": "4.6.0",
+  "schema": "zkaedi.pantographia.sbom.v5",
+  "version": "5.0.0",
   "zero_hidden_installs": true
 }

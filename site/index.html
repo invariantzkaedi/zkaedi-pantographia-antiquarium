@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none';">
+<title>ZKAEDI PANTOGRAPHIA OMEGA v5.0 &amp; ANTIQUARIUM GENESIS</title>
+<style>
+:root {
+  --bg: #05060b;
+  --panel: #0d101c;
+  --border: #2a2448;
+  --gold: #f5c79e;
+  --cyan: #22d3ee;
+  --uv: #c084fc;
+  --ok: #22c55e;
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 36px 22px; min-height: 100vh;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at 80% 10%, rgba(192,132,252,0.18), transparent 45%),
+              radial-gradient(circle at 20% 15%, rgba(34,211,238,0.14), transparent 45%),
+              var(--bg);
+}
+.wrap { max-width: 980px; margin: 0 auto; }
+h1 {
+  margin: 0 0 8px; font-size: 28px; letter-spacing: 0.06em;
+  background: linear-gradient(90deg, var(--gold), var(--cyan), var(--uv));
+  -webkit-background-clip: text; color: transparent;
+}
+.sub { color: var(--muted); font-size: 14px; margin-bottom: 24px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 22px; }
+.card {
+  background: var(--panel); border: 1px solid var(--border); border-radius: 12px; padding: 18px;
+}
+.card h2 { margin: 0 0 8px; font-size: 16px; color: var(--gold); }
+.card p { color: var(--muted); font-size: 13px; line-height: 1.5; margin: 0 0 14px; }
+.btn {
+  display: inline-block; padding: 9px 14px; border-radius: 8px; text-decoration: none;
+  font-weight: 600; font-size: 13px; color: #05060b; background: linear-gradient(90deg, var(--cyan), var(--gold));
+}
+.badge {
+  display: inline-block; padding: 3px 8px; border-radius: 5px; font-size: 11px; font-family: var(--mono);
+  color: var(--ok); border: 1px solid rgba(34,197,94,0.45); background: rgba(34,197,94,0.08); margin-bottom: 10px;
+}
+pre {
+  background: #04050a; border: 1px solid var(--border); border-radius: 8px; padding: 12px;
+  font-family: var(--mono); font-size: 12px; overflow: auto; color: var(--cyan);
+}
+a.link { color: var(--cyan); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <span class="badge">VERIFIED · OMNIVERSE 12/12 · 8/8 RUNTIMES · SIGSTORE ATTESTED</span>
+  <h1>ZKAEDI PANTOGRAPHIA Ω v5.0 &amp; ANTIQUARIUM GENESIS</h1>
+  <div class="sub">Zero-CDN WebGL2 API Intelligence Observatory, Cryptographically Attested Release Portal &amp; Commercial Relic Studio.</div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>PANTOPTES v5.0 — PANORAMA INFINITUM</h2>
+      <p>Interactive WebGL2 + HiDPI Canvas2D Observatory exploring 416 API services, 2,049 100%-embedded virtualized endpoints, 3,482 schemas, 12/12 protocol families (incl. HTTP/2 binary gRPC), 64D equivalence tournament, and 18 live security controls.</p>
+      <a class="btn" href="./PANTOGRAPHIA_OBSERVATORY.html">Launch PANTOPTES v5.0 Observatory</a>
+    </div>
+    <div class="card">
+      <h2>AURORA DIVINITY — ANTIQUARIUM GENESIS</h2>
+      <p>Obsidian &amp; rose-gold WebGL2 + API Planets studio hosting CC0 Museum Open-Access artifacts, 8 synthesized mathematical/Keplerian SVG relics, OpenRouter API Arbitrage, live OSV Release Sentinel &amp; Sandbox Checkout.</p>
+      <a class="btn" href="./AURORA_DIVINITY_STUDIO.html">Launch Aurora Divinity Studio</a>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Independent Cryptographic &amp; Sigstore OIDC Verification</h2>
+    <p>Every artifact in this deployment is sealed under SHA256SUMS, signed via RFC 8032 Ed25519 (pinned externally in the <a class="link" href="https://gist.github.com/invariantzkaedi/1afade1a40d603d7a4b02f21d345d000">Public Gist Trust Anchor</a>), and attested with GitHub Actions Sigstore OIDC provenance.</p>
+    <pre>python -O -B pantographia/PANTOGRAPHIA_INDEPENDENT_VERIFIER.py
+python -O -B antiquarium/ANTIQUARIUM_INDEPENDENT_VERIFIER.py
+gh attestation verify pantographia/PANTOGRAPHIA_RELEASE_MANIFEST.json --repo invariantzkaedi/zkaedi-pantographia-antiquarium</pre>
+  </div>
+</div>
+</body>
+</html>

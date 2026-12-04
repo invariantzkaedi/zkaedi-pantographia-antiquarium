@@ -284,3 +284,75 @@ class SandboxCommerceEngine:
             "sample_authorized_download": comm_dl,
             "unit_economics": unit_economics,
         }
+
+    def unlock_all_commercial_packs(
+        self,
+        relic_report: Dict[str, Any],
+        chry_report: Dict[str, Any],
+        sent_report: Dict[str, Any],
+    ) -> Dict[str, Any]:
+        """Unlock and materialize all 6 SKU bundles + Ed25519 receipts to exports/commercial_unlocked/."""
+        import hashlib
+        out_dir = self.root / "exports" / "commercial_unlocked"
+        ent_dir = out_dir / "entitlements"
+        relics_out = out_dir / "relics"
+        ent_dir.mkdir(parents=True, exist_ok=True)
+        relics_out.mkdir(parents=True, exist_ok=True)
+
+        # Write all 8 SVG relics + provenance/intelligence packs
+        written_files: List[Path] = []
+        for r in (relic_report.get("synthesized_relics") or []):
+            p = relics_out / f"{r['relic_id']}.svg"
+            p.write_text(r["svg"], encoding="utf-8")
+            written_files.append(p)
+
+        for name, obj in (
+            ("cc0_museum_manifest.json", relic_report.get("museum_cc0_artifacts") or []),
+            ("chrysopoeia_arbitrage.json", chry_report),
+            ("exomartyria_sentinel.json", sent_report),
+        ):
+            p = out_dir / name
+            p.write_text(json.dumps(obj, indent=2, sort_keys=True, ensure_ascii=True) + "\n", encoding="utf-8")
+            written_files.append(p)
+
+        # Copy LICENSE_PROVENANCE.json cleanly into bundle root
+        prov_src = self.root / "exports" / "relic_packs" / "LICENSE_PROVENANCE.json"
+        prov_dst = out_dir / "LICENSE_PROVENANCE.json"
+        prov_dst.write_bytes(prov_src.read_bytes())
+        written_files.append(prov_dst)
+
+        # Issue verified Ed25519 sandbox unlock receipts for all 6 SKUs
+        entitlements_summary: List[Dict[str, Any]] = []
+        for prod in PRODUCT_CATALOG:
+            sku = prod["sku"]
+            receipt = self.sandbox_checkout(sku, "local-commercial-unlock@zkaedi.local")
+            dl = self.verify_and_authorize_download(sku, receipt)
+            ep = ent_dir / f"{sku}_entitlement.json"
+            ep.write_text(json.dumps({"receipt": receipt, "authorized_download": dl}, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+            written_files.append(ep)
+            entitlements_summary.append({
+                "sku": sku,
+                "tier": prod["tier"],
+                "order_id": receipt["entitlement"]["order_id"],
+                "authorized": dl["authorized"],
+                "bundle_sha256": dl["bundle_sha256"],
+            })
+
+        manifest = {
+            "schema": "zkaedi.antiquarium.commercial_unlock.v1",
+            "mode": "LOCAL_SANDBOX_UNLOCK_REALIZED_REVENUE_0",
+            "generated_at": utc_now_iso(),
+            "unlocked_skus": len(entitlements_summary),
+            "entitlements": entitlements_summary,
+            "file_hashes": {
+                str(p.relative_to(out_dir).as_posix()): hashlib.sha256(p.read_bytes()).hexdigest()
+                for p in sorted(written_files)
+            },
+        }
+        (out_dir / "UNLOCK_MANIFEST.json").write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8")
+        self.ledger.append("COMMERCIAL_PACKS_UNLOCKED_LOCALLY", {
+            "unlocked_skus": len(entitlements_summary),
+            "unlocked_files": len(written_files),
+            "mode": "LOCAL_SANDBOX_UNLOCK_REALIZED_REVENUE_0",
+        })
+        return manifest

@@ -1,0 +1,35 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "e359c9d9ae2ae8738e4ed8997095dde2892cc0eba851f235dcc1a71f0556d4c8",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "FULL_COMMERCIAL_ASSET_BUNDLE.json",
+        "LICENSE_PROVENANCE.json",
+        "EXOMARTYRIA_SENTINEL_REPORT.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "pantographia-sovereign-bundle",
+      "tier": "COMMERCIAL"
+    },
+    "sku": "pantographia-sovereign-bundle",
+    "tier": "COMMERCIAL"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "FULL_COMMERCIAL_ASSET_BUNDLE.json",
+        "LICENSE_PROVENANCE.json",
+        "EXOMARTYRIA_SENTINEL_REPORT.json"
+      ],
+      "issued_at": "2026-12-04T14:31:10.203475Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-73C7BB479DA6",
+      "sku": "pantographia-sovereign-bundle",
+      "tier": "COMMERCIAL"
+    },
+    "signature_b64": "2kZBLot2+AKa4CJf+T8SnxbXR5zXpTRuUF1wniyQ2vwVQOdlZoWU5uFa0ZInxFekvJS64fcbdmZ2J27+wHB3AA=="
+  }
+}

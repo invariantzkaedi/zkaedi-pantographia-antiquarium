@@ -1,6 +1,6 @@
 {
   "critical_surviving_mutants": 0,
-  "generated_at": "2026-12-04T12:31:44.428945Z",
+  "generated_at": "2026-12-04T14:30:31.838907Z",
   "kill_rate": 1.0,
   "killed": 28,
   "mutants": [
@@ -234,49 +234,49 @@
       {
         "cases": 66666,
         "category": "false_positive_endpoint",
-        "elapsed_ms": 19.88,
+        "elapsed_ms": 20.49,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "invalid_schema",
-        "elapsed_ms": 20.53,
+        "elapsed_ms": 24.06,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "ignored_fields",
-        "elapsed_ms": 234.53,
+        "elapsed_ms": 234.12,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "streaming_corruption",
-        "elapsed_ms": 44.57,
+        "elapsed_ms": 43.21,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "malformed_serialization",
-        "elapsed_ms": 52.66,
+        "elapsed_ms": 52.88,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "credential_leakage",
-        "elapsed_ms": 254.72,
+        "elapsed_ms": 161.39,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "policy_violations",
-        "elapsed_ms": 154.36,
+        "elapsed_ms": 152.89,
         "failed": 0,
         "passed": 66666
       },
@@ -290,56 +290,56 @@
       {
         "cases": 66666,
         "category": "concurrent_budget_reservation",
-        "elapsed_ms": 5.56,
+        "elapsed_ms": 5.52,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "recursive_cycles",
-        "elapsed_ms": 10.0,
+        "elapsed_ms": 9.34,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "corrupted_evidence",
-        "elapsed_ms": 263.66,
+        "elapsed_ms": 250.44,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "false_semantic_equivalence",
-        "elapsed_ms": 325.27,
+        "elapsed_ms": 288.11,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "retry_duplication",
-        "elapsed_ms": 16.39,
+        "elapsed_ms": 15.85,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "historical_drift",
-        "elapsed_ms": 4.95,
+        "elapsed_ms": 4.89,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66676,
         "category": "invalid_signatures",
-        "elapsed_ms": 128.78,
+        "elapsed_ms": 126.9,
         "failed": 0,
         "passed": 66676
       }
     ],
     "seed": 20261204,
     "total_cases": 1000000,
-    "total_elapsed_sec": 1.539,
+    "total_elapsed_sec": 1.393,
     "total_failed": 0,
     "total_passed": 1000000
   },

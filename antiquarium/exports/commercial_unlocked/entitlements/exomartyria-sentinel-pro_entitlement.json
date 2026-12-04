@@ -1,0 +1,33 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "dca03bb795af51c61b20b42a6b56f6c383cc66332d23df66cc088313f2835855",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "EXOMARTYRIA_SENTINEL_REPORT.json",
+        "ed25519_verification_receipt.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "exomartyria-sentinel-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "sku": "exomartyria-sentinel-pro",
+    "tier": "PROFESSIONAL"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "EXOMARTYRIA_SENTINEL_REPORT.json",
+        "ed25519_verification_receipt.json"
+      ],
+      "issued_at": "2026-12-04T14:31:10.074183Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-6F9FC8790B81",
+      "sku": "exomartyria-sentinel-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "signature_b64": "p+CG/t1zQyed0y+1B+XqWIR5uHXNlNdWHGjzX3cu6ZflJHlHRe+JcmJjy9EPsuxq+maPjh0tavD+rnP0RPypCQ=="
+  }
+}

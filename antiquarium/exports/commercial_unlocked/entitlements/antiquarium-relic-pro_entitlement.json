@@ -1,0 +1,35 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "2e70af2a0ce9aa20bbc94604b8f8ef680c89f56592475de1fdc4839fe7d2db79",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "cc0_museum_manifest.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "antiquarium-relic-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "sku": "antiquarium-relic-pro",
+    "tier": "PROFESSIONAL"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "cc0_museum_manifest.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "issued_at": "2026-12-04T14:31:09.683940Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-A44B37F45D48",
+      "sku": "antiquarium-relic-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "signature_b64": "SX10el8p63ghDgqFg/3m6hwqAfq323vsKxOj4XUYgSO5WNQLlZ8fgCw6ieESNCRqNts71c/QQIW80Prc6j9DCw=="
+  }
+}

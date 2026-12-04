@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:31:55.390824Z",
+  "generated_at": "2026-12-04T14:31:05.614598Z",
   "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
   "museum_cc0_artifacts": [
     {
@@ -97,7 +97,7 @@
   "museum_sources": [
     {
       "cc0_count": 7,
-      "connected_peer_ip": "2606:4700:10::ac42:a5e1",
+      "connected_peer_ip": "2606:4700:10::6814:2852",
       "http_status": 200,
       "source": "Art Institute of Chicago Public API",
       "url": "https://api.artic.edu/api/v1/artworks/search?q=ancient+gold&limit=8&fields=id,title,date_display,artist_display,is_public_domain,place_of_origin,medium_display,api_link"

@@ -1,0 +1,37 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "831fb1916468bfdcb38969acdc26d29453e982d74d0a2fecf4843ab38596e8e1",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "chrysopoeia_arbitrage.json",
+        "exomartyria_sentinel.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "antiquarium-commercial-studio",
+      "tier": "COMMERCIAL"
+    },
+    "sku": "antiquarium-commercial-studio",
+    "tier": "COMMERCIAL"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "chrysopoeia_arbitrage.json",
+        "exomartyria_sentinel.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "issued_at": "2026-12-04T14:31:09.817979Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-B187C5B9FB97",
+      "sku": "antiquarium-commercial-studio",
+      "tier": "COMMERCIAL"
+    },
+    "signature_b64": "y7UiDbYmFOHsdu4XwOHudX2R3lyAdZ9Y9ACjQQzqzyCxmlYq8zBPsTUEL4QSZSDjRqQavCWtO05EYV3vHWtrCA=="
+  }
+}

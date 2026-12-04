@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:31:39.668795Z",
+  "generated_at": "2026-12-04T14:30:27.358749Z",
   "schema": "zkaedi.pantographia.differential_report.v4",
   "sdk_live_cross_runtime_parity": true,
   "synapsis_endpoint_differentials": [
@@ -7,8 +7,8 @@
       "D_differential_agreement": 1.0,
       "E_evidence_strength": 0.88,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 1.0,
-      "W_composite": 0.88,
+      "S_similarity": 0.999999,
+      "W_composite": 0.879999,
       "case": "primary_vs_secondary_items_get",
       "counterexample": null,
       "policy_reasons": [],
@@ -20,8 +20,8 @@
       "D_differential_agreement": 0.2,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.946088,
-      "W_composite": 0.132452,
+      "S_similarity": 0.946112,
+      "W_composite": 0.132456,
       "case": "v1_vs_v2_schema_drift",
       "counterexample": {
         "only_a": [
@@ -43,7 +43,7 @@
       "D_differential_agreement": 0.0,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 0.0,
-      "S_similarity": 0.825283,
+      "S_similarity": 0.825282,
       "W_composite": 0.0,
       "case": "false_wormhole_get_vs_delete",
       "counterexample": {
@@ -62,8 +62,8 @@
       "D_differential_agreement": 0.1,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.999991,
-      "W_composite": 0.069999,
+      "S_similarity": 1.0,
+      "W_composite": 0.07,
       "case": "unit_mismatch_usd_vs_cents",
       "counterexample": {
         "a_amount": 1.25,

@@ -49,40 +49,40 @@
       "url": "https://api.osv.dev/v1/query"
     }
   ],
-  "generated_at": "2026-12-04T12:31:56.884455Z",
+  "generated_at": "2026-12-04T14:31:07.676749Z",
   "live_public_probes": [
     {
-      "connected_peer_ip": "2606:4700::6812:373",
-      "elapsed_ms": 335.494,
+      "connected_peer_ip": "2606:4700::6812:273",
+      "elapsed_ms": 279.057,
       "http_status": 200,
       "key": "openrouter_models",
-      "models_discovered": 469,
+      "models_discovered": 470,
       "url": "https://openrouter.ai/api/v1/models"
     },
     {
-      "connected_peer_ip": "2001:df6:7280::92:202",
-      "elapsed_ms": 324.841,
+      "connected_peer_ip": "2001:df6:7280::92:201",
+      "elapsed_ms": 542.588,
       "http_status": 200,
       "key": "mempool_fees",
       "sample": {
         "fastestFee": 3,
         "halfHourFee": 3,
-        "hourFee": 3,
+        "hourFee": 1,
         "minimumFee": 1
       },
       "url": "https://mempool.space/api/v1/fees/recommended"
     },
     {
-      "alerts_count": 19,
-      "connected_peer_ip": "2600:1406:2e00:29::45c0:8b5f",
-      "elapsed_ms": 259.214,
+      "alerts_count": 20,
+      "connected_peer_ip": "2600:1406:2e00:29::45c0:8b5b",
+      "elapsed_ms": 585.977,
       "http_status": 200,
       "key": "nws_ca_alerts",
       "url": "https://api.weather.gov/alerts/active?area=CA"
     },
     {
       "connected_peer_ip": "2600:1f12:18a:7d01:880f:eace:7752:2c4e",
-      "elapsed_ms": 321.358,
+      "elapsed_ms": 304.721,
       "http_status": 200,
       "key": "openfda_recalls",
       "results_count": 3,
@@ -199,10 +199,10 @@
         "prompt_usd_per_1m": 0.0
       }
     ],
-    "priced_128k_models": 407,
-    "total_models": 469
+    "priced_128k_models": 408,
+    "total_models": 470
   },
-  "pantographia_services_indexed": 182,
+  "pantographia_services_indexed": 416,
   "pantographia_verified_wormholes": 1,
   "schema": "zkaedi.chrysopoeia.arbitrage_report.v1",
   "shared_ingestion_blueprints": [

@@ -40,6 +40,8 @@ REQUIRED_DELIVERABLES = [
     "PANTOGRAPHIA_EVIDENCE_LEDGER.jsonl",
     "PANTOGRAPHIA_SEMANTIC_GRAPH.json",
     "PANTOGRAPHIA_WORMHOLE_REPORT.json",
+    "PANTOGRAPHIA_CHRONOGRAPHIA_REPORT.json",
+    "PANTOGRAPHIA_SYLLOGISMOS_REPORT.json",
     "PANTOGRAPHIA_COST_REPORT.json",
     "PANTOGRAPHIA_SECURITY_REPORT.json",
     "PANTOGRAPHIA_MUTATION_REPORT.json",
@@ -257,12 +259,21 @@ def main() -> int:
         return json.loads((PANTOGRAPHIA_ROOT / name).read_text(encoding="utf-8"))
 
     univ = _load("PANTOGRAPHIA_API_UNIVERSE.json")
-    if univ.get("total_services", 0) < 100:
-        failures.append(f"total_services < 100: {univ.get('total_services')}")
+    if univ.get("total_services", 0) < 300:
+        failures.append(f"total_services < 300: {univ.get('total_services')}")
 
     endpoints_reg = _load("PANTOGRAPHIA_ENDPOINT_REGISTRY.json")
-    if endpoints_reg.get("total_endpoints", 0) < 1000:
-        failures.append(f"total_endpoints < 1000: {endpoints_reg.get('total_endpoints')}")
+    if endpoints_reg.get("total_endpoints", 0) < 2000:
+        failures.append(f"total_endpoints < 2000: {endpoints_reg.get('total_endpoints')}")
+
+    chrono = _load("PANTOGRAPHIA_CHRONOGRAPHIA_REPORT.json")
+    if not (chrono.get("synthetic_breaking_negative_control") or {}).get("passed"):
+        failures.append("CHRONOGRAPHIA synthetic breaking-migration negative control failed")
+
+    syllo = _load("PANTOGRAPHIA_SYLLOGISMOS_REPORT.json")
+    syllo_f1 = ((syllo.get("blind_equivalence_tournament") or {}).get("syllogismos_64d_policy_gated") or {}).get("f1", 0.0)
+    if syllo_f1 < 0.85 or len(syllo.get("autonomous_composed_dags") or []) < 3:
+        failures.append(f"SYLLOGISMOS 64D tournament or DAG composer gate failed: f1={syllo_f1}")
 
     proto = _load("PANTOGRAPHIA_PROTOCOL_MATRIX.json")
     if proto.get("verified_families") != 12 or proto.get("not_supported_families") != 0 or proto.get("failed_families") != 0:
@@ -315,8 +326,8 @@ def main() -> int:
     csp_ok = bool(re.search(r'<meta\s+http-equiv=["\']Content-Security-Policy["\'][^>]+default-src\s+\'none\'', obs_html, flags=re.IGNORECASE))
     if len(scripts) != 1 or len(inlines) != 0 or len(ext) != 0 or not csp_ok:
         failures.append(f"Observatory ZCC-EF-7/CSP failed: scripts={len(scripts)} inlines={len(inlines)} ext={len(ext)} csp={csp_ok}")
-    if "v4.6.0" not in obs_html or "webglcontextlost" not in obs_html:
-        failures.append("Observatory missing v4.6.0 header or webglcontextlost handler")
+    if "v5.0.0" not in obs_html or "webglcontextlost" not in obs_html:
+        failures.append("Observatory missing v5.0.0 header or webglcontextlost handler")
     m_data = re.search(r"const DATA = (\{.*?\});\s*\r?\n", obs_html, flags=re.DOTALL)
     if not m_data:
         failures.append("Observatory DATA JSON block missing")

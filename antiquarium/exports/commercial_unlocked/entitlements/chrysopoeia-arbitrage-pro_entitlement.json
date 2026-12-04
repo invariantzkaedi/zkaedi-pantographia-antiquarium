@@ -1,0 +1,33 @@
+{
+  "authorized_download": {
+    "authorized": true,
+    "bundle_sha256": "550fef94915ddc77770c80ff8f1490e1268a6ff3074e50d44fcbfd2746a1829d",
+    "manifest": {
+      "authorized": true,
+      "deliverables": [
+        "CHRYSOPOEIA_ARBITRAGE_REPORT.json",
+        "commercial_rights_catalog.json"
+      ],
+      "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+      "sku": "chrysopoeia-arbitrage-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "sku": "chrysopoeia-arbitrage-pro",
+    "tier": "PROFESSIONAL"
+  },
+  "receipt": {
+    "entitlement": {
+      "buyer_ref": "local-commercial-unlock@zkaedi.local",
+      "deliverables": [
+        "CHRYSOPOEIA_ARBITRAGE_REPORT.json",
+        "commercial_rights_catalog.json"
+      ],
+      "issued_at": "2026-12-04T14:31:09.960882Z",
+      "mode": "SANDBOX_MODE_NO_CHARGE",
+      "order_id": "SANDBOX-E4B346166845",
+      "sku": "chrysopoeia-arbitrage-pro",
+      "tier": "PROFESSIONAL"
+    },
+    "signature_b64": "qCqU3ZzMsWDZM0fYG2XKmZ523GzY6hJ7BJMIV/P+97/8EGBjZn93MTzA/GrFGACqR61wkINqr8u1zrJLm28kBQ=="
+  }
+}

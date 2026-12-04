@@ -10,6 +10,7 @@
 !chartographia
 !ZKAEDI_APEIRON_III_HYPERSTASIS
 !antiquarium
+!site
 **/__pycache__/
 **/*.pyc
 !ZKAEDI_APEIRON_III_HYPERSTASIS/analysis/__pycache__/

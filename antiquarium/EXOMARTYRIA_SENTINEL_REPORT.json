@@ -1,17 +1,17 @@
 {
   "api_schema_drift": {
-    "endpoints_tracked": 1089,
+    "endpoints_tracked": 2049,
     "live_drift_status": "CLEAN_NO_BREAKING_DRIFT",
     "negative_control_removed_endpoint": "1forge.com:1forge.com:0.0.1:GET:/quotes",
     "negative_control_synthetic_breaking_drift_detected": true,
-    "schemas_tracked": 2002,
-    "structural_sha256": "2d3d026f75e98dfeb03da9bd0ad54a1cd252a3bc8c63ae0b13741d43cc249050"
+    "schemas_tracked": 3482,
+    "structural_sha256": "3466cc0b540cf068b6bf13da3f53be7f7267b890e5cf6f2bb3e3754b0159c524"
   },
-  "generated_at": "2026-12-04T12:31:58.135144Z",
+  "generated_at": "2026-12-04T14:31:09.445269Z",
   "osv_dependency_intelligence": [
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:815::2013",
+      "connected_peer_ip": "2607:f8b0:4005:808::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "urllib3",
@@ -28,7 +28,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:815::2013",
+      "connected_peer_ip": "2607:f8b0:4005:808::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "cryptography",
@@ -45,7 +45,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:815::2013",
+      "connected_peer_ip": "2607:f8b0:4005:808::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "fastapi",
@@ -61,9 +61,9 @@
     "ed25519_signature_valid": true,
     "ed25519_tamper_rejected": true,
     "ledger_chain_valid": true,
-    "ledger_entries": 125,
-    "target_release": "ZKAEDI PANTOGRAPHIA OMEGA v4.6.0",
-    "version": "4.6.0"
+    "ledger_entries": 156,
+    "target_release": "ZKAEDI PANTOGRAPHIA OMEGA v5.0.0 \u2014 PANORAMA INFINITUM",
+    "version": "5.0.0"
   },
   "schema": "zkaedi.exomartyria.release_sentinel.v1",
   "subscription_monitoring_tiers": [

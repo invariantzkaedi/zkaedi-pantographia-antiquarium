@@ -1,13 +1,13 @@
 {
   "formula": "W(A,B) = S(A,B) * D(A,B) * E(A,B) * P(A,B)",
-  "generated_at": "2026-12-04T12:31:35.223932Z",
+  "generated_at": "2026-12-04T14:30:21.110253Z",
   "rejected_with_counterexamples": [
     {
       "D_differential_agreement": 0.2,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.946088,
-      "W_composite": 0.132452,
+      "S_similarity": 0.946112,
+      "W_composite": 0.132456,
       "counterexample": {
         "only_a": [
           "name",
@@ -28,7 +28,7 @@
       "D_differential_agreement": 0.0,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 0.0,
-      "S_similarity": 0.825283,
+      "S_similarity": 0.825282,
       "W_composite": 0.0,
       "counterexample": {
         "a_method": "GET",
@@ -46,8 +46,8 @@
       "D_differential_agreement": 0.1,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.999991,
-      "W_composite": 0.069999,
+      "S_similarity": 1.0,
+      "W_composite": 0.07,
       "counterexample": {
         "a_amount": 1.25,
         "a_unit": "USD",
@@ -811,8 +811,8 @@
       "D_differential_agreement": 1.0,
       "E_evidence_strength": 0.88,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 1.0,
-      "W_composite": 0.88,
+      "S_similarity": 0.999999,
+      "W_composite": 0.879999,
       "counterexample": null,
       "policy_reasons": [],
       "source": "lab_primary:items:v1:GET:/v1/items",
