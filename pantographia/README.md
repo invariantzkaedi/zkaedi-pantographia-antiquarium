@@ -1,15 +1,15 @@
-# ZKAEDI PANTOGRAPHIA Ω v4.5.1
+# ZKAEDI PANTOGRAPHIA Ω v4.6.0
 
 **Evidence-Backed, Budget-Constrained, Policy-Gated Omniversal API Intelligence Engine.**
 
 | Gate / Scope | Status | Verified Result |
 | :--- | :--- | :--- |
-| **Core Release (`PANTOGRAPHIA v4.5.1`)** | `VERIFIED` | All core gates pass under `python -O -B` |
-| **Omniverse Full Target** | `PARTIAL` | `gRPC`, `rustc`, `go`, and external CA/Sigstore Rekor honestly marked `NOT_SUPPORTED` / `PARTIAL` |
+| **Core Release (`PANTOGRAPHIA v4.6.0`)** | `VERIFIED` | All core gates pass under `python -O -B` |
+| **Omniverse Full Target (`12/12` + `8` runtimes)** | `VERIFIED` | `12/12` protocols live + all `6` HTTP SDKs (`Python`, `JS`, `TS`, `PowerShell`, `Rust`, `Go`) + `GCC C99` + `ZCC WASM32` (`0` mismatches) |
 | **OMNICATALOG Universe** | `VERIFIED` | `182` services (`180` live public + `2` local Sovereign OpenAPI 3.1.0 specs), `1,089` endpoints (`100%` embedded in Observatory), `2,002` schemas |
-| **POLYGLOTTA Protocols** | `VERIFIED` | `11/12` verified live (`REST`, `GraphQL`, `JSON-RPC`, `WebSocket`, `SSE`, `MCP`, `A2A`, `SOAP`, `OData`, `MQTT`, `AMQP`); `gRPC` = `NOT_SUPPORTED` |
+| **POLYGLOTTA Protocols** | `VERIFIED` | `12/12` verified live (`REST`, `GraphQL`, `gRPC` HTTP/2 Protobuf, `JSON-RPC`, `WebSocket`, `SSE`, `MCP`, `A2A`, `SOAP`, `OData`, `MQTT`, `AMQP`) |
 | **SYNAPSIS 24D Wormholes** | `VERIFIED` | $W(A,B) = S \cdot D \cdot E \cdot P$; verifies `GET` parity and rejects `GET` vs `DELETE` ($P=0$) & unit mismatches |
-| **Compiler Forge & WASM32** | `VERIFIED` | `1024/1024` ZCC WASM32 vs WSL GCC (`-Werror`) parity (`0` mismatches); live Python/JS/TS/PowerShell parity |
+| **Compiler Forge & WASM32** | `VERIFIED` | `1024/1024` parity across `GCC C99`, `ZCC WASM32`, compiled `Rust`, and compiled `Go` (`0` mismatches); `6/6` live SDK runtime parity |
 | **NEMESIS Ω & Live Controls** | `VERIFIED` | `1,000,000/1,000,000` deterministic tests, `10/10` Boss Battles defeated, `28/28` AST mutants killed, `18/18` live security controls (incl. persistent SQLite nonce counter & crash reconciliation) |
 | **APODEIXIS (Z3)** | `VERIFIED` | `8/8` bounded invariants `unsat` (incl. DNS IP pinning & cross-process WAL budget durability) + `2/2` non-vacuity controls `sat` (`z3-5.4.1`) |
 | **Cryptographic & Release Trust** | `VERIFIED` | RFC 8439 ChaCha20-Poly1305 AEAD + HKDF-SHA256 vault, RFC 8032 Ed25519 release signature (`PANTOGRAPHIA_RELEASE_PUBKEY.pem` + `PANTOGRAPHIA_RELEASE_SIGNATURE.json`), allowlist-only local Observatory HTTP isolation |

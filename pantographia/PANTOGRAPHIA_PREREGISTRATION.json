@@ -55,7 +55,7 @@
       "size_bytes": 9549
     }
   ],
-  "generated_at": "2026-12-04T11:40:53Z",
+  "generated_at": "2026-12-04T12:31:33Z",
   "preregistered_thresholds": {
     "campaign_limits": {
       "global_rpm": 30,
@@ -104,7 +104,7 @@
     }
   },
   "runtime_inventory": {
-    "captured_at": "2026-12-04T11:40:53Z",
+    "captured_at": "2026-12-04T12:31:33Z",
     "cpu_count": 16,
     "machine": "AMD64",
     "platform": "Windows-11-10.0.26300-SP0",
@@ -134,6 +134,11 @@
         "returncode": 0,
         "summary": "v26.13.1"
       },
+      "node_http2_grpc": {
+        "available": true,
+        "returncode": 0,
+        "summary": "http2:function"
+      },
       "powershell": {
         "available": true,
         "returncode": 0,
@@ -160,10 +165,10 @@
         "clang": "/usr/bin/clang",
         "gcc": "/usr/bin/gcc",
         "git": "/usr/bin/git",
-        "go": null,
+        "go": "/home/ZKAEDI/.local/go/bin/go",
         "grpcurl": null,
         "node": null,
-        "rustc": null
+        "rustc": "/home/ZKAEDI/.cargo/bin/rustc"
       },
       "mods": {
         "cryptography": "NOT_INSTALLED",
@@ -181,10 +186,7 @@
   },
   "schema": "zkaedi.pantographia.preregistration.v4",
   "unavailable_toolchains_declared": {
-    "go": "NOT_INSTALLED",
-    "grpcio": "NOT_INSTALLED",
-    "grpcurl": "NOT_INSTALLED",
-    "hosted_github_actions": "NOT_EXECUTED_LOCALLY",
-    "rustc": "NOT_INSTALLED"
+    "external_ca_sigstore_rekor": "NOT_UPLOADED_THIRD_PARTY",
+    "live_paying_customers": "0_SANDBOX_ONLY"
   }
 }

@@ -1,7 +1,7 @@
 {
   "failed_families": 0,
-  "generated_at": "2026-12-04T11:40:54.483407Z",
-  "not_supported_families": 1,
+  "generated_at": "2026-12-04T12:31:34.171502Z",
+  "not_supported_families": 0,
   "protocols": {
     "A2A": {
       "evidence_level": 3,
@@ -124,7 +124,7 @@
         "classification": "BUFFERED_OR_FAKE_SSE",
         "event_count": 3,
         "incremental_streaming_verified": false,
-        "spread_ms": 0.009
+        "spread_ms": 0.024
       },
       "protocol": "SSE",
       "source_provenance": "LAB_FIXTURE",
@@ -133,7 +133,7 @@
         "classification": "INCREMENTAL_SSE_VERIFIED",
         "event_count": 3,
         "incremental_streaming_verified": true,
-        "spread_ms": 65.059
+        "spread_ms": 64.746
       }
     },
     "WebSocket": {
@@ -150,18 +150,25 @@
       }
     },
     "gRPC": {
-      "evidence_level": 0,
+      "evidence_level": 4,
       "failure_test": {
-        "detected_missing": true
+        "malformed_frame_grpc_status": "13",
+        "unimplemented_grpc_status": "12"
       },
       "protocol": "gRPC",
-      "reason": "grpcio Python library and grpcurl CLI are not installed in this environment; HTTP/2 protobuf reflection cannot execute",
-      "source_provenance": "RUNTIME_PROBE",
-      "status": "NOT_SUPPORTED",
-      "success_test": null
+      "source_provenance": "LAB_FIXTURE_HTTP2_NODE",
+      "status": "VERIFIED",
+      "success_test": {
+        "reflection_services": [
+          "pantographia.v1.OracleService",
+          "grpc.reflection.v1.ServerReflection"
+        ],
+        "transport": "HTTP/2 h2c + binary Protobuf + gRPC trailers",
+        "unary_wormhole_q10": 791
+      }
     }
   },
   "schema": "zkaedi.pantographia.protocol_matrix.v4",
   "total_families": 12,
-  "verified_families": 11
+  "verified_families": 12
 }

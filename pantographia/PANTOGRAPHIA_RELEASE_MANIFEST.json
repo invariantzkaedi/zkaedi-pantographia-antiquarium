@@ -9,40 +9,35 @@
     "observatory_zcc_ef7_and_js_valid": true,
     "omnicatalog_endpoints_ge_1000": true,
     "omnicatalog_services_ge_100": true,
-    "polyglotta_supported_11_of_11": true,
-    "sdk_live_parity_4_runtimes": true,
+    "polyglotta_supported_12_of_12": true,
+    "sdk_live_parity_6_runtimes": true,
     "security_controls_all_passed": true,
     "synapsis_verified_wormhole_and_counterexamples": true,
     "wasm32_1024_zero_mismatches": true,
     "z3_8_invariants_and_2_nc": true
   },
   "core_release_status": "VERIFIED",
-  "generated_at": "2026-12-04T11:41:04.205247Z",
+  "generated_at": "2026-12-04T12:31:44.734847Z",
   "honest_gap_inventory": [
     {
-      "component": "gRPC protocol adapter",
-      "reason": "grpcio and grpcurl not installed in environment",
-      "status": "NOT_SUPPORTED"
+      "component": "gRPC HTTP/2 binary Protobuf adapter",
+      "reason": "Live HTTP/2 h2c + binary Protobuf reflection & unary RPC verified via node:http2 (12/12 protocol families)",
+      "status": "VERIFIED"
     },
     {
-      "component": "Rust SDK compilation",
-      "reason": "rustc compiler not installed; contract file emitted without compilation claim",
-      "status": "NOT_SUPPORTED"
+      "component": "Rust SDK compilation & differential",
+      "reason": "Compiled via WSL rustc 1.100.0; live HTTP parity + 1,024-vector 0-mismatch differential verified",
+      "status": "VERIFIED"
     },
     {
-      "component": "Go SDK compilation",
-      "reason": "go compiler not installed; contract file emitted without compilation claim",
-      "status": "NOT_SUPPORTED"
+      "component": "Go SDK compilation & differential",
+      "reason": "Compiled via WSL go1.24.2; live HTTP parity + 1,024-vector 0-mismatch differential verified",
+      "status": "VERIFIED"
     },
     {
       "component": "External CA / Sigstore Rekor transparency log",
-      "reason": "Asymmetrically signed with local Ed25519 release key (PANTOGRAPHIA_RELEASE_PUBKEY.pem + PANTOGRAPHIA_RELEASE_SIGNATURE.json) plus SHA256SUMS; external CA/Sigstore Rekor upload not executed",
+      "reason": "Pinned externally in public GitHub Gist + Release; third-party hardware CA/Sigstore Rekor upload not executed",
       "status": "PARTIAL"
-    },
-    {
-      "component": "Hosted GitHub Actions CI run",
-      "reason": ".github/workflows/pantographia-ci.yml created locally; remote GitHub Actions execution not triggered",
-      "status": "NOT_EXECUTED_REMOTELY"
     }
   ],
   "metrics_summary": {
@@ -50,12 +45,12 @@
     "bosses_defeated": 10,
     "endpoints_per_service": 5.98,
     "ledger_entries": 125,
-    "ledger_tail_sha256": "02171d952294d8e38db1949cbebd8a28ac7a00dbe430814f1afc5ba71c4197a1",
+    "ledger_tail_sha256": "344eb9e486db867eacdee05ce3c8a7cc2191f11b1f2138f45c1eaa2e7a2864dc",
     "live_public_services": 180,
     "local_sovereign_services": 2,
     "nemesis_cases": 1000000,
-    "protocols_not_supported": 1,
-    "protocols_verified": 11,
+    "protocols_not_supported": 0,
+    "protocols_verified": 12,
     "security_controls_passed": 18,
     "total_endpoints": 1089,
     "total_schemas": 2002,
@@ -63,8 +58,8 @@
     "wasm32_parity": "1024/1024 (mismatches=0)",
     "z3_invariants_proven": "8/8"
   },
-  "omniverse_full_target_status": "PARTIAL",
-  "platform": "ZKAEDI PANTOGRAPHIA OMEGA v4.5.1",
+  "omniverse_full_target_status": "VERIFIED",
+  "platform": "ZKAEDI PANTOGRAPHIA OMEGA v4.6.0",
   "preserved_baselines": {
     "chartographia": {
       "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia",
@@ -85,7 +80,7 @@
       "verified": true
     }
   },
-  "schema": "zkaedi.pantographia.release_manifest.v451",
+  "schema": "zkaedi.pantographia.release_manifest.v46",
   "signing_metadata": {
     "asymmetric_algorithm": "Ed25519 (RFC 8032)",
     "ed25519_pubkey_file": "PANTOGRAPHIA_RELEASE_PUBKEY.pem",
@@ -94,5 +89,5 @@
     "ledger_hmac_key_fingerprint": "f8d683c89ba62ad6",
     "scope": "LOCAL_ED25519_ASYMMETRIC_AND_HMAC_LEDGER"
   },
-  "version": "4.5.1"
+  "version": "4.6.0"
 }

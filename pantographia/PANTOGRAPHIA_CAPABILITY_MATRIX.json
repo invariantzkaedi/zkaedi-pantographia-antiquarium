@@ -79,12 +79,12 @@
     },
     {
       "capability_id": "proto:gRPC",
-      "evidence_level": 0,
+      "evidence_level": 4,
       "protocol": "gRPC",
-      "source_provenance": "RUNTIME_PROBE",
-      "status": "NOT_SUPPORTED"
+      "source_provenance": "LAB_FIXTURE_HTTP2_NODE",
+      "status": "VERIFIED"
     }
   ],
-  "generated_at": "2026-12-04T11:40:54.483420Z",
+  "generated_at": "2026-12-04T12:31:34.171515Z",
   "schema": "zkaedi.pantographia.capability_matrix.v4"
 }

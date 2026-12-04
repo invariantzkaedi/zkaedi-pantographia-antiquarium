@@ -13,7 +13,7 @@
         "budget_cap_usd": 12.5,
         "budget_spent_usd": 0.0,
         "req_cap": 625,
-        "reqs_used": 20
+        "reqs_used": 21
       },
       "discovery": {
         "allocation": 0.2,
@@ -44,9 +44,9 @@
         "reqs_used": 7
       }
     },
-    "requests_remaining": 2459,
+    "requests_remaining": 2458,
     "requests_reserved": 0,
-    "requests_used": 41
+    "requests_used": 42
   },
   "eig_vs_uniform": {
     "budget_usd": 0.02,
@@ -109,7 +109,7 @@
       "spent_usd": 0.017
     }
   },
-  "generated_at": "2026-12-04T11:40:57.474274Z",
+  "generated_at": "2026-12-04T12:31:36.578377Z",
   "logos_workflow": {
     "replay_verified": true,
     "run1_status": "COMPLETED",

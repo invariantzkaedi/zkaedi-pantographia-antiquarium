@@ -2521,7 +2521,7 @@
       "to": "adyen.com:CheckoutService:ThreeDS2ResponseData"
     }
   ],
-  "generated_at": "2026-12-04T11:40:53.722756Z",
+  "generated_at": "2026-12-04T12:31:33.337133Z",
   "schema": "zkaedi.pantographia.schema_registry.v4",
   "schemas": {
     "1password.com:events:Action": {

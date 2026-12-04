@@ -265,18 +265,18 @@ def main() -> int:
         failures.append(f"total_endpoints < 1000: {endpoints_reg.get('total_endpoints')}")
 
     proto = _load("PANTOGRAPHIA_PROTOCOL_MATRIX.json")
-    if proto.get("verified_families") != 11 or proto.get("failed_families") != 0:
-        failures.append(f"Protocol matrix unexpected: {proto}")
-    if (proto.get("protocols") or {}).get("gRPC", {}).get("status") != "NOT_SUPPORTED":
-        failures.append("gRPC must be honestly marked NOT_SUPPORTED")
+    if proto.get("verified_families") != 12 or proto.get("not_supported_families") != 0 or proto.get("failed_families") != 0:
+        failures.append(f"Protocol matrix expected 12/12 verified: {proto}")
+    if (proto.get("protocols") or {}).get("gRPC", {}).get("status") != "VERIFIED":
+        failures.append("gRPC must be VERIFIED via HTTP/2 binary Protobuf lab")
 
     compat = _load("PANTOGRAPHIA_COMPATIBILITY_MATRIX.json")
     if not compat.get("live_cross_runtime_parity"):
-        failures.append("Live SDK cross-runtime parity failed")
-    if (compat.get("targets") or {}).get("rust", {}).get("status") != "NOT_SUPPORTED":
-        failures.append("Rust must be marked NOT_SUPPORTED")
-    if (compat.get("targets") or {}).get("go", {}).get("status") != "NOT_SUPPORTED":
-        failures.append("Go must be marked NOT_SUPPORTED")
+        failures.append("Live SDK cross-runtime parity (6 runtimes) failed")
+    if (compat.get("targets") or {}).get("rust", {}).get("status") != "VERIFIED":
+        failures.append("Rust must be compiled and VERIFIED")
+    if (compat.get("targets") or {}).get("go", {}).get("status") != "VERIFIED":
+        failures.append("Go must be compiled and VERIFIED")
 
     diff = _load("PANTOGRAPHIA_DIFFERENTIAL_REPORT.json")
     wasm_diff = diff.get("wasm32_vs_gcc_c99") or {}
@@ -315,8 +315,8 @@ def main() -> int:
     csp_ok = bool(re.search(r'<meta\s+http-equiv=["\']Content-Security-Policy["\'][^>]+default-src\s+\'none\'', obs_html, flags=re.IGNORECASE))
     if len(scripts) != 1 or len(inlines) != 0 or len(ext) != 0 or not csp_ok:
         failures.append(f"Observatory ZCC-EF-7/CSP failed: scripts={len(scripts)} inlines={len(inlines)} ext={len(ext)} csp={csp_ok}")
-    if "v4.5.1" not in obs_html or "webglcontextlost" not in obs_html:
-        failures.append("Observatory missing v4.5.1 header or webglcontextlost handler")
+    if "v4.6.0" not in obs_html or "webglcontextlost" not in obs_html:
+        failures.append("Observatory missing v4.6.0 header or webglcontextlost handler")
     m_data = re.search(r"const DATA = (\{.*?\});\s*\r?\n", obs_html, flags=re.DOTALL)
     if not m_data:
         failures.append("Observatory DATA JSON block missing")

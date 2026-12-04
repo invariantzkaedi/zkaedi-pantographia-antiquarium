@@ -1,13 +1,13 @@
 {
   "formula": "W(A,B) = S(A,B) * D(A,B) * E(A,B) * P(A,B)",
-  "generated_at": "2026-12-04T11:40:55.555238Z",
+  "generated_at": "2026-12-04T12:31:35.223932Z",
   "rejected_with_counterexamples": [
     {
       "D_differential_agreement": 0.2,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.946109,
-      "W_composite": 0.132455,
+      "S_similarity": 0.946088,
+      "W_composite": 0.132452,
       "counterexample": {
         "only_a": [
           "name",
@@ -28,7 +28,7 @@
       "D_differential_agreement": 0.0,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 0.0,
-      "S_similarity": 0.825273,
+      "S_similarity": 0.825283,
       "W_composite": 0.0,
       "counterexample": {
         "a_method": "GET",
@@ -811,8 +811,8 @@
       "D_differential_agreement": 1.0,
       "E_evidence_strength": 0.88,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.999991,
-      "W_composite": 0.879992,
+      "S_similarity": 1.0,
+      "W_composite": 0.88,
       "counterexample": null,
       "policy_reasons": [],
       "source": "lab_primary:items:v1:GET:/v1/items",

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T11:40:59.314293Z",
+  "generated_at": "2026-12-04T12:31:39.663391Z",
   "live_cross_runtime_parity": true,
-  "schema": "zkaedi.pantographia.compatibility_matrix.v4",
+  "schema": "zkaedi.pantographia.compatibility_matrix.v46",
   "targets": {
     "c99_gcc": {
       "compiler": "wsl gcc -O2 -std=c99",
@@ -9,9 +9,24 @@
       "status": "VERIFIED"
     },
     "go": {
+      "binary_sha256": "0308763a1fccbb949641a4b04c0d53b14f35c17fd10dc9b3f2b829f52cb8b12b",
+      "compiler": "go version go1.24.2 linux/amd64",
+      "diff_1024_mismatches": 0,
       "file": "sdks/pantographia_sdk.go",
-      "reason": "go compiler not installed in Windows or WSL environment; contract emitted without compilation parity claim",
-      "status": "NOT_SUPPORTED"
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
     },
     "javascript": {
       "file": "sdks/pantographia_sdk.mjs",
@@ -65,9 +80,24 @@
       "status": "VERIFIED"
     },
     "rust": {
+      "binary_sha256": "c2b101b8ca13ed782699fb830cac03391b93f90b4bc1ccf79fa5679278c33203",
+      "compiler": "rustc 1.100.0 (0ef1bc386 2026-11-09)",
+      "diff_1024_mismatches": 0,
       "file": "sdks/pantographia_sdk.rs",
-      "reason": "rustc compiler not installed in Windows or WSL environment; contract emitted without compilation parity claim",
-      "status": "NOT_SUPPORTED"
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
     },
     "typescript": {
       "file": "sdks/pantographia_sdk.ts",
@@ -93,5 +123,6 @@
       "wasm_bytes": 955,
       "wasm_sha256": "426dbbadac878244fc4c8670e58dc0de720f474fb4295c04d15f7d73b0f74638"
     }
-  }
+  },
+  "verified_runtimes_count": 8
 }

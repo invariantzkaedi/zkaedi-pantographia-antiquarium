@@ -2,14 +2,14 @@
   "algorithm": "Ed25519",
   "pubkey_file": "PANTOGRAPHIA_RELEASE_PUBKEY.pem",
   "schema": "zkaedi.pantographia.ed25519_signature.v45",
-  "signature_b64": "2KMkLjLQGuep8LJabC309bKs/6+Y7vBbXWg+/PdytlCEwv51h7EXPzP8XLZH+tzC2OGLkwT1NGEOIHQqwbKLBA==",
-  "signed_at": "2026-12-04T11:41:04.302691Z",
+  "signature_b64": "YW0jZKFjRyqBPfeV1IhOA8omU5KX4ulp7aF7nukkQF15AhwDnrJOYD8gJcz/vuFU0tePxQdDLdrWY9T+d4cJDg==",
+  "signed_at": "2026-12-04T12:31:44.827718Z",
   "signed_payload": {
-    "endpoints_sha256": "702e98eb3918031a36747fe646aea458527e97f7243e4c5ce920bbc92738fe38",
-    "ledger_sha256": "88de17858d3eda3fa890a77fb09ade53a32d61c9df0fdbc04847069ec951760c",
-    "manifest_sha256": "f8268105b2f3039cf46df0ff5a383a608fb66a7491ebbfcb712b6faacaeacfa3",
-    "observatory_sha256": "dc1ce648cfe7d336e1202d9e761e6205c69619cc25199b14368d0119d1bea60b",
+    "endpoints_sha256": "2d3927595d6e22a555b1eaa4859dc9182cd566b7c0fe7a452488978268388929",
+    "ledger_sha256": "7dfc8858e37932b5d8ce51386f165c9af35ab9c9dfb762bb3fa5c5720bec5227",
+    "manifest_sha256": "c2262beeac3813863cbbb62b92e94d33a6486c870e600813cfaab3208a93b9f5",
+    "observatory_sha256": "9c57cc46a3b4869ddb28d0741e381be25d56691fecf854980667556b73a0bcd6",
     "pubkey_fingerprint": "e892b8034084a8463d011c89",
-    "universe_sha256": "36bbe1da2c0ac9216459e597c84b33c5f2191d40405298634b20b092b4eca2b8"
+    "universe_sha256": "0643c91347e48e3e2a3879ba6bd21e5749b2e97f2a37714dafd3cb50f3f997c5"
   }
 }

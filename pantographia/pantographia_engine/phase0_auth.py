@@ -121,12 +121,23 @@ def collect_runtime_inventory() -> Dict[str, Any]:
         "gcc": _probe_cmd(["gcc", "--version"]),
         "clang": _probe_cmd(["clang", "--version"]),
         "grpcurl": _probe_cmd(["grpcurl", "--version"]),
+        "node_http2_grpc": _probe_cmd(["node", "-e", "const h=require('node:http2'); console.log('http2:' + typeof h.createServer);"]),
     }
 
     wsl_info: Dict[str, Any] = {"available": False}
     wsl_probe_py = (
-        "import json, shutil, sys\n"
-        "bins = {c: shutil.which(c) for c in ['gcc', 'clang', 'rustc', 'go', 'node', 'git', 'grpcurl']}\n"
+        "import json, os, shutil, sys\n"
+        "extra_paths = ['/home/ZKAEDI/.cargo/bin', '/home/ZKAEDI/.local/go/bin']\n"
+        "bins = {}\n"
+        "for c in ['gcc', 'clang', 'rustc', 'go', 'node', 'git', 'grpcurl']:\n"
+        "    found = shutil.which(c)\n"
+        "    if not found:\n"
+        "        for d in extra_paths:\n"
+        "            cand = os.path.join(d, c)\n"
+        "            if os.path.isfile(cand) and os.access(cand, os.X_OK):\n"
+        "                found = cand\n"
+        "                break\n"
+        "    bins[c] = found\n"
         "mods = {}\n"
         "for m in ['z3', 'jsonschema', 'pytest', 'yaml', 'numpy', 'websockets', 'httpx', 'cryptography', 'grpc']:\n"
         "    try:\n"
@@ -212,11 +223,8 @@ def authenticate_and_preregister(workspace_root: Path, pantographia_root: Path) 
         "runtime_inventory": inventory,
         "preregistered_thresholds": PREREGISTERED_THRESHOLDS,
         "unavailable_toolchains_declared": {
-            "rustc": "NOT_INSTALLED",
-            "go": "NOT_INSTALLED",
-            "grpcurl": "NOT_INSTALLED",
-            "grpcio": "NOT_INSTALLED",
-            "hosted_github_actions": "NOT_EXECUTED_LOCALLY",
+            "external_ca_sigstore_rekor": "NOT_UPLOADED_THIRD_PARTY",
+            "live_paying_customers": "0_SANDBOX_ONLY",
         },
     }
     pantographia_root.mkdir(parents=True, exist_ok=True)

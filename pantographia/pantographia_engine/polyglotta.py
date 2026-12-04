@@ -1,8 +1,8 @@
 """Phase III — POLYGLOTTA: 12-Protocol Family Adapters & Conformance Runner.
 
-Covers all 12 protocol families:
-REST, GraphQL, JSON-RPC, WebSocket, SSE, MCP, A2A, SOAP, OData, MQTT, AMQP, gRPC.
-Unavailable protocols (gRPC without grpcio/grpcurl) explicitly return NOT_SUPPORTED.
+Covers all 12 protocol families live:
+REST, GraphQL, gRPC (node:http2 binary Protobuf), JSON-RPC, WebSocket, SSE,
+MCP, A2A, SOAP, OData, MQTT, AMQP.
 """
 
 from __future__ import annotations
@@ -13,9 +13,11 @@ import os
 import shutil
 import socket
 import struct
+import subprocess
 import time
 import urllib.error
 import urllib.request
+from pathlib import Path
 from typing import Any, Dict, List
 
 from .foundation import (
@@ -402,23 +404,41 @@ class PolyglottaRunner:
         }
 
     def _check_grpc(self) -> Dict[str, Any]:
-        has_grpcurl = shutil.which("grpcurl") is not None
+        lab_js = Path(__file__).resolve().parent / "grpc_http2_lab.mjs"
+        resv = self.budget.reserve("capabilities", 0.0)
         try:
-            __import__("grpc")
-            has_grpcio = True
-        except ImportError:
-            has_grpcio = False
-        if not (has_grpcurl or has_grpcio):
+            proc = subprocess.run(["node", str(lab_js)], capture_output=True, text=True, timeout=15)
+        finally:
+            self.budget.commit(resv, 0.0)
+
+        if proc.returncode != 0 or not proc.stdout.strip():
             return {
                 "protocol": "gRPC",
-                "status": "NOT_SUPPORTED",
-                "reason": "grpcio Python library and grpcurl CLI are not installed in this environment; HTTP/2 protobuf reflection cannot execute",
-                "source_provenance": "RUNTIME_PROBE",
-                "evidence_level": int(EvidenceLevel.E0_UNKNOWN),
+                "status": "FAILED",
+                "reason": proc.stderr.strip()[:300] or "grpc_http2_lab failed",
+                "source_provenance": "LAB_FIXTURE_HTTP2_NODE",
+                "evidence_level": int(EvidenceLevel.E1_OBSERVED),
                 "success_test": None,
-                "failure_test": {"detected_missing": True},
+                "failure_test": {"returncode": proc.returncode},
             }
-        return {"protocol": "gRPC", "status": "AVAILABLE", "evidence_level": int(EvidenceLevel.E1_OBSERVED)}
+
+        res = json.loads(proc.stdout.strip().splitlines()[-1])
+        ok = bool(res.get("verified"))
+        return {
+            "protocol": "gRPC",
+            "status": "VERIFIED" if ok else "FAILED",
+            "source_provenance": "LAB_FIXTURE_HTTP2_NODE",
+            "evidence_level": int(EvidenceLevel.E4_REPRODUCED if ok else EvidenceLevel.E1_OBSERVED),
+            "success_test": {
+                "transport": res.get("transport"),
+                "reflection_services": res.get("reflection_services"),
+                "unary_wormhole_q10": res.get("unary_wormhole_q10"),
+            },
+            "failure_test": {
+                "unimplemented_grpc_status": res.get("unimplemented_grpc_status"),
+                "malformed_frame_grpc_status": res.get("malformed_frame_grpc_status"),
+            },
+        }
 
     def run_all_protocols(self) -> Dict[str, Any]:
         with HttpMultiLab("v1", "lab-primary") as lab_p, HttpMultiLab("v1", "lab-secondary") as lab_s:

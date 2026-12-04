@@ -109,7 +109,7 @@ def render_observatory_html(bundle: Dict[str, Any]) -> str:
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
-<title>ZKAEDI PANTOPTES v4.5.1 — Aurora Ascension Observatory</title>
+<title>ZKAEDI PANTOPTES v4.6.0 — Aurora Ascension Observatory</title>
 <style>
 :root {{
   --bg: #070b12;
@@ -271,9 +271,9 @@ summary {{ cursor: pointer; color: var(--muted); font-size: 12px; margin-top: 8p
 <header>
   <div class="brand">
     <div class="brand-row">
-      <h1>ZKAEDI PANTOPTES Ω v4.5.1 — AURORA ASCENSION</h1>
+      <h1>ZKAEDI PANTOPTES Ω v4.6.0 — AURORA ASCENSION</h1>
       <span id="corePill" class="badge ok">CORE: VERIFIED</span>
-      <span id="omniPill" class="badge warn">OMNIVERSE: PARTIAL</span>
+      <span id="omniPill" class="badge ok">OMNIVERSE: VERIFIED</span>
     </div>
     <div class="sub">Offline Evidence-Backed Omniversal API Intelligence Observatory · Zero-CDN · 100% Virtualized Registry · Keys: <span class="kbd">1..7</span> tabs, <span class="kbd">/</span> search</div>
   </div>
@@ -459,12 +459,13 @@ function renderKpis() {{
   coreEl.className = "badge " + (m.core_release_status === "VERIFIED" ? "ok" : "bad");
   const omniEl = document.getElementById("omniPill");
   omniEl.textContent = "OMNIVERSE: " + m.omniverse_full_target_status;
+  omniEl.className = "badge " + (m.omniverse_full_target_status === "VERIFIED" ? "ok" : "warn");
 
   const items = [
     ["API Services", m.total_services + " (" + m.live_public_services + " live)"],
     ["Endpoints (Depth)", m.total_endpoints + " (" + m.endpoints_per_service + "/svc)"],
     ["Schemas / Edges", m.total_schemas + " / " + m.total_edges],
-    ["Protocols", m.protocols_verified + "/" + m.protocols_total + " (+gRPC N/A)"],
+    ["Protocols", m.protocols_verified + "/" + m.protocols_total + " VERIFIED"],
     ["Security Controls", m.security_controls_passed + " / " + m.security_controls_total],
     ["Nemesis Tests", m.nemesis_passed.toLocaleString() + " / " + m.nemesis_total.toLocaleString()],
     ["Bosses / Mutants", m.bosses_defeated + "/10 | " + m.mutants_killed + "/" + m.mutants_total],

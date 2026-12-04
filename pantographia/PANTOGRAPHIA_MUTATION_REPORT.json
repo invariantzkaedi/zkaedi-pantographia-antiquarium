@@ -1,6 +1,6 @@
 {
   "critical_surviving_mutants": 0,
-  "generated_at": "2026-12-04T11:41:03.863074Z",
+  "generated_at": "2026-12-04T12:31:44.428945Z",
   "kill_rate": 1.0,
   "killed": 28,
   "mutants": [
@@ -234,112 +234,112 @@
       {
         "cases": 66666,
         "category": "false_positive_endpoint",
-        "elapsed_ms": 17.18,
+        "elapsed_ms": 19.88,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "invalid_schema",
-        "elapsed_ms": 20.07,
+        "elapsed_ms": 20.53,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "ignored_fields",
-        "elapsed_ms": 235.35,
+        "elapsed_ms": 234.53,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "streaming_corruption",
-        "elapsed_ms": 43.91,
+        "elapsed_ms": 44.57,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "malformed_serialization",
-        "elapsed_ms": 66.74,
+        "elapsed_ms": 52.66,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "credential_leakage",
-        "elapsed_ms": 177.15,
+        "elapsed_ms": 254.72,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "policy_violations",
-        "elapsed_ms": 166.55,
+        "elapsed_ms": 154.36,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "resource_exhaustion",
-        "elapsed_ms": 2.97,
+        "elapsed_ms": 2.86,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "concurrent_budget_reservation",
-        "elapsed_ms": 5.79,
+        "elapsed_ms": 5.56,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "recursive_cycles",
-        "elapsed_ms": 12.3,
+        "elapsed_ms": 10.0,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "corrupted_evidence",
-        "elapsed_ms": 267.83,
+        "elapsed_ms": 263.66,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "false_semantic_equivalence",
-        "elapsed_ms": 294.76,
+        "elapsed_ms": 325.27,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "retry_duplication",
-        "elapsed_ms": 16.78,
+        "elapsed_ms": 16.39,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66666,
         "category": "historical_drift",
-        "elapsed_ms": 4.99,
+        "elapsed_ms": 4.95,
         "failed": 0,
         "passed": 66666
       },
       {
         "cases": 66676,
         "category": "invalid_signatures",
-        "elapsed_ms": 131.04,
+        "elapsed_ms": 128.78,
         "failed": 0,
         "passed": 66676
       }
     ],
     "seed": 20261204,
     "total_cases": 1000000,
-    "total_elapsed_sec": 1.464,
+    "total_elapsed_sec": 1.539,
     "total_failed": 0,
     "total_passed": 1000000
   },

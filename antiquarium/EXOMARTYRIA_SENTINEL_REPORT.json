@@ -7,11 +7,11 @@
     "schemas_tracked": 2002,
     "structural_sha256": "2d3d026f75e98dfeb03da9bd0ad54a1cd252a3bc8c63ae0b13741d43cc249050"
   },
-  "generated_at": "2026-12-04T11:44:43.379948Z",
+  "generated_at": "2026-12-04T12:31:58.135144Z",
   "osv_dependency_intelligence": [
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "connected_peer_ip": "2607:f8b0:4005:815::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "urllib3",
@@ -28,7 +28,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "connected_peer_ip": "2607:f8b0:4005:815::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "cryptography",
@@ -45,7 +45,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "connected_peer_ip": "2607:f8b0:4005:815::2013",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "fastapi",
@@ -62,8 +62,8 @@
     "ed25519_tamper_rejected": true,
     "ledger_chain_valid": true,
     "ledger_entries": 125,
-    "target_release": "ZKAEDI PANTOGRAPHIA OMEGA v4.5.1",
-    "version": "4.5.1"
+    "target_release": "ZKAEDI PANTOGRAPHIA OMEGA v4.6.0",
+    "version": "4.6.0"
   },
   "schema": "zkaedi.exomartyria.release_sentinel.v1",
   "subscription_monitoring_tiers": [

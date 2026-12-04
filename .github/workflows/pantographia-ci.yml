@@ -21,16 +21,27 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Set up Node.js 22 (Ed25519 + JS syntax checks)
+      - name: Set up Node.js 22 (Ed25519, WebGL JS checks, HTTP/2 gRPC)
         uses: actions/setup-node@v4
         with:
           node-version: '22'
 
-      - name: Verify PANTOGRAPHIA v4.5.1 (-O -B, Ed25519, SHA256SUMS, Ledger)
+      - name: Verify PANTOGRAPHIA v4.6.0 (-O -B, Ed25519, SHA256SUMS, Ledger)
         run: python -O -B pantographia/PANTOGRAPHIA_INDEPENDENT_VERIFIER.py
 
       - name: Verify PANTOGRAPHIA MCP server stdio & negative controls (-O -B)
         run: python -O -B pantographia/PANTOGRAPHIA_MCP_SERVER.py --smoke-test
+
+      - name: Verify live HTTP/2 binary Protobuf gRPC lab
+        run: node pantographia/pantographia_engine/grpc_http2_lab.mjs
+
+      - name: Compile & verify Rust + Go 1,024-vector parity on Ubuntu
+        run: |
+          rustc --version
+          go version
+          rustc -O pantographia/sdks/pantographia_sdk.rs -o /tmp/sdk_rs_ci
+          go build -o /tmp/sdk_go_ci pantographia/sdks/pantographia_sdk.go
+          python -c "import json,subprocess; r=json.loads(subprocess.check_output(['/tmp/sdk_rs_ci','--diff','pantographia/sdks/wasm_vectors_1024.json'],text=True)); g=json.loads(subprocess.check_output(['/tmp/sdk_go_ci','--diff','pantographia/sdks/wasm_vectors_1024.json'],text=True)); assert len(r)==1024 and r==g, f'mismatch len={len(r)}'; print('CI_RUST_GO_1024_PARITY_OK')"
 
       - name: Verify preserved CARTOGRAPHIA baseline
         run: python chartographia/CARTOGRAPHER_INDEPENDENT_VERIFIER.py

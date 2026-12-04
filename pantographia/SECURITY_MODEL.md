@@ -1,4 +1,4 @@
-# ZKAEDI PANTOGRAPHIA Ω v4.5.1 — Security Model
+# ZKAEDI PANTOGRAPHIA Ω v4.6.0 — Security Model
 
 ## 1. Threat Model & Trust Boundaries
 PANTOGRAPHIA treats all external HTTP/WS/MQTT/AMQP responses, catalog documents, and unverified registry files as untrusted input.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:40:59.316001Z",
+  "generated_at": "2026-12-04T12:31:39.668795Z",
   "schema": "zkaedi.pantographia.differential_report.v4",
   "sdk_live_cross_runtime_parity": true,
   "synapsis_endpoint_differentials": [
@@ -7,8 +7,8 @@
       "D_differential_agreement": 1.0,
       "E_evidence_strength": 0.88,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.999991,
-      "W_composite": 0.879992,
+      "S_similarity": 1.0,
+      "W_composite": 0.88,
       "case": "primary_vs_secondary_items_get",
       "counterexample": null,
       "policy_reasons": [],
@@ -20,8 +20,8 @@
       "D_differential_agreement": 0.2,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 1.0,
-      "S_similarity": 0.946109,
-      "W_composite": 0.132455,
+      "S_similarity": 0.946088,
+      "W_composite": 0.132452,
       "case": "v1_vs_v2_schema_drift",
       "counterexample": {
         "only_a": [
@@ -43,7 +43,7 @@
       "D_differential_agreement": 0.0,
       "E_evidence_strength": 0.7,
       "P_policy_compatibility": 0.0,
-      "S_similarity": 0.825273,
+      "S_similarity": 0.825283,
       "W_composite": 0.0,
       "case": "false_wormhole_get_vs_delete",
       "counterexample": {
@@ -82,11 +82,15 @@
   ],
   "wasm32_vs_gcc_c99": {
     "corpus_size": 1024,
+    "go_mismatches_vs_gcc_c99": 0,
     "mismatches_vs_gcc_c99": 0,
     "parity_verified": true,
+    "rust_mismatches_vs_gcc_c99": 0,
     "sample_outputs": [
       {
         "gcc": 0,
+        "go": 0,
+        "rust": 0,
         "vector": [
           0,
           -1,
@@ -99,6 +103,8 @@
       },
       {
         "gcc": 1024,
+        "go": 1024,
+        "rust": 1024,
         "vector": [
           0,
           2147483647,
@@ -111,6 +117,8 @@
       },
       {
         "gcc": 0,
+        "go": 0,
+        "rust": 0,
         "vector": [
           0,
           100000,
@@ -123,6 +131,8 @@
       },
       {
         "gcc": 260,
+        "go": 260,
+        "rust": 260,
         "vector": [
           0,
           657,
@@ -135,6 +145,8 @@
       },
       {
         "gcc": 0,
+        "go": 0,
+        "rust": 0,
         "vector": [
           0,
           492,
@@ -147,6 +159,8 @@
       },
       {
         "gcc": 1,
+        "go": 1,
+        "rust": 1,
         "vector": [
           1,
           355,
