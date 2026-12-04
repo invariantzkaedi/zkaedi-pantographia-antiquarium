@@ -1,0 +1,135 @@
+{
+  "budget_ledger": {
+    "budget_limit_usd": 50.0,
+    "budget_remaining_usd": 50.0,
+    "budget_reserved_usd": 0.0,
+    "budget_spent_usd": 0.0,
+    "conservation_error_microusd": 0,
+    "durable_backend": "in_memory",
+    "max_requests": 2500,
+    "phases": {
+      "capabilities": {
+        "allocation": 0.25,
+        "budget_cap_usd": 12.5,
+        "budget_spent_usd": 0.0,
+        "req_cap": 625,
+        "reqs_used": 20
+      },
+      "discovery": {
+        "allocation": 0.2,
+        "budget_cap_usd": 10.0,
+        "budget_spent_usd": 0.0,
+        "req_cap": 500,
+        "reqs_used": 9
+      },
+      "models": {
+        "allocation": 0.2,
+        "budget_cap_usd": 10.0,
+        "budget_spent_usd": 0.0,
+        "req_cap": 500,
+        "reqs_used": 0
+      },
+      "recon": {
+        "allocation": 0.05,
+        "budget_cap_usd": 2.5,
+        "budget_spent_usd": 0.0,
+        "req_cap": 125,
+        "reqs_used": 5
+      },
+      "schema": {
+        "allocation": 0.3,
+        "budget_cap_usd": 15.0,
+        "budget_spent_usd": 0.0,
+        "req_cap": 750,
+        "reqs_used": 7
+      }
+    },
+    "requests_remaining": 2459,
+    "requests_reserved": 0,
+    "requests_used": 41
+  },
+  "eig_vs_uniform": {
+    "budget_usd": 0.02,
+    "eig_advantage_bits": 5.6,
+    "eig_cost_per_bit": 0.002222,
+    "eig_policy": {
+      "bits_gained": 9.0,
+      "selected": [
+        "openapi_schema_fetch",
+        "differential_ablation_probe",
+        "jsonrpc_param_diff",
+        "sse_chunk_timing_probe"
+      ],
+      "spent_usd": 0.02
+    },
+    "ranked_candidates": [
+      {
+        "bits": 3.2,
+        "cost_usd": 0.005,
+        "probe_id": "openapi_schema_fetch",
+        "utility": 16.988235
+      },
+      {
+        "bits": 2.1,
+        "cost_usd": 0.005,
+        "probe_id": "differential_ablation_probe",
+        "utility": 10.35
+      },
+      {
+        "bits": 1.9,
+        "cost_usd": 0.005,
+        "probe_id": "jsonrpc_param_diff",
+        "utility": 9.06506
+      },
+      {
+        "bits": 1.8,
+        "cost_usd": 0.005,
+        "probe_id": "sse_chunk_timing_probe",
+        "utility": 7.65
+      },
+      {
+        "bits": 0.2,
+        "cost_usd": 0.012,
+        "probe_id": "redundant_health_ping",
+        "utility": 0.246753
+      },
+      {
+        "bits": 0.4,
+        "cost_usd": 0.095,
+        "probe_id": "expensive_unbounded_poll",
+        "utility": 0.036
+      }
+    ],
+    "uniform_policy": {
+      "bits_gained": 3.4,
+      "selected": [
+        "redundant_health_ping",
+        "openapi_schema_fetch"
+      ],
+      "spent_usd": 0.017
+    }
+  },
+  "generated_at": "2026-12-04T11:40:57.474274Z",
+  "logos_workflow": {
+    "replay_verified": true,
+    "run1_status": "COMPLETED",
+    "run1_trace": [
+      {
+        "fallback_used": false,
+        "node_id": "n1_health",
+        "status": "EXECUTED"
+      },
+      {
+        "fallback_node": "n2_secondary_wormhole",
+        "node_id": "n2_items_with_fallback",
+        "status": "FALLBACK_EXECUTED"
+      },
+      {
+        "fallback_used": false,
+        "node_id": "n3_approved_create",
+        "status": "EXECUTED"
+      }
+    ]
+  },
+  "schema": "zkaedi.pantographia.cost_report.v4"
+}

@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX-Minimal-Stdlib",
+  "specVersion": "1.5",
+  "component": {
+    "name": "chartographia",
+    "version": "3.0.0",
+    "type": "application"
+  },
+  "runtime": {
+    "python": "3.15.2",
+    "os": "Windows"
+  },
+  "third_party_dependencies": [],
+  "stdlib_modules_used": [
+    "base64",
+    "concurrent.futures",
+    "dataclasses",
+    "enum",
+    "fnmatch",
+    "hashlib",
+    "hmac",
+    "http.client",
+    "http.server",
+    "json",
+    "math",
+    "os",
+    "pathlib",
+    "platform",
+    "random",
+    "re",
+    "secrets",
+    "socket",
+    "struct",
+    "subprocess",
+    "threading",
+    "time",
+    "urllib.parse",
+    "urllib.request",
+    "uuid"
+  ]
+}

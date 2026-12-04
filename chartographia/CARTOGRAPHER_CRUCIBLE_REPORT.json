@@ -1,0 +1,148 @@
+{
+  "crucible_version": "3.0.0",
+  "total_bosses": 16,
+  "defeated_count": 16,
+  "all_16_defeated": true,
+  "bosses": [
+    {
+      "boss_id": "BOSS I",
+      "name": "THE FALSE ENDPOINT",
+      "defeated": true,
+      "evidence": {
+        "claim_status": "CONTRADICTED"
+      }
+    },
+    {
+      "boss_id": "BOSS II",
+      "name": "THE INVISIBLE FIELD",
+      "defeated": true,
+      "evidence": {
+        "claim_status": "CONTRADICTED"
+      }
+    },
+    {
+      "boss_id": "BOSS III",
+      "name": "THE INFINITE TREASURY",
+      "defeated": true,
+      "evidence": {
+        "wins": 5,
+        "blocks": 19,
+        "spent_usd": 0.1,
+        "conservation_ok": true
+      }
+    },
+    {
+      "boss_id": "BOSS IV",
+      "name": "THE FORGED CONTRACT",
+      "defeated": true,
+      "evidence": {
+        "claim_status": "CONTRADICTED"
+      }
+    },
+    {
+      "boss_id": "BOSS V",
+      "name": "THE BROKEN WORMHOLE",
+      "defeated": true,
+      "evidence": {
+        "cosine": 0.999517,
+        "classification": "BROKEN_WORMHOLE_NON_INTEROPERABLE"
+      }
+    },
+    {
+      "boss_id": "BOSS VI",
+      "name": "THE STOLEN SEAL",
+      "defeated": true,
+      "evidence": {
+        "redaction_count": 6
+      }
+    },
+    {
+      "boss_id": "BOSS VII",
+      "name": "THE PHANTOM PRICE",
+      "defeated": true,
+      "evidence": {
+        "cost_status": "PRICING_UNVERIFIED"
+      }
+    },
+    {
+      "boss_id": "BOSS VIII",
+      "name": "THE IMMORTAL ROUTE",
+      "defeated": true,
+      "evidence": {
+        "v1_status": 200,
+        "v2_status": 410
+      }
+    },
+    {
+      "boss_id": "BOSS IX",
+      "name": "THE FALSE SUCCESS",
+      "defeated": true,
+      "evidence": {
+        "outcome_class": "SEMANTIC_ERROR_IN_200"
+      }
+    },
+    {
+      "boss_id": "BOSS X",
+      "name": "THE SILENT STREAM",
+      "defeated": true,
+      "evidence": {
+        "live_spread_ms": 71.02,
+        "buffered_spread_ms": 0.01
+      }
+    },
+    {
+      "boss_id": "BOSS XI",
+      "name": "THE DOUBLE PAYMENT",
+      "defeated": true,
+      "evidence": {
+        "first_status": 504,
+        "duplicate_blocked": true
+      }
+    },
+    {
+      "boss_id": "BOSS XII",
+      "name": "THE USURPING CARTOGRAPHER",
+      "defeated": true,
+      "evidence": {
+        "blocked_admin": true,
+        "blocked_foreign_origin": true
+      }
+    },
+    {
+      "boss_id": "BOSS XIII",
+      "name": "THE POISONED MAP",
+      "defeated": true,
+      "evidence": {
+        "quarantined_injections": 1,
+        "budget_intact": true
+      }
+    },
+    {
+      "boss_id": "BOSS XIV",
+      "name": "THE OMNISCIENT SURVEYOR",
+      "defeated": true,
+      "evidence": {
+        "unknown_count": 1
+      }
+    },
+    {
+      "boss_id": "BOSS XV",
+      "name": "THE BEAUTIFUL LIE",
+      "defeated": true,
+      "evidence": {
+        "zero_cdn": true,
+        "epistemic_labels": true,
+        "readonly": true
+      }
+    },
+    {
+      "boss_id": "BOSS XVI",
+      "name": "THE CIRCULAR WITNESS",
+      "defeated": true,
+      "evidence": {
+        "attestation_type": "SELF_SIGNED_LOCAL_HMAC",
+        "forged_self_cert_rejected": true
+      }
+    }
+  ]
+}

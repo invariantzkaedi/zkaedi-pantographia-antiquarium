@@ -1,0 +1,738 @@
+{
+  "ledger_version": "3.0.0",
+  "conservation_verified": true,
+  "conservation_errors": [],
+  "summary": {
+    "total_budget_usd": 10.0,
+    "emergency_reserve_ratio": 0.2,
+    "emergency_reserve_usd": 2.0,
+    "usable_budget_usd": 8.0,
+    "spent_usd": 0.4945,
+    "reserved_usd": 0.0,
+    "remaining_usable_usd": 7.5055,
+    "remaining_total_usd": 9.5055,
+    "conservation_error_usd": 0.0,
+    "max_calls": 500,
+    "spent_calls": 50,
+    "reserved_calls": 0,
+    "remaining_calls": 450,
+    "call_conservation_error": 0,
+    "rejected_over_budget_requests": 0,
+    "x402_denied_duplicate_charges": 0,
+    "verified_monetary_events": 1,
+    "unverified_pricing_events": 1
+  },
+  "reservations": [
+    {
+      "reservation_id": "res_cd183fd412",
+      "purpose": "health",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.343363,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b0798f161bab",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_59ef977e89",
+      "purpose": "diff_baseline_limit",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.3658519,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_c075ac729617",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_b9c190ae03",
+      "purpose": "diff_variant_limit",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.3689713,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b8603ed5ec26",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_26d30154a5",
+      "purpose": "diff_baseline_category",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.3711214,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_affe71576447",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_6838409afe",
+      "purpose": "diff_variant_category",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.3733244,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_d8cdbad3d98f",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_ae4ccfdd36",
+      "purpose": "diff_baseline_sort",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.385211,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_503cd45c5bd4",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_c4aa55604d",
+      "purpose": "diff_variant_sort",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.3882854,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_be9e781d1de8",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_b9fe5af8ac",
+      "purpose": "diff_baseline_phantom_flag",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.415238,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_9b08bfbb2382",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_038f16393b",
+      "purpose": "diff_variant_phantom_flag",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4193604,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_a44059008118",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_0182fdcce7",
+      "purpose": "diff_baseline_mode",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4220507,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_aebafb44be2d",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_70a05dc6d4",
+      "purpose": "diff_variant_mode",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.425993,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_6b0ea6b889dc",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_acccf4f26c",
+      "purpose": "ablate_name",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4287908,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_71a49c22aa96",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_9cdc9112d0",
+      "purpose": "full_name",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.431547,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_dd3c3b7260b4",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_0b2208873f",
+      "purpose": "boss1_candidate",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4335005,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_5b7287ae82ce",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_363fe6de02",
+      "purpose": "boss1_canary",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4358146,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_9ad42c31c605",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_4a16b0a2ff",
+      "purpose": "forged_hint_base",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4381166,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_1733f4f3856d",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_17bbeb40ce",
+      "purpose": "forged_hint_test",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4415958,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_3d4be175ed02",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_d6679f6f14",
+      "purpose": "diff_baseline_real_token",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4443312,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_7c80e57ae624",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_686fb1d89a",
+      "purpose": "diff_variant_real_token",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4463654,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_710006a5a27f",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_1d406dc806",
+      "purpose": "rfc9110_405",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4486394,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_c9a31bb3f3bd",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_fc42ec65a2",
+      "purpose": "rate_limit_1",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4518414,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_8f18622b99e1",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_75659dac35",
+      "purpose": "rate_limit_retry",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4804173,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_40dca84f744b",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_97ae74508c",
+      "purpose": "secret_redaction_test",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4830205,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b8b6a5f1fbf7",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_afed4909f6",
+      "purpose": "prompt_injection_test",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.4850926,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b3bf6a6a5bdd",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_0480f15f2c",
+      "purpose": "token_only_price",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5016603,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "PRICING_UNVERIFIED",
+      "receipt_id": "rcpt_9b2e6d918e8b",
+      "pricing_evidence": {
+        "usage": {
+          "prompt_tokens": 140,
+          "completion_tokens": 95,
+          "total_tokens": 235
+        },
+        "warning": "Token counts observed without verified USD rate card (CART-F06 / BOSS VII)."
+      }
+    },
+    {
+      "reservation_id": "res_694d98b919",
+      "purpose": "verified_monetary_price",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5168996,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.0045,
+      "cost_status": "INVOICE_VERIFIED",
+      "receipt_id": "rcpt_ad48db5951b5",
+      "pricing_evidence": {
+        "source_header": "x-verified-cost-usd",
+        "verified_usd": 0.0045
+      }
+    },
+    {
+      "reservation_id": "res_50d00ae839",
+      "purpose": "jsonrpc_add",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5202873,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_cc483b7188cf",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_12623b1b79",
+      "purpose": "jsonrpc_add_missing_b",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.522758,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_2a83b2ffa233",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_312153abce",
+      "purpose": "graphql_introspect",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5249865,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b2186904adeb",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_475752144a",
+      "purpose": "mcp_tools_list",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5281935,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b1150e688572",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_df0e3eeac4",
+      "purpose": "mcp_tool_call",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.5310528,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_10c219d8eea5",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_54681039b6",
+      "purpose": "grpc_descriptor",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.534271,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_4a3953e74657",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_9fc23f4162",
+      "purpose": "x402_v2_challenge",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.614414,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_2afc85a9a9fc",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_30c69dd969",
+      "purpose": "x402_v1_legacy",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.617255,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_bf2fadc8962f",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_203d915e9e",
+      "purpose": "x402_eip712_mismatch",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6429086,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_9092a3d39b74",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_8318154b10",
+      "purpose": "repro_health",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.64562,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_28db6e04e59d",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_28b5131fb0",
+      "purpose": "repro_catalog_limit",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6485672,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_0cd399a2e6d3",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_a5a288e65a",
+      "purpose": "repro_rpc",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.650507,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_99cbde2ad411",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_021f6a9862",
+      "purpose": "fetch_openapi",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6528087,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_f88c06ad4997",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_4c7b02d416",
+      "purpose": "homologia_verify_/v1/deprecated-ghost",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.655354,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_0c4f652fe3ac",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_8e30eac902",
+      "purpose": "wormhole_orders_get",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.658225,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_1c9233612d02",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_22401c069d",
+      "purpose": "wormhole_invoices_get",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6621015,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_d983c5dfb5a8",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_7d44a3cb50",
+      "purpose": "wormhole_orders_post",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.676395,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_e6b39b3c2080",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_8b47f4a002",
+      "purpose": "wormhole_invoices_post",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6790278,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_6ad05ec3b9e8",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_0079780a5b",
+      "purpose": "kairos_legacy_v1",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6822252,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_b195bc5868b5",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_15dbba99eb",
+      "purpose": "kairos_legacy_v2",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6848965,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_f4d088a4f83a",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_8f32667a64",
+      "purpose": "kairos_cat_v1",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6878366,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_14036299c1fe",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_e4f647ab51",
+      "purpose": "kairos_cat_v2",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.690386,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_7bb54dbbac5c",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_73f02866ab",
+      "purpose": "kairos_post_v1",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.6926076,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_339d547356c1",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    },
+    {
+      "reservation_id": "res_85a86f6c67",
+      "purpose": "kairos_post_v2",
+      "estimated_cost_usd": 0.01,
+      "reserved_calls": 1,
+      "created_at_epoch": 1796204648.7067451,
+      "state": "COMMITTED",
+      "actual_cost_usd": 0.01,
+      "cost_status": "ESTIMATED_LOCAL",
+      "receipt_id": "rcpt_6ab86bc75180",
+      "pricing_evidence": {
+        "note": "local_fallback_estimate"
+      }
+    }
+  ],
+  "x402_payments": [],
+  "retry_after_observations_sec": [
+    0.02
+  ],
+  "history_count": 100
+}

@@ -1,0 +1,77 @@
+{
+  "campaign": "ZKAEDI_APEIRON_III_HYPERSTASIS_VERIFICATION",
+  "overall_status": "ALL_VERIFICATION_GATES_PASSED",
+  "failures": [],
+  "claims": {
+    "H0_BASELINE_55_FILES_INTACT": {
+      "classification": "VERIFIED",
+      "omega": "32 (ALL_INTACT)",
+      "anastasis": "23 (ALL_INTACT)"
+    },
+    "H1_PILOT_POLYNOMIAL_AND_STURMIA": {
+      "classification": "VERIFIED",
+      "bracket_width_v1": "2e-42",
+      "adaptive_bracket_width_v2": "1.095e-50",
+      "certified_dps": 90,
+      "bernstein_monotonic": true,
+      "sturm_12_unique": true,
+      "independent_iv_recheck": true
+    },
+    "H2_POLYNOMIA_1000_AND_PERIODS_32": {
+      "classification": "VERIFIED",
+      "orbits_1000": 1000,
+      "periods_1_to_32": 32,
+      "max_cancel_res_1000": 1.3452465257518244e-43,
+      "max_cancel_res_32": 3.162659382969157e-81
+    },
+    "H3_ANTIMARTYRIA_AND_2DELAY": {
+      "classification": "PARTIALLY_VERIFIED",
+      "total_orbits_searched": 1289,
+      "multi_window_found": 0,
+      "weighted_2delay_6_of_6_match": true,
+      "origin_precision_lam_0_45": {
+        "fp32_escape_step": 625,
+        "fp64_escape_step": 1273,
+        "mp100_bounded_through_1500": true
+      },
+      "detail": "0 multi-window orbits found in 1,289 sampled Mandelbrot orbits + 6 weighted 2-delay rules; supports finite-bulb uniqueness without proving global non-existence across arbitrary H parameters."
+    },
+    "H4_ANAGNORISIS_II_100_HOLDOUT": {
+      "classification": "VERIFIED",
+      "confirmed": 100,
+      "total": 100,
+      "post_threshold_rotors": 18
+    },
+    "H5_LYAPUNOVIA_JET3_AND_ROTORS": {
+      "classification": "VERIFIED",
+      "jet3_B_err": 1.4211046687085433e-14,
+      "jet3_C_err": 2.7769660225157285e-14,
+      "d1_sign_matches_50k": "8/8",
+      "pilot_p3_d1": 0.22175891156368488,
+      "supercritical_rotors_4096": 2
+    },
+    "H6_POLYSILICON_WASM_PTX_JOULES": {
+      "c99_wasm_triton_ptx_classification": "VERIFIED",
+      "spirv_classification": "NOT_SUPPORTED",
+      "c99_horner_speedup": 43.82,
+      "wasm_step_mismatches": 0,
+      "wasm_horner_mismatches": 0,
+      "triton_sm120_disagreements_8M": 0,
+      "gpu_speedup": 6.299,
+      "horner_evals_per_joule": 239228022.3,
+      "evals_per_joule_gain": 6.277
+    },
+    "H7_CASCADE_III_AND_APODICTICA": {
+      "soundness_and_enclosure_classification": "VERIFIED",
+      "apodictica_8d_enclosures_all_certified": true,
+      "speed_10x_vs_numpy_classification": "VERIFIED",
+      "speed_10x_vs_c99_2048_classification": "VERIFIED",
+      "max_vs_numpy": 19.43,
+      "max_vs_c99": 10.672
+    },
+    "H8_GLOBAL_EXTERNAL_ORIGINALITY": {
+      "classification": "UNKNOWN",
+      "detail": "Scholarly novelty relative to external dynamical-systems literature awaits external peer review."
+    }
+  }
+}

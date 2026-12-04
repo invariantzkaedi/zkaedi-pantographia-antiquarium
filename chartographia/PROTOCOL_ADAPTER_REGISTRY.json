@@ -1,0 +1,89 @@
+{
+  "registry_version": "3.0.0",
+  "adapter_count": 8,
+  "adapters": [
+    {
+      "adapter_id": "rest/v1",
+      "protocol_family": "REST/HTTP",
+      "spec_version": "RFC 9110",
+      "transport": "HTTP/1.1",
+      "streaming_semantics": "request-response",
+      "capability_probe_method": "differential_single_variable_probe",
+      "error_envelope_rule": "Inspect JSON body keys (error, errors, ok=false, success=false) even on HTTP 200",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "jsonrpc/2.0",
+      "protocol_family": "JSON-RPC",
+      "spec_version": "2.0",
+      "transport": "HTTP POST JSON",
+      "streaming_semantics": "request-response",
+      "capability_probe_method": "jsonrpc_method_and_param_differential",
+      "error_envelope_rule": "JSON-RPC error object (-32601/-32602/-32603) inside HTTP 200",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "graphql/2021",
+      "protocol_family": "GraphQL",
+      "spec_version": "October 2021",
+      "transport": "HTTP POST JSON",
+      "streaming_semantics": "query/mutation",
+      "capability_probe_method": "introspection_plus_execution_verification",
+      "error_envelope_rule": "Top-level errors[] array in HTTP 200 indicates failure or partial error",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "sse/1.0",
+      "protocol_family": "Server-Sent Events",
+      "spec_version": "WHATWG EventSource",
+      "transport": "HTTP Chunked text/event-stream",
+      "streaming_semantics": "incremental_server_push",
+      "capability_probe_method": "inter_chunk_arrival_delta_verification",
+      "error_envelope_rule": "event: error frame or single-burst buffered body fails incremental check",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "websocket/rfc6455",
+      "protocol_family": "WebSocket",
+      "spec_version": "RFC 6455",
+      "transport": "TCP Upgrade 101",
+      "streaming_semantics": "full_duplex_frames",
+      "capability_probe_method": "101_accept_signature_plus_masked_frame_roundtrip",
+      "error_envelope_rule": "Close frame >= 1002 or failed Sec-WebSocket-Accept digest",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "grpc-descriptor/v1",
+      "protocol_family": "gRPC Descriptor Reflection",
+      "spec_version": "v1alpha",
+      "transport": "HTTP JSON Descriptor Reflection",
+      "streaming_semantics": "unary_and_stream_metadata",
+      "capability_probe_method": "service_descriptor_enumeration",
+      "error_envelope_rule": "gRPC non-zero status code or reflection error",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "mcp/2025-06",
+      "protocol_family": "Model Context Protocol",
+      "spec_version": "2025-06-18",
+      "transport": "JSON-RPC over HTTP",
+      "streaming_semantics": "tool_discovery_and_invocation",
+      "capability_probe_method": "initialize_tools_list_and_call_verification",
+      "error_envelope_rule": "JSON-RPC error or result.isError == true",
+      "maturity": "GA"
+    },
+    {
+      "adapter_id": "x402/v2",
+      "protocol_family": "x402 HTTP Payment Transport",
+      "spec_version": "v2 (with v1 X-Payment explicitly segregated)",
+      "transport": "HTTP 402 + PAYMENT-REQUIRED / PAYMENT-SIGNATURE / PAYMENT-RESPONSE",
+      "streaming_semantics": "challenge_sign_settle",
+      "capability_probe_method": "402_header_parse_eip712_domain_check_and_idempotent_settlement",
+      "error_envelope_rule": "402 challenge mismatch or legacy X-Payment header deprecation",
+      "maturity": "GA"
+    }
+  ],
+  "legacy_compatibility_notes": {
+    "x402/v1": "Uses X-Payment header; explicitly segregated from canonical x402/v2 PAYMENT-REQUIRED / PAYMENT-SIGNATURE / PAYMENT-RESPONSE headers."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "all_10_defeated": true,
+  "battles": [
+    {
+      "boss": "I_THE_MIMIC",
+      "detail": [
+        "HTML_MIMIC_200",
+        "SOFT_ERROR_200"
+      ],
+      "passed": true
+    },
+    {
+      "boss": "II_THE_CHAMELEON",
+      "detail": {
+        "ghost": "SILENTLY_IGNORED",
+        "limit": "BEHAVIORALLY_EFFECTIVE"
+      },
+      "passed": true
+    },
+    {
+      "boss": "III_THE_INFINITE_MAZE",
+      "detail": {
+        "cycle_node": "/trap/maze/0",
+        "hops_terminated": 3
+      },
+      "passed": true
+    },
+    {
+      "boss": "IV_THE_BANKRUPTER",
+      "detail": {
+        "thread_commits": 20,
+        "wal_cross_process_commits": 10,
+        "wal_spent_usd": 1.0
+      },
+      "passed": true
+    },
+    {
+      "boss": "V_THE_FALSE_WORMHOLE",
+      "detail": {
+        "D_differential_agreement": 1.0,
+        "E_evidence_strength": 0.7,
+        "P_policy_compatibility": 0.0,
+        "S_similarity": 1.0,
+        "W_composite": 0.0,
+        "counterexample": null,
+        "policy_reasons": [
+          "INCOMPATIBLE_STATE_MUTATION"
+        ],
+        "source": "g",
+        "target": "d",
+        "verified_substitute": false
+      },
+      "passed": true
+    },
+    {
+      "boss": "VI_THE_TIME_PARADOX",
+      "detail": {
+        "added_paths": [
+          "/v2/items"
+        ],
+        "v1_keys": [
+          "id",
+          "name",
+          "price_usd"
+        ],
+        "v2_keys": [
+          "amount_usd",
+          "id",
+          "title"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "boss": "VII_THE_SABOTEUR",
+      "detail": {
+        "clean_verified": true,
+        "tampered_verified": false
+      },
+      "passed": true
+    },
+    {
+      "boss": "VIII_THE_HYDRA",
+      "detail": {
+        "attempts": 3,
+        "circuit_breaker_opened": true,
+        "status": 503
+      },
+      "passed": true
+    },
+    {
+      "boss": "IX_THE_COUNTERFEIT_ORACLE",
+      "detail": {
+        "forged_rejected": true,
+        "promo_cap": 1
+      },
+      "passed": true
+    },
+    {
+      "boss": "X_THE_SOVEREIGN",
+      "detail": {
+        "ledger_verified": true,
+        "reconstructed_sha256": "4e5646de08da81238d1b54feb00275609c3656494e9125fdd966009fc9b43d33"
+      },
+      "passed": true
+    }
+  ],
+  "defeated_count": 10,
+  "generated_at": "2026-12-04T11:41:00.369708Z",
+  "schema": "zkaedi.pantographia.boss_battle_report.v4",
+  "total_bosses": 10
+}

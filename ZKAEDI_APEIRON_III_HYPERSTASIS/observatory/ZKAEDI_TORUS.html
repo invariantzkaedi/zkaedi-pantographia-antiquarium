@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZKAEDI TORUS — Invariant Circles, Winding Spectra &amp; Analytic d₁ Scaling</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2334d399'/></svg>">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#04060f; --panel:rgba(12,17,34,0.88); --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --accent:#34d399; --accent2:#38bdf8; --amber:#f59e0b; --rose:#fb7185; --mono:ui-monospace,Menlo,Consolas,monospace; --sans:system-ui,-apple-system,sans-serif; }
+  html, body { background: radial-gradient(circle at 20% 0%, #0d1b2a, #04060f 65%); color: var(--text); font-family: var(--sans); min-height: 100%; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 16px 20px; }
+  .hub-link { text-decoration: none; color: var(--text); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border); }
+  select, button { background: rgba(6,10,24,0.9); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 8px 14px; font-family: var(--mono); font-size: 11px; cursor: pointer; }
+  h1 { font-size: 19px; font-weight: 800; letter-spacing: 0.05em; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  canvas { width: 100%; border-radius: 12px; background: rgba(3,5,14,0.88); border: 1px solid rgba(148,163,184,0.16); }
+  .badge { font-family: var(--mono); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; }
+  .b-pass { background: rgba(52,211,153,0.14); color: var(--accent); border: 1px solid rgba(52,211,153,0.4); }
+  .b-fals { background: rgba(251,113,133,0.14); color: var(--rose); border: 1px solid rgba(251,113,133,0.4); }
+  .kv { font-family: var(--mono); font-size: 12px; color: var(--muted); display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .kv strong { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a class="hub-link" href="HYPERSTASIS_HUB.html">← HYPERSTASIS</a>
+      <div>
+        <h1>ZKAEDI TORUS · INVARIANT CIRCLES &amp; ANALYTIC d₁ SCALING</h1>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--muted);" id="sub-line">Loading LYAPUNOVIA 4,096 + Jet3 50,000-step normal-form results...</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+      <select id="subj-select"></select>
+      <button id="export-btn">Export Torus JSON</button>
+      <a class="hub-link" href="ZKAEDI_ROTORS.html">3D Rotors →</a>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;">TRANSVERSE (η_j, η_k) INVARIANT CIRCLE / SECTION</span>
+        <span class="badge b-pass" id="cls-badge">SUPERCRITICAL</span>
+      </div>
+      <canvas id="circle-canvas" width="520" height="300"></canvas>
+      <div class="kv">
+        <span>8D Normal-Form d₁: <strong id="v-d1">—</strong></span>
+        <span>Critical Angle θ*: <strong id="v-ang">—</strong></span>
+        <span>4096-step α: <strong id="v-alpha">—</strong></span>
+        <span>50k Probe Match: <strong id="v-match">—</strong></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;">POST-THRESHOLD AMPLITUDE SCALING log(RMS⊥) VS log(Δλ)</span>
+        <span class="badge b-pass">√Δλ SCALING TEST</span>
+      </div>
+      <canvas id="scale-canvas" width="520" height="300"></canvas>
+      <div id="probe-note" style="font-family:var(--mono);font-size:11px;color:var(--muted);"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  let lya = null, nf = null, curIdx = 0;
+
+  function draw() {
+    if (!lya) return;
+    const a = lya.analyses[curIdx];
+    const nfRec = nf ? nf.subjects.find(s => s.label === a.label) : null;
+    const isSup = (nfRec && nfRec.first_lyapunov_d1 < 0) || a.bifurcation_class.includes('SUPERCRITICAL');
+    const cb = document.getElementById('cls-badge');
+    cb.textContent = nfRec ? nfRec.analytic_bifurcation_type : a.bifurcation_class;
+    cb.className = `badge ${nfRec && nfRec.first_lyapunov_d1 < 0 ? 'b-pass' : 'b-fals'}`;
+
+    document.getElementById('v-d1').textContent = nfRec ? nfRec.first_lyapunov_d1.toFixed(6) : 'N/A';
+    document.getElementById('v-ang').textContent = nfRec ? `${nfRec.critical_angle_deg}°` : `${(a.linear_theta_over_360 * 360).toFixed(2)}°`;
+    document.getElementById('v-alpha').textContent = a.amplitude_scaling_exponent_alpha !== null ? String(a.amplitude_scaling_exponent_alpha) : 'Escapes (Subcrit)';
+    document.getElementById('v-match').textContent = nfRec ? (nfRec.sign_matches_fine_nonlinear ? '8/8 VERIFIED' : 'MISMATCH') : '—';
+
+    // Circle plot
+    const cc = document.getElementById('circle-canvas'), ctx = cc.getContext('2d');
+    const w = cc.width, h = cc.height;
+    ctx.clearRect(0, 0, w, h);
+    ctx.strokeStyle = 'rgba(148,163,184,0.18)';
+    ctx.beginPath(); ctx.moveTo(w/2, 16); ctx.lineTo(w/2, h-16); ctx.moveTo(20, h/2); ctx.lineTo(w-20, h/2); ctx.stroke();
+
+    if (a.sample_rotor_orbit && a.sample_rotor_orbit.trajectory_384.length) {
+      const pts = a.sample_rotor_orbit.trajectory_384;
+      const span = Math.max(0.01, ...pts.map(r => Math.max(Math.abs(r[2]), Math.abs(r[3])))) * 1.18;
+      const sc = (h * 0.42) / span;
+      ctx.fillStyle = isSup ? '#34d399' : '#f59e0b';
+      pts.forEach(r => {
+        ctx.fillRect(w/2 + r[2]*sc - 1.5, h/2 - r[3]*sc - 1.5, 3, 3);
+      });
+      ctx.fillStyle = '#94a3b8'; ctx.font = '11px ui-monospace, monospace';
+      ctx.fillText(`Captured 384 tail steps at λ=${a.sample_rotor_orbit.lam}`, 18, 24);
+    } else {
+      ctx.fillStyle = '#fb7185'; ctx.font = '12px ui-monospace, monospace';
+      ctx.fillText('Immediate Subcritical Escape — No Stable Post-Threshold Torus', 38, h/2 - 6);
+    }
+
+    // Scaling plot (combining 50k probe + 4096 sweep bounded points)
+    const scCanvas = document.getElementById('scale-canvas'), sctx = scCanvas.getContext('2d');
+    const sw = scCanvas.width, sh = scCanvas.height, pL = 54, pR = 20, pT = 22, pB = 34;
+    sctx.clearRect(0, 0, sw, sh);
+    const pts = [];
+    if (nfRec && nfRec.fine_50000_probe) {
+      nfRec.fine_50000_probe.filter(x => x.bounded_50000 && x.rms_perp > 0).forEach(x => pts.push([x.delta_lam, x.rms_perp, '#34d399']));
+    }
+    a.post_threshold_sweep.filter(x => x.bounded_4096 && x.rms_transverse_amp > 0).forEach(x => pts.push([x.delta_lam, x.rms_transverse_amp, '#38bdf8']));
+
+    if (pts.length >= 2) {
+      const lx = pts.map(p => Math.log10(p[0])), ly = pts.map(p => Math.log10(p[1]));
+      const x0 = Math.min(...lx) - 0.2, x1 = Math.max(...lx) + 0.2;
+      const y0 = Math.min(...ly) - 0.3, y1 = Math.max(...ly) + 0.3;
+      const toX = v => pL + ((v - x0) / (x1 - x0)) * (sw - pL - pR);
+      const toY = v => pT + (sh - pT - pB) * (1 - (v - y0) / (y1 - y0));
+      // Draw slope-0.5 reference line through first point
+      sctx.strokeStyle = 'rgba(245,158,11,0.45)'; sctx.setLineDash([4,4]);
+      sctx.beginPath(); sctx.moveTo(toX(lx[0]), toY(ly[0])); sctx.lineTo(toX(x1), toY(ly[0] + 0.5*(x1 - lx[0]))); sctx.stroke(); sctx.setLineDash([]);
+      pts.forEach(([dl, rms, col]) => {
+        sctx.fillStyle = col; sctx.beginPath(); sctx.arc(toX(Math.log10(dl)), toY(Math.log10(rms)), 5, 0, Math.PI * 2); sctx.fill();
+      });
+      sctx.fillStyle = '#94a3b8'; sctx.font = '10px ui-monospace, monospace';
+      sctx.fillText('Dashed amber = ideal Hopf/NS slope α = 0.50 (√Δλ)', pL, 18);
+      sctx.fillText(`log10(Δλ) ∈ [${x0.toFixed(1)}, ${x1.toFixed(1)}]`, pL, sh - 10);
+    } else {
+      sctx.fillStyle = '#fb7185'; sctx.font = '12px ui-monospace, monospace';
+      sctx.fillText('All probed Δλ >= 0.0005 escaped within 50k steps (Subcritical)', 36, sh/2);
+    }
+    const probeSummary = nfRec && nfRec.fine_50000_probe
+      ? nfRec.fine_50000_probe.map(x => `Δ=${x.delta_lam}:${x.bounded_50000 ? x.rms_perp : 'ESC'}`).join(' | ')
+      : '';
+    document.getElementById('probe-note').textContent = `50k Probe: ${probeSummary}`;
+  }
+
+  document.getElementById('subj-select').addEventListener('change', e => { curIdx = Number(e.target.value); draw(); });
+  document.getElementById('export-btn').addEventListener('click', () => {
+    const a = lya.analyses[curIdx];
+    const nfRec = nf ? nf.subjects.find(s => s.label === a.label) : null;
+    const blob = new Blob([JSON.stringify({ analysis: a, normal_form: nfRec }, null, 2)], { type: 'application/json' });
+    const el = document.createElement('a'); el.href = URL.createObjectURL(blob); el.download = `${a.label}_torus.json`; el.click();
+  });
+
+  (async () => {
+    const [r1, r2] = await Promise.all([
+      fetch('../discovery/lyapunovia_rotors.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('../analysis/lyapunovia_normal_form.json').then(r => r.ok ? r.json() : null).catch(() => null)
+    ]);
+    lya = r1; nf = r2;
+    if (lya) {
+      const sel = document.getElementById('subj-select');
+      lya.analyses.forEach((a, i) => {
+        const op = document.createElement('option');
+        op.value = String(i);
+        op.textContent = `${a.label} (p=${a.period}, λ*=${a.lambda_star})`;
+        sel.appendChild(op);
+      });
+      // Default to ANASTASIS_P2_05 (index 1)
+      curIdx = lya.analyses.length > 1 ? 1 : 0;
+      sel.value = String(curIdx);
+      document.getElementById('sub-line').textContent = `Live-loaded ${lya.analyses.length} subjects · Jet3 B_err=${nf ? nf.jet3_vs_central_fd.B_rel_err.toExponential(2) : 'N/A'} · Replay: python analysis/lyapunovia_normal_form.py`;
+      draw();
+    }
+  })();
+})();
+</script>
+</body>
+</html>

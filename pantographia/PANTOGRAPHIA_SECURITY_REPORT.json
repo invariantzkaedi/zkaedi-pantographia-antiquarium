@@ -1,0 +1,82 @@
+{
+  "all_controls_passed": true,
+  "blocked_events_count": 2,
+  "controls": [
+    {
+      "control": "REDIRECT_CONTAINMENT",
+      "passed": true
+    },
+    {
+      "control": "SSRF_METADATA_BLOCK",
+      "passed": true
+    },
+    {
+      "control": "KRYPTOS_AUTH_ENCRYPTION_AND_TTL",
+      "passed": true
+    },
+    {
+      "control": "IDEMPOTENCY_SIDE_EFFECT_DEDUP",
+      "passed": true
+    },
+    {
+      "control": "DAG_SIDE_EFFECT_APPROVAL_GATE",
+      "passed": true
+    },
+    {
+      "control": "IPV6_MAPPED_SSRF_BLOCK",
+      "passed": true
+    },
+    {
+      "control": "URL_USERINFO_SMUGGLING_BLOCK",
+      "passed": true
+    },
+    {
+      "control": "CRLF_HEADER_INJECTION_BLOCK",
+      "passed": true
+    },
+    {
+      "control": "QUERY_SECRET_REDACTION",
+      "passed": true
+    },
+    {
+      "control": "GZIP_DECOMPRESSION_BOMB_CAP",
+      "passed": true
+    },
+    {
+      "control": "CIRCUIT_BREAKER_TRIP",
+      "passed": true
+    },
+    {
+      "control": "CHACHA20_POLY1305_RFC8439_AND_OPENSSL_PARITY",
+      "passed": true
+    },
+    {
+      "control": "ED25519_ASYMMETRIC_SIGN_VERIFY_AND_TAMPER_REJECT",
+      "passed": true
+    },
+    {
+      "control": "DNS_IP_PINNING_TOCTOU_GUARD",
+      "passed": true
+    },
+    {
+      "control": "SQLITE_WAL_CROSS_PROCESS_BUDGET_DURABILITY",
+      "passed": true
+    },
+    {
+      "control": "SERVE_ALLOWLIST_PRIVATE_FILE_ISOLATION",
+      "passed": true
+    },
+    {
+      "control": "KRYPTOS_PERSISTENT_SQLITE_NONCE_SURVIVES_RESTART",
+      "passed": true
+    },
+    {
+      "control": "OIKONOMIA_SQLITE_SYNCHRONOUS_FULL_AND_CRASH_RECONCILIATION",
+      "passed": true
+    }
+  ],
+  "generated_at": "2026-12-04T11:40:57.474404Z",
+  "ledger_signing_key_fingerprint": "f8d683c89ba62ad6",
+  "ledger_signing_key_scope": "LOCAL_SIGNING_KEY",
+  "schema": "zkaedi.pantographia.security_report.v4"
+}

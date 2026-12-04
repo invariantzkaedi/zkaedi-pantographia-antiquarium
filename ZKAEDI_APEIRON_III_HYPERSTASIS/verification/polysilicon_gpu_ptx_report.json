@@ -1,0 +1,44 @@
+{
+  "campaign": "POLYSILICON_WASM_TRITON_PTX_JOULES",
+  "device_name": "NVIDIA GeForce RTX 5070 Laptop GPU",
+  "triton_version": "3.6.0",
+  "wasm32_horner": {
+    "corpus_size": 1024,
+    "wasm_bytes": 512,
+    "mismatches_vs_gcc_c99": 0,
+    "mismatches_vs_fp64_away_from_5e4_band": 0,
+    "stable_count": 354
+  },
+  "triton_sm120_ptx": {
+    "N_points": 8388608,
+    "ptx_file": "kernels/zkaedi_horner_sm120.ptx",
+    "ptx_lines": 287,
+    "disagreements_horner_vs_eig": 0,
+    "horner_kernel": {
+      "iterations": 2960,
+      "total_evals": 24830279680,
+      "elapsed_sec": 2.21,
+      "us_per_8M_batch": 746.64,
+      "mean_gpu_watts": 46.96,
+      "power_samples": 25,
+      "total_joules": 103.793,
+      "evals_per_sec": 11235200530.9,
+      "evals_per_joule": 239228022.3
+    },
+    "complex_eigensolver_kernel": {
+      "iterations": 480,
+      "total_evals": 4026531840,
+      "elapsed_sec": 2.2575,
+      "us_per_8M_batch": 4703.09,
+      "mean_gpu_watts": 46.8,
+      "power_samples": 25,
+      "total_joules": 105.655,
+      "evals_per_sec": 1783636453.5,
+      "evals_per_joule": 38110261.4
+    },
+    "gpu_time_speedup": 6.299,
+    "evals_per_joule_gain": 6.277
+  },
+  "spirv_status": "NOT_SUPPORTED",
+  "spirv_note": "Toolchain zcc.exe targets wasm32 and win64 PE32+ only; SPIR-V shader emission is not supported on this host."
+}

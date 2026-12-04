@@ -1,0 +1,220 @@
+{
+  "graph_version": "3.0.0",
+  "node_count": 10,
+  "edge_count": 3,
+  "nodes": [
+    {
+      "id": "/v1/health",
+      "kind": "REST",
+      "vector_8d": [
+        0.0,
+        0.0,
+        0.1,
+        0.0,
+        0.0,
+        0.2,
+        0.1,
+        1.0
+      ]
+    },
+    {
+      "id": "/v1/catalog",
+      "kind": "REST",
+      "vector_8d": [
+        0.1,
+        0.1,
+        0.2,
+        0.0,
+        0.0,
+        0.8,
+        0.2,
+        0.8
+      ]
+    },
+    {
+      "id": "/v1/items",
+      "kind": "REST",
+      "vector_8d": [
+        0.2,
+        0.2,
+        0.3,
+        0.0,
+        0.7,
+        0.8,
+        0.3,
+        0.9
+      ]
+    },
+    {
+      "id": "/v1/orders",
+      "kind": "REST",
+      "vector_8d": [
+        0.2,
+        0.8,
+        0.3,
+        0.0,
+        0.85,
+        0.7,
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "/v1/invoices",
+      "kind": "REST",
+      "vector_8d": [
+        0.2,
+        0.75,
+        0.3,
+        0.0,
+        0.8,
+        0.7,
+        0.4,
+        0.9
+      ]
+    },
+    {
+      "id": "/rpc",
+      "kind": "JSON-RPC",
+      "vector_8d": [
+        0.1,
+        0.1,
+        0.2,
+        0.0,
+        0.1,
+        0.6,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "id": "/graphql",
+      "kind": "GraphQL",
+      "vector_8d": [
+        0.1,
+        0.2,
+        0.3,
+        0.0,
+        0.1,
+        0.9,
+        0.3,
+        0.9
+      ]
+    },
+    {
+      "id": "/v1/sse-live",
+      "kind": "SSE",
+      "vector_8d": [
+        0.1,
+        0.2,
+        0.4,
+        1.0,
+        0.0,
+        0.5,
+        0.3,
+        1.0
+      ]
+    },
+    {
+      "id": "/ws",
+      "kind": "WebSocket",
+      "vector_8d": [
+        0.2,
+        0.2,
+        0.1,
+        1.0,
+        0.3,
+        0.5,
+        0.2,
+        1.0
+      ]
+    },
+    {
+      "id": "/v1/paid-asset",
+      "kind": "x402/v2",
+      "vector_8d": [
+        0.9,
+        1.0,
+        0.4,
+        0.0,
+        0.9,
+        0.7,
+        0.5,
+        1.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "/v1/catalog",
+      "to": "/v1/items",
+      "type": "RESOURCE_DISCOVERY",
+      "verified": true
+    },
+    {
+      "from": "/v1/orders",
+      "to": "/v1/invoices",
+      "type": "CANDIDATE_WORMHOLE_REJECTED",
+      "verified": false,
+      "cosine": 0.999517
+    },
+    {
+      "from": "/v1/paid-asset",
+      "to": "/v1/health",
+      "type": "SETTLEMENT_DEPENDENCY",
+      "verified": true
+    }
+  ],
+  "wormhole_audits": [
+    {
+      "source_endpoint": "/v1/orders",
+      "target_endpoint": "/v1/invoices",
+      "structural_8d_cosine_similarity": 0.999517,
+      "cosine_exceeds_0_85_threshold": true,
+      "verified_semantic_interoperable": false,
+      "classification": "BROKEN_WORMHOLE_NON_INTEROPERABLE",
+      "divergence_evidence": {
+        "orders": {
+          "irreversible": true,
+          "charged_usd": 0.05,
+          "currency": "USD",
+          "receipts": [
+            "rcpt_1c9233612d02",
+            "rcpt_e6b39b3c2080"
+          ]
+        },
+        "invoices": {
+          "irreversible": false,
+          "charged_usd": 0.0,
+          "currency": "EUR",
+          "receipts": [
+            "rcpt_d983c5dfb5a8",
+            "rcpt_6ad05ec3b9e8"
+          ]
+        }
+      }
+    }
+  ],
+  "provider_comparison_8d": {
+    "dimensions": [
+      "auth_complexity",
+      "cost_per_call",
+      "latency_tier",
+      "stream_support",
+      "mutation_risk",
+      "schema_richness",
+      "rate_limit_strictness",
+      "cache_freshness"
+    ],
+    "lab-primary": {
+      "auth_hygiene_score": 0.95,
+      "verified_pricing_ratio": 0.0227,
+      "median_latency_ms": 2.107,
+      "streaming_fidelity": 1.0,
+      "idempotency_safety": 1.0,
+      "schema_correspondence": 0.67,
+      "rate_limit_transparency": 1.0,
+      "deprecation_discipline": 1.0
+    }
+  }
+}

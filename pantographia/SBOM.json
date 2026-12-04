@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-04T11:41:04.196788Z",
+  "package": "zkaedi-pantographia-omega",
+  "runtime_dependencies": {
+    "compilers_absent_not_supported": [
+      "rustc",
+      "go",
+      "grpcurl",
+      "grpcio"
+    ],
+    "compilers_used": [
+      "H:\\__DOWNLOADS\\zcc_github_upload\\zcc.exe",
+      "wsl gcc",
+      "node v26.13.1"
+    ],
+    "external_python_packages_installed": [],
+    "python_stdlib": "3.15.2",
+    "wsl_python_packages_used": [
+      "z3-solver"
+    ]
+  },
+  "schema": "zkaedi.pantographia.sbom.v451",
+  "version": "4.5.1",
+  "zero_hidden_installs": true
+}

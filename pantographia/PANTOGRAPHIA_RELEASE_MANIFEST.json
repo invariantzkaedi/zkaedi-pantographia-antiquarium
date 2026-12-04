@@ -1,0 +1,98 @@
+{
+  "core_gates": {
+    "ast_mutants_zero_critical_survived": true,
+    "baselines_untouched": true,
+    "boss_battles_10_of_10": true,
+    "evidence_ledger_chain_valid": true,
+    "nemesis_1m_zero_failures": true,
+    "observatory_100pct_endpoints_embedded": true,
+    "observatory_zcc_ef7_and_js_valid": true,
+    "omnicatalog_endpoints_ge_1000": true,
+    "omnicatalog_services_ge_100": true,
+    "polyglotta_supported_11_of_11": true,
+    "sdk_live_parity_4_runtimes": true,
+    "security_controls_all_passed": true,
+    "synapsis_verified_wormhole_and_counterexamples": true,
+    "wasm32_1024_zero_mismatches": true,
+    "z3_8_invariants_and_2_nc": true
+  },
+  "core_release_status": "VERIFIED",
+  "generated_at": "2026-12-04T11:41:04.205247Z",
+  "honest_gap_inventory": [
+    {
+      "component": "gRPC protocol adapter",
+      "reason": "grpcio and grpcurl not installed in environment",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "component": "Rust SDK compilation",
+      "reason": "rustc compiler not installed; contract file emitted without compilation claim",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "component": "Go SDK compilation",
+      "reason": "go compiler not installed; contract file emitted without compilation claim",
+      "status": "NOT_SUPPORTED"
+    },
+    {
+      "component": "External CA / Sigstore Rekor transparency log",
+      "reason": "Asymmetrically signed with local Ed25519 release key (PANTOGRAPHIA_RELEASE_PUBKEY.pem + PANTOGRAPHIA_RELEASE_SIGNATURE.json) plus SHA256SUMS; external CA/Sigstore Rekor upload not executed",
+      "status": "PARTIAL"
+    },
+    {
+      "component": "Hosted GitHub Actions CI run",
+      "reason": ".github/workflows/pantographia-ci.yml created locally; remote GitHub Actions execution not triggered",
+      "status": "NOT_EXECUTED_REMOTELY"
+    }
+  ],
+  "metrics_summary": {
+    "ast_mutants_killed": "28/28",
+    "bosses_defeated": 10,
+    "endpoints_per_service": 5.98,
+    "ledger_entries": 125,
+    "ledger_tail_sha256": "02171d952294d8e38db1949cbebd8a28ac7a00dbe430814f1afc5ba71c4197a1",
+    "live_public_services": 180,
+    "local_sovereign_services": 2,
+    "nemesis_cases": 1000000,
+    "protocols_not_supported": 1,
+    "protocols_verified": 11,
+    "security_controls_passed": 18,
+    "total_endpoints": 1089,
+    "total_schemas": 2002,
+    "total_services": 182,
+    "wasm32_parity": "1024/1024 (mismatches=0)",
+    "z3_invariants_proven": "8/8"
+  },
+  "omniverse_full_target_status": "PARTIAL",
+  "platform": "ZKAEDI PANTOGRAPHIA OMEGA v4.5.1",
+  "preserved_baselines": {
+    "chartographia": {
+      "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia",
+      "checked": 39,
+      "manifest": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia\\SHA256SUMS",
+      "manifest_sha256": "9d7860b8bd2f506a3a2c9461cf0b75a9d2af97a10b960a49d2adc76bbcf1aceb",
+      "mismatches": [],
+      "status": "VERIFIED",
+      "verified": true
+    },
+    "hyperstasis": {
+      "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\ZKAEDI_APEIRON_III_HYPERSTASIS",
+      "checked": 48,
+      "manifest": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\ZKAEDI_APEIRON_III_HYPERSTASIS\\SHA256SUMS",
+      "manifest_sha256": "acfd7a6ea1a908ef1d3cde47f7aa338f6a6501436c769949991e8727818d6ae7",
+      "mismatches": [],
+      "status": "VERIFIED",
+      "verified": true
+    }
+  },
+  "schema": "zkaedi.pantographia.release_manifest.v451",
+  "signing_metadata": {
+    "asymmetric_algorithm": "Ed25519 (RFC 8032)",
+    "ed25519_pubkey_file": "PANTOGRAPHIA_RELEASE_PUBKEY.pem",
+    "ed25519_pubkey_fingerprint": "e892b8034084a8463d011c89",
+    "ed25519_signature_file": "PANTOGRAPHIA_RELEASE_SIGNATURE.json",
+    "ledger_hmac_key_fingerprint": "f8d683c89ba62ad6",
+    "scope": "LOCAL_ED25519_ASYMMETRIC_AND_HMAC_LEDGER"
+  },
+  "version": "4.5.1"
+}

@@ -1,0 +1,52 @@
+{
+  "matrix_version": "3.0.0",
+  "python_runtime": "3.15.2",
+  "zero_third_party_deps": true,
+  "protocols": [
+    {
+      "adapter": "rest/v1",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "jsonrpc/2.0",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "graphql/2021",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "sse/1.0",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "websocket/rfc6455",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "grpc-descriptor/v1",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "mcp/2025-06",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "x402/v2",
+      "status": "VERIFIED",
+      "live_lab_tested": true
+    },
+    {
+      "adapter": "x402/v1",
+      "status": "LEGACY_SEGREGATED",
+      "live_lab_tested": true
+    }
+  ]
+}

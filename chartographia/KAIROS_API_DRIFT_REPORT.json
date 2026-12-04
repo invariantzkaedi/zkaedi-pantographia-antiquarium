@@ -1,0 +1,55 @@
+{
+  "report_version": "3.0.0",
+  "drift_events_count": 3,
+  "breaking_changes_count": 2,
+  "drift_events": [
+    {
+      "event_id": "drift_001",
+      "endpoint": "/v1/legacy-v1",
+      "severity": "BREAKING_REMOVAL",
+      "v1_observation": {
+        "status": 200,
+        "deprecation_header": "true",
+        "sunset": "Wed, 01 Jan 2025 00:00:00 GMT"
+      },
+      "v2_observation": {
+        "status": 410
+      },
+      "claim_status_after_drift": "DEPRECATED",
+      "boss_guard": "BOSS VIII \u2014 THE IMMORTAL ROUTE"
+    },
+    {
+      "event_id": "drift_002",
+      "endpoint": "/v1/catalog",
+      "severity": "SCHEMA_FIELD_SHIFT",
+      "v1_item_keys": [
+        "category",
+        "id",
+        "name",
+        "priority"
+      ],
+      "v2_item_keys": [
+        "category",
+        "id",
+        "name",
+        "tier"
+      ],
+      "removed_fields": [
+        "priority"
+      ],
+      "added_fields": [
+        "tier"
+      ]
+    },
+    {
+      "event_id": "drift_003",
+      "endpoint": "/v1/items",
+      "severity": "BREAKING_NEW_REQUIRED_FIELD",
+      "v1_status_without_category": 201,
+      "v2_status_without_category": 422,
+      "v2_error": {
+        "error": "Missing required field in v2: category"
+      }
+    }
+  ]
+}

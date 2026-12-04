@@ -1,0 +1,59 @@
+{
+  "report_version": "3.0.0",
+  "spec_url_path": "/openapi.json",
+  "spec_fetch_status": 200,
+  "summary": {
+    "documented_route_count": 3,
+    "verified_rest_route_count": 3,
+    "confirmed_matches": 2,
+    "documented_phantom_routes": 1,
+    "undocumented_verified_capabilities": 1,
+    "parameter_mismatches": 1,
+    "spec_route_precision": 0.6667,
+    "spec_route_recall": 0.6667
+  },
+  "confirmed_matches": [
+    {
+      "endpoint": "/v1/catalog",
+      "method": "GET",
+      "claims": [
+        "sort_descending"
+      ]
+    },
+    {
+      "endpoint": "/v1/items",
+      "method": "POST",
+      "claims": [
+        "required_field:name"
+      ]
+    }
+  ],
+  "documented_phantom_routes": [
+    {
+      "endpoint": "/v1/deprecated-ghost",
+      "method": "GET",
+      "spec_claimed": true,
+      "live_status": 404,
+      "receipt_id": "rcpt_0c4f652fe3ac",
+      "classification": "PHANTOM_SPEC_ROUTE"
+    }
+  ],
+  "undocumented_verified_capabilities": [
+    {
+      "endpoint": "/v1/health",
+      "method": "GET",
+      "capability": "service_health",
+      "evidence_level": "REPRODUCED"
+    }
+  ],
+  "parameter_mismatches": [
+    {
+      "endpoint": "/v1/catalog",
+      "parameter": "phantom_spec_param",
+      "spec_says": {
+        "required": true
+      },
+      "empirical_status": "UNDEMONSTRATED_OR_PHANTOM"
+    }
+  ]
+}

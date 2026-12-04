@@ -1,0 +1,24 @@
+name: ZKAEDI PANTOPTEIA Cross-OS Verification
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'pantopteia/**'
+
+jobs:
+  verify-pantopteia:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        python-version: ['3.12']
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run Zero-Import Independent Verifier (30 Mutations)
+        run: |
+          python pantopteia/PANTOPTEIA_INDEPENDENT_VERIFIER.py --release-root pantopteia --trust-policy pantopteia/EXTERNAL_TRUST_POLICY.json --run-mutations

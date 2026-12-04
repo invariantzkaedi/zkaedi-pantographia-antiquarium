@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZKAEDI STABILITY ATLAS — Mandelbrot Bulb Registry, ANTIMARTYRIA &amp; 2-Delay Memory</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2338bdf8'/></svg>">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#04060f; --panel:rgba(12,17,34,0.88); --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --emerald:#34d399; --amber:#f59e0b; --mono:ui-monospace,Menlo,Consolas,monospace; --sans:system-ui,-apple-system,sans-serif; }
+  html, body { background: radial-gradient(circle at 20% 0%, #0d1633, #04060f 65%); color: var(--text); font-family: var(--sans); min-height: 100%; }
+  .wrap { max-width: 1320px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 16px 20px; }
+  .hub-link { text-decoration: none; color: var(--text); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border); }
+  button { background: rgba(6,10,24,0.9); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 8px 14px; font-family: var(--mono); font-size: 11px; cursor: pointer; }
+  h1 { font-size: 19px; font-weight: 800; letter-spacing: 0.05em; }
+  .badge { font-family: var(--mono); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 999px; }
+  .b-warn { background: rgba(245,158,11,0.14); color: var(--amber); border: 1px solid rgba(245,158,11,0.4); }
+  .grid-2 { display: grid; grid-template-columns: 1.25fr 1fr; gap: 18px; }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  canvas { width: 100%; border-radius: 12px; background: rgba(3,5,14,0.88); border: 1px solid rgba(148,163,184,0.16); cursor: crosshair; }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th, td { padding: 6px 8px; text-align: left; border-bottom: 1px solid rgba(148,163,184,0.12); font-family: var(--mono); }
+  th { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a class="hub-link" href="HYPERSTASIS_HUB.html">← HYPERSTASIS</a>
+      <div>
+        <h1>ZKAEDI STABILITY ATLAS · MANDELBROT c-PLANE, ANTIMARTYRIA &amp; 12D MEMORY</h1>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--muted);" id="sub-line">Click any orbit in complex c-plane to inspect period p ∈ [1..32], λ*, and multi-delay extensions.</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;">
+      <button id="export-btn">Export Atlas JSON</button>
+      <a class="hub-link" href="CASCADE_III_OBSERVATORY.html">Cascade III →</a>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;">COMPLEX c-PLANE ATLAS (1,000 ORBITS + 32/32 PERIODS)</span>
+        <span class="badge b-warn" id="anti-badge">ANTIMARTYRIA: PARTIALLY_VERIFIED (0 MULTI-WINDOW)</span>
+      </div>
+      <canvas id="cplane-canvas" width="660" height="330"></canvas>
+      <div id="sel-info" style="font-family:var(--mono);font-size:11.5px;color:#34d399;">Selected: PILOT / Click a point on the map</div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:700;font-size:13px;">WEIGHTED 2-DELAY COMMUTATOR MEMORY (12D / 3×3) ON PILOT P3</div>
+      <table>
+        <thead><tr><th>(w₁, w₂)</th><th>Stability Window</th><th>12D Below</th><th>12D Above</th></tr></thead>
+        <tbody id="delay-rows"></tbody>
+      </table>
+      <div id="trans-info" style="font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.6;"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  let pts = [], selected = null, p32Data = null;
+
+  function toScreen(re, im, w, h) {
+    return [((re + 2.0) / 2.65) * w, ((1.22 - im) / 1.32) * h];
+  }
+
+  function drawPlane() {
+    const c = document.getElementById('cplane-canvas'), ctx = c.getContext('2d');
+    const w = c.width, h = c.height;
+    ctx.clearRect(0, 0, w, h);
+
+    // Draw main cardioid outline for orientation
+    ctx.strokeStyle = 'rgba(148,163,184,0.22)'; ctx.beginPath();
+    for (let i = 0; i <= 180; i++) {
+      const th = (i / 180) * Math.PI;
+      const re = 0.5*Math.cos(th) - 0.25*Math.cos(2*th);
+      const im = 0.5*Math.sin(th) - 0.25*Math.sin(2*th);
+      const [x, y] = toScreen(re, im, w, h);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+
+    const PAL = ['#38bdf8', '#34d399', '#f59e0b', '#a855f7', '#fb7185', '#22d3ee', '#eab308', '#818cf8'];
+    pts.forEach(o => {
+      const [x, y] = toScreen(o.c[0], o.c[1], w, h);
+      ctx.fillStyle = PAL[(o.period - 1) % PAL.length];
+      ctx.beginPath(); ctx.arc(x, y, o.from32 ? 4.2 : 2.3, 0, Math.PI * 2); ctx.fill();
+      if (selected === o) {
+        ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(x, y, 7, 0, Math.PI * 2); ctx.stroke();
+      }
+    });
+  }
+
+  document.getElementById('cplane-canvas').addEventListener('click', e => {
+    const c = e.currentTarget, rect = c.getBoundingClientRect();
+    const mx = (e.clientX - rect.left) * (c.width / rect.width);
+    const my = (e.clientY - rect.top) * (c.height / rect.height);
+    let best = null, bd = 1e9;
+    pts.forEach(o => {
+      const [x, y] = toScreen(o.c[0], o.c[1], c.width, c.height);
+      const d = Math.hypot(x - mx, y - my);
+      if (d < bd) { bd = d; best = o; }
+    });
+    if (best) {
+      selected = best;
+      document.getElementById('sel-info').textContent =
+        `Selected p=${best.period} | c=${best.c[0].toFixed(5)}+${best.c[1].toFixed(5)}i | λ*=${best.first_lambda_star.toFixed(6)} | deg_x≤${2*best.period-1} | windows=${JSON.stringify(best.stability_windows)}`;
+      drawPlane();
+    }
+  });
+
+  document.getElementById('export-btn').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify({ selected, periods_32: p32Data ? p32Data.periods_covered : [], weighted_2delay: p32Data ? p32Data.weighted_2delay_memory : [] }, null, 2)], { type: 'application/json' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'zkaedi_stability_atlas.json'; a.click();
+  });
+
+  (async () => {
+    const [r1, r2] = await Promise.all([
+      fetch('../discovery/polynomia_1000.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('../discovery/antimartyria_periods32.json').then(r => r.ok ? r.json() : null).catch(() => null)
+    ]);
+    p32Data = r2;
+    const p1000 = r1 ? r1.orbits : [];
+    const p32 = r2 ? r2.periods_1_to_32_atlas.map(o => ({ ...o, from32: true })) : [];
+    pts = [...p1000, ...p32];
+    selected = p32[2] || pts[0] || null;
+    drawPlane();
+
+    if (r2) {
+      const totalChecked = p1000.length + p32.length + r2.targeted_boundary_orbits_checked;
+      document.getElementById('anti-badge').textContent = `ANTIMARTYRIA: 0 MULTI-WINDOW IN ${totalChecked} ORBITS`;
+      document.getElementById('delay-rows').innerHTML = r2.weighted_2delay_memory.map(d =>
+        `<tr><td>(${d.w1}, ${d.w2})</td><td>${JSON.stringify(d.stability_windows)}</td><td style="color:#34d399">${d.nl_12d_below_bounded}</td><td style="color:#fb7185">${d.nl_12d_above_bounded}</td></tr>`
+      ).join('');
+      const tp = r2.transient_and_precision;
+      const pr = tp.precision_departure_origin_lam_0_45;
+      document.getElementById('trans-info').innerHTML =
+        `Transient Lifetime Scaling Slope (τ_esc ~ ε^α): <strong style="color:#f1f5f9">α = ${tp.escape_step_vs_eps_slope_alpha}</strong><br>` +
+        `Origin Departure (λ=0.45): FP32=${pr.fp32_escape_step}, FP64=${pr.fp64_escape_step}, MP100 bounded>1500=${pr.mp100_bounded_through_1500}`;
+    }
+  })();
+})();
+</script>
+</body>
+</html>

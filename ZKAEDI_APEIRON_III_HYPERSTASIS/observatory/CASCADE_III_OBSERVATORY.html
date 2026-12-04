@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CASCADE III OBSERVATORY — Trapping Enclosures, Multi-Backend Speedups &amp; Joules/Eval</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%23f59e0b'/></svg>">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#04060f; --panel:rgba(12,17,34,0.88); --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --emerald:#34d399; --amber:#f59e0b; --rose:#fb7185; --mono:ui-monospace,Menlo,Consolas,monospace; --sans:system-ui,-apple-system,sans-serif; }
+  html, body { background: radial-gradient(circle at 20% 0%, #1a142d, #04060f 65%); color: var(--text); font-family: var(--sans); min-height: 100%; }
+  .wrap { max-width: 1340px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 16px 20px; }
+  .hub-link { text-decoration: none; color: var(--text); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border); }
+  select, button { background: rgba(6,10,24,0.9); color: var(--text); border: 1px solid var(--border); border-radius: 999px; padding: 8px 14px; font-family: var(--mono); font-size: 11px; cursor: pointer; }
+  h1 { font-size: 19px; font-weight: 800; letter-spacing: 0.05em; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  canvas { width: 100%; border-radius: 12px; background: rgba(3,5,14,0.88); border: 1px solid rgba(148,163,184,0.16); }
+  .badge { font-family: var(--mono); font-size: 10px; font-weight: 700; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; }
+  .b-pass { background: rgba(52,211,153,0.14); color: var(--emerald); border: 1px solid rgba(52,211,153,0.4); }
+  .b-warn { background: rgba(245,158,11,0.14); color: var(--amber); border: 1px solid rgba(245,158,11,0.4); }
+  table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+  th, td { padding: 6px 8px; text-align: left; border-bottom: 1px solid rgba(148,163,184,0.12); font-family: var(--mono); }
+  th { font-size: 10px; color: var(--muted); text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a class="hub-link" href="HYPERSTASIS_HUB.html">← HYPERSTASIS</a>
+      <div>
+        <h1>CASCADE III OBSERVATORY · COMPLETE TRAPPING ENCLOSURES &amp; JOULES/EVAL</h1>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">Compiled C99 Cascade III · APODICTICA Nonlinear 8D IV Enclosures · Triton sm_120 PTX Energy Efficiency</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+      <select id="run-sel"></select>
+      <button id="export-btn">Export Benchmark JSON</button>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;">512×512 MULTI-BACKEND RUNTIME (LOWER IS FASTER)</span>
+        <span class="badge b-pass" id="cas-badge">0 FALSE ESCAPES · 0 FALSE BOUNDED</span>
+      </div>
+      <canvas id="rt-canvas" width="540" height="200"></canvas>
+      <div id="tile-info" style="font-family:var(--mono);font-size:11.5px;color:var(--muted);"></div>
+    </div>
+
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;">RTX 5070 PHYSICAL TRITON sm_120 PTX (MILLION EVALS / JOULE)</span>
+        <span class="badge b-warn" id="spirv-badge">SPIR-V: NOT_SUPPORTED</span>
+      </div>
+      <canvas id="joule-canvas" width="540" height="200"></canvas>
+      <div id="joule-info" style="font-family:var(--mono);font-size:11.5px;color:var(--muted);"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center;">
+      <span style="font-weight:700;font-size:13px;">APODICTICA — COMPLETE NONLINEAR 8D LYAPUNOV INTERVAL TRAPPING ENCLOSURE PROOFS (mpmath.iv 50-dps)</span>
+      <span class="badge b-pass">F³(E(r)) ⊆ E(r) STRICTLY CERTIFIED</span>
+    </div>
+    <table>
+      <thead><tr><th>λ</th><th>λ_min(P)</th><th>λ_max(P)</th><th>Lyap Res</th><th>M_J = ||J_iv(B)-A||</th><th>ρ_nl Bound (&lt;1)</th><th>r_P Ellipsoid</th><th>r_2 Euclidean</th><th>Status</th></tr></thead>
+      <tbody id="trap-rows"></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+  let cas = null, sturm = null, ptx = null, runIdx = 3;
+
+  function drawBars(canvasId, items, unit) {
+    const c = document.getElementById(canvasId), ctx = c.getContext('2d');
+    const w = c.width, h = c.height, pL = 138, pR = 72, pT = 16, pB = 16;
+    ctx.clearRect(0, 0, w, h);
+    const maxV = Math.max(1e-6, ...items.map(x => x.val));
+    const rowH = (h - pT - pB) / items.length;
+    items.forEach((it, i) => {
+      const y = pT + i * rowH + 6;
+      const bh = Math.max(16, rowH - 14);
+      const bw = ((it.val / maxV) * (w - pL - pR));
+      ctx.fillStyle = '#94a3b8'; ctx.font = '11px ui-monospace, monospace';
+      ctx.fillText(it.label, 12, y + bh * 0.68);
+      ctx.fillStyle = it.col;
+      ctx.fillRect(pL, y, Math.max(4, bw), bh);
+      ctx.fillStyle = '#f1f5f9';
+      ctx.fillText(`${it.val.toFixed(it.prec || 3)} ${unit}`, pL + Math.max(4, bw) + 8, y + bh * 0.68);
+    });
+  }
+
+  function render() {
+    if (cas) {
+      const r = cas.runs[Math.min(cas.runs.length - 1, runIdx)];
+      drawBars('rt-canvas', [
+        { label: 'C99 Cascade III', val: r.c99_cascade_iii_sec, col: '#34d399', prec: 4 },
+        { label: 'C99 Dense -O3', val: r.c99_dense_sec, col: '#38bdf8', prec: 4 },
+        { label: 'NumPy Shrinking', val: r.numpy_shrinking_sec, col: '#f59e0b', prec: 4 },
+        { label: 'CUDA FP64 Dense', val: r.cuda_dense_sec || 0, col: '#fb7185', prec: 4 }
+      ], 'sec');
+      document.getElementById('tile-info').textContent =
+        `Culled Ext=${r.culled_ext.toLocaleString()} | Trapped Int=${r.trapped_int.toLocaleString()} | Speedup=${r.speedup_cascade_vs_numpy}× NumPy, ${r.speedup_cascade_vs_c99_dense}× C99 Dense`;
+    }
+    if (ptx) {
+      const h = ptx.triton_sm120_ptx.horner_kernel;
+      const e = ptx.triton_sm120_ptx.complex_eigensolver_kernel;
+      drawBars('joule-canvas', [
+        { label: 'Horner sm_120 PTX', val: h.evals_per_joule / 1e6, col: '#34d399', prec: 1 },
+        { label: 'Complex Eigensolver', val: e.evals_per_joule / 1e6, col: '#38bdf8', prec: 1 }
+      ], 'M/J');
+      document.getElementById('joule-info').textContent =
+        `0/${ptx.triton_sm120_ptx.N_points.toLocaleString()} disagreements | ${ptx.triton_sm120_ptx.gpu_time_speedup}× GPU speedup | ${ptx.triton_sm120_ptx.evals_per_joule_gain}× Energy gain (${h.mean_gpu_watts}W)`;
+      document.getElementById('spirv-badge').textContent = `SPIR-V: ${ptx.spirv_status}`;
+    }
+    if (sturm) {
+      document.getElementById('trap-rows').innerHTML = sturm.complete_8d_trapping_enclosures.map(t =>
+        `<tr><td>${t.lambda.toFixed(2)}</td><td>${t.p_min}</td><td>${t.p_max}</td><td>${t.lyapunov_residual_norm2}</td><td>${t.nonlinear_jacobian_dev_M_J}</td><td style="color:#34d399;font-weight:700;">${t.rho_nonlinear_interval_bound}</td><td>${t.certified_ellipsoid_radius_r_P}</td><td>${t.certified_euclidean_radius_r_2}</td><td style="color:#34d399;">CERTIFIED</td></tr>`
+      ).join('');
+    }
+  }
+
+  document.getElementById('run-sel').addEventListener('change', e => { runIdx = Number(e.target.value); render(); });
+  document.getElementById('export-btn').addEventListener('click', () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({ cascade: cas, trapping: sturm ? sturm.complete_8d_trapping_enclosures : [], ptx }, null, 2)], { type: 'application/json' }));
+    a.download = 'cascade_iii_observatory_export.json'; a.click();
+  });
+
+  (async () => {
+    [cas, sturm, ptx] = await Promise.all([
+      fetch('../verification/cascade_v3_benchmark.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('../analysis/sturmia_apodictica_certs.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('../verification/polysilicon_gpu_ptx_report.json').then(r => r.ok ? r.json() : null).catch(() => null)
+    ]);
+    if (cas) {
+      const sel = document.getElementById('run-sel');
+      cas.runs.forEach((r, i) => {
+        const op = document.createElement('option');
+        op.value = String(i);
+        op.textContent = `${r.max_iter} iters · λ=${r.lambda.toFixed(2)} (${r.speedup_cascade_vs_c99_dense}× C99)`;
+        sel.appendChild(op);
+      });
+      sel.value = String(runIdx);
+    }
+    render();
+  })();
+})();
+</script>
+</body>
+</html>

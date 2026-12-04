@@ -1,0 +1,190 @@
+{
+  "frozen_baselines": [
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\bitcoin_cartographer_core.py",
+      "sha256": "6ff84f06d7b9e2cd95dac6220f4b44dbb700f4c92443ebfb8a9f5b651e265e59",
+      "size_bytes": 155251
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\bitcoin_targets.py",
+      "sha256": "927e7cab819b6b0a1209b5fc847f8282161f0cf68257a7cc2899c69350fbeed5",
+      "size_bytes": 74021
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\bitcoin_sdk_generator.py",
+      "sha256": "6f6e5fe60e89e36dcc921a2c95f7beedd90d6617575391179a793225db9f0ecb",
+      "size_bytes": 169757
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\out\\bitcoin_api_openapi_3_1.json",
+      "sha256": "3689a31929ccc1bad5ba878b9a1e1275294b57d85255fb73ae4f798a1df67598",
+      "size_bytes": 157941
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\config\\skills\\zkaedi-api-cartographer\\SKILL.md",
+      "sha256": "fa5136eef335c303b144c3ce5823db63baf664b02bc5bf232ee91d22bd56ccd8",
+      "size_bytes": 34237
+    },
+    {
+      "exists": true,
+      "path": "C:\\Users\\zkaed\\.gemini\\config\\skills\\zkaedi-api-cartographer\\test_negative_controls.py",
+      "sha256": "b553d616a37d7f2bbc4b48bf5572a8b3bf42acc1aad5222c320a7ba7f8a864c3",
+      "size_bytes": 10251
+    },
+    {
+      "exists": true,
+      "path": "H:\\__DOWNLOADS\\zcc_github_upload\\docs\\openapi.json",
+      "sha256": "4ec750d2f8cfaa71ae12f4ca2da8388dcc4a9a8ef77799562cb0c30696dede0f",
+      "size_bytes": 7731
+    },
+    {
+      "exists": true,
+      "path": "H:\\__DOWNLOADS\\zcc_github_upload\\sdk\\zcc_client.py",
+      "sha256": "dda1a7bccfb10b3d9a0a53f1e464ae0d1c4582268174e19d8c9984f8a9fd77e9",
+      "size_bytes": 17539
+    },
+    {
+      "exists": true,
+      "path": "H:\\__DOWNLOADS\\zcc_github_upload\\sdk\\zcc_client.mjs",
+      "sha256": "c48aaec8465bc0e714cddc3ae7a8cd1a84a3fdf6325d51f9d61644befb1a1110",
+      "size_bytes": 9549
+    }
+  ],
+  "generated_at": "2026-12-04T11:40:53Z",
+  "preregistered_thresholds": {
+    "campaign_limits": {
+      "global_rpm": 30,
+      "max_budget_usd": 50.0,
+      "max_probes_per_service": 25,
+      "max_recursion_depth": 4,
+      "max_total_requests": 2500,
+      "phase_allocations": {
+        "capabilities": 0.25,
+        "discovery": 0.2,
+        "models": 0.2,
+        "recon": 0.05,
+        "schema": 0.3
+      }
+    },
+    "verification_gates": {
+      "boss_battles": 10,
+      "max_critical_surviving_mutants": 0,
+      "min_catalog_services": 100,
+      "nemesis_cases": 1000000,
+      "observatory_external_urls": 0,
+      "wasm_differential_vectors": 1024,
+      "wasm_max_mismatches": 0,
+      "z3_required_invariants": 6
+    },
+    "version": "4.0.0"
+  },
+  "preserved_release_manifests": {
+    "chartographia": {
+      "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia",
+      "checked": 39,
+      "manifest": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\chartographia\\SHA256SUMS",
+      "manifest_sha256": "9d7860b8bd2f506a3a2c9461cf0b75a9d2af97a10b960a49d2adc76bbcf1aceb",
+      "mismatches": [],
+      "status": "VERIFIED",
+      "verified": true
+    },
+    "hyperstasis": {
+      "base_dir": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\ZKAEDI_APEIRON_III_HYPERSTASIS",
+      "checked": 48,
+      "manifest": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\ZKAEDI_APEIRON_III_HYPERSTASIS\\SHA256SUMS",
+      "manifest_sha256": "acfd7a6ea1a908ef1d3cde47f7aa338f6a6501436c769949991e8727818d6ae7",
+      "mismatches": [],
+      "status": "VERIFIED",
+      "verified": true
+    }
+  },
+  "runtime_inventory": {
+    "captured_at": "2026-12-04T11:40:53Z",
+    "cpu_count": 16,
+    "machine": "AMD64",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "windows_tools": {
+      "clang": {
+        "available": false,
+        "returncode": null,
+        "summary": "NOT_INSTALLED"
+      },
+      "gcc": {
+        "available": false,
+        "returncode": null,
+        "summary": "NOT_INSTALLED"
+      },
+      "go": {
+        "available": false,
+        "returncode": null,
+        "summary": "NOT_INSTALLED"
+      },
+      "grpcurl": {
+        "available": false,
+        "returncode": null,
+        "summary": "NOT_INSTALLED"
+      },
+      "node": {
+        "available": true,
+        "returncode": 0,
+        "summary": "v26.13.1"
+      },
+      "powershell": {
+        "available": true,
+        "returncode": 0,
+        "summary": "5.1.26100.9818"
+      },
+      "python": {
+        "available": true,
+        "executable": "C:\\Users\\zkaed\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+        "version": "3.15.2"
+      },
+      "rustc": {
+        "available": false,
+        "returncode": null,
+        "summary": "NOT_INSTALLED"
+      },
+      "zcc": {
+        "available": true,
+        "path": "H:\\__DOWNLOADS\\zcc_github_upload\\zcc.exe"
+      }
+    },
+    "wsl_toolchain": {
+      "available": true,
+      "bins": {
+        "clang": "/usr/bin/clang",
+        "gcc": "/usr/bin/gcc",
+        "git": "/usr/bin/git",
+        "go": null,
+        "grpcurl": null,
+        "node": null,
+        "rustc": null
+      },
+      "mods": {
+        "cryptography": "NOT_INSTALLED",
+        "grpc": "NOT_INSTALLED",
+        "httpx": "NOT_INSTALLED",
+        "jsonschema": "installed",
+        "numpy": "installed",
+        "pytest": "installed",
+        "websockets": "installed",
+        "yaml": "installed",
+        "z3": "installed"
+      },
+      "python": "3.14.4"
+    }
+  },
+  "schema": "zkaedi.pantographia.preregistration.v4",
+  "unavailable_toolchains_declared": {
+    "go": "NOT_INSTALLED",
+    "grpcio": "NOT_INSTALLED",
+    "grpcurl": "NOT_INSTALLED",
+    "hosted_github_actions": "NOT_EXECUTED_LOCALLY",
+    "rustc": "NOT_INSTALLED"
+  }
+}

@@ -1,0 +1,1157 @@
+{
+  "campaign": "ENRICH_AND_ANTIMARTYRIA_PERIODS32",
+  "elapsed_seconds": 4.55,
+  "periods_1_to_32_count": 32,
+  "periods_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "max_deg2p_cancellation_residual": 3.162659382969157e-81,
+  "periods_1_to_32_atlas": [
+    {
+      "period": 1,
+      "c": [
+        -0.2,
+        0.35
+      ],
+      "deg_x_bound": 1,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        0.9214695
+      ],
+      "first_lambda_star": 0.9214695,
+      "stability_windows": [
+        [
+          0.0,
+          0.921469
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 135.576,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.816518765814,
+        -0.96162172731
+      ],
+      "longitudinal_mod": 0.650889
+    },
+    {
+      "period": 2,
+      "c": [
+        -0.98,
+        0.12
+      ],
+      "deg_x_bound": 3,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        2.335462
+      ],
+      "first_lambda_star": 2.335462,
+      "stability_windows": [
+        [
+          0.0,
+          2.335462
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 81.107,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.99955246051,
+        -0.128125326085,
+        -0.00978677467242,
+        -5.88434435981e-05
+      ],
+      "longitudinal_mod": 0.486621
+    },
+    {
+      "period": 3,
+      "c": [
+        -0.125,
+        0.7117412751
+      ],
+      "deg_x_bound": 5,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        0.4561419
+      ],
+      "first_lambda_star": 0.4561419,
+      "stability_windows": [
+        [
+          0.0,
+          0.456142
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 65.94,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999479008919,
+        -3.95324270371,
+        -3.81612199853,
+        -1.30785761028,
+        0.0259351338655,
+        -0.0236966421033
+      ],
+      "longitudinal_mod": 0.350229
+    },
+    {
+      "period": 4,
+      "c": [
+        0.2747487373,
+        0.5247487373
+      ],
+      "deg_x_bound": 7,
+      "deg2p_cancel_residual": 3.162659382969157e-81,
+      "lam_roots": [
+        0.727766
+      ],
+      "first_lambda_star": 0.727766,
+      "stability_windows": [
+        [
+          0.0,
+          0.727766
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 140.808,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999999911765,
+        -0.00501873721961,
+        -2.45826715523,
+        -2.10600065751,
+        0.181656076129,
+        -0.215421191285
+      ],
+      "longitudinal_mod": 0.209166
+    },
+    {
+      "period": 5,
+      "c": [
+        0.3780664117,
+        0.3355039257
+      ],
+      "deg_x_bound": 9,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        0.9940336
+      ],
+      "first_lambda_star": 0.9940336,
+      "stability_windows": [
+        [
+          0.0,
+          0.994034
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 141.082,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999996908371,
+        -0.000593342466885,
+        -0.0315791585521,
+        -0.629528999347,
+        -0.3877137813,
+        0.00187039415778
+      ],
+      "longitudinal_mod": 0.065595
+    },
+    {
+      "period": 6,
+      "c": [
+        0.3905555556,
+        0.2165063509
+      ],
+      "deg_x_bound": 11,
+      "deg2p_cancel_residual": 1.2868893973670072e-85,
+      "lam_roots": [
+        1.2840423
+      ],
+      "first_lambda_star": 1.2840423,
+      "stability_windows": [
+        [
+          0.0,
+          1.284042
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 62.523,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999999895494,
+        -0.0017115567803,
+        -0.0116306461504,
+        0.000332423193324,
+        -0.0754980906739,
+        -0.0320372912404
+      ],
+      "longitudinal_mod": 0.118699
+    },
+    {
+      "period": 7,
+      "c": [
+        0.3785171677,
+        0.1446406668
+      ],
+      "deg_x_bound": 13,
+      "deg2p_cancel_residual": 6.032294050157846e-87,
+      "lam_roots": [
+        1.6508913
+      ],
+      "first_lambda_star": 1.6508913,
+      "stability_windows": [
+        [
+          0.0,
+          1.650891
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 24.266,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999993991579,
+        -0.00307782585433,
+        -0.00444196849715,
+        0.00622749809505,
+        0.00328742912379,
+        -0.00552663738226
+      ],
+      "longitudinal_mod": 0.275424
+    },
+    {
+      "period": 8,
+      "c": [
+        0.3616373365,
+        0.1002049106
+      ],
+      "deg_x_bound": 15,
+      "deg2p_cancel_residual": 3.141819817790545e-89,
+      "lam_roots": [
+        1.9994865
+      ],
+      "first_lambda_star": 1.9994865,
+      "stability_windows": [
+        [
+          0.0,
+          1.999486
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 134.741,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999968085136,
+        -0.00346931634191,
+        -0.00169201616295,
+        0.00181011705582,
+        0.000576728739361,
+        0.000295274435528
+      ],
+      "longitudinal_mod": 0.436359
+    },
+    {
+      "period": 9,
+      "c": [
+        0.3455975133,
+        0.0717350765
+      ],
+      "deg_x_bound": 17,
+      "deg2p_cancel_residual": 5.3693209776693884e-92,
+      "lam_roots": [
+        2.3017666
+      ],
+      "first_lambda_star": 2.3017666,
+      "stability_windows": [
+        [
+          0.0,
+          2.301767
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 131.614,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999918181426,
+        -0.00325264732074,
+        -0.00060529447342,
+        0.000770698524419,
+        -0.000212089839487,
+        1.29414012571e-06
+      ],
+      "longitudinal_mod": 0.598245
+    },
+    {
+      "period": 10,
+      "c": [
+        0.3317847438,
+        0.0528368997
+      ],
+      "deg_x_bound": 19,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        2.7866668
+      ],
+      "first_lambda_star": 2.7866668,
+      "stability_windows": [
+        [
+          0.0,
+          2.786667
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 39.885,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999839635785,
+        -0.00282993124584,
+        -0.000178796735632,
+        0.000395024005366,
+        -8.2157170495e-05,
+        -3.32470692494e-06
+      ],
+      "longitudinal_mod": 0.760432
+    },
+    {
+      "period": 11,
+      "c": [
+        0.3202706971,
+        0.0398816495
+      ],
+      "deg_x_bound": 21,
+      "deg2p_cancel_residual": 4.5719495651291e-100,
+      "lam_roots": [
+        3.0846275
+      ],
+      "first_lambda_star": 3.0846275,
+      "stability_windows": [
+        [
+          0.0,
+          3.084628
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 108.597,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.99972522589,
+        -0.00240693305387,
+        -2.11106419645e-05,
+        0.000229850557071,
+        -3.70483697776e-05,
+        2.94470936367e-06
+      ],
+      "longitudinal_mod": 0.922692
+    },
+    {
+      "period": 12,
+      "c": [
+        0.3095840503,
+        0.0319223007
+      ],
+      "deg_x_bound": 23,
+      "deg2p_cancel_residual": 4.0876414464078247e-107,
+      "lam_roots": [
+        3.6109939
+      ],
+      "first_lambda_star": 3.6109939,
+      "stability_windows": [
+        [
+          0.0,
+          3.610994
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 149.168,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999997471305,
+        -0.00206105050048,
+        0.00045628719237,
+        2.96094406765e-05,
+        -1.07375849765e-05,
+        6.13561736043e-07
+      ],
+      "longitudinal_mod": 0.21765
+    },
+    {
+      "period": 13,
+      "c": [
+        0.301967443,
+        0.0251983211
+      ],
+      "deg_x_bound": 25,
+      "deg2p_cancel_residual": 4.15816390625796e-111,
+      "lam_roots": [
+        3.9417782
+      ],
+      "first_lambda_star": 3.9417782,
+      "stability_windows": [
+        [
+          0.0,
+          3.941778
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 126.238,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999991667497,
+        -0.00156633667438,
+        0.000362712105164,
+        1.09658113318e-05,
+        -5.52514490235e-06,
+        2.03866337834e-07
+      ],
+      "longitudinal_mod": 0.310938
+    },
+    {
+      "period": 14,
+      "c": [
+        0.295629926,
+        0.0202075394
+      ],
+      "deg_x_bound": 27,
+      "deg2p_cancel_residual": 2.5379418373156492e-116,
+      "lam_roots": [
+        4.5337395
+      ],
+      "first_lambda_star": 4.5337395,
+      "stability_windows": [
+        [
+          0.0,
+          4.53374
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 59.583,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999981221718,
+        -0.00121239959922,
+        0.000282287386999,
+        3.77661585732e-06,
+        -3.16030926822e-06,
+        6.95020504799e-08
+      ],
+      "longitudinal_mod": 0.405153
+    },
+    {
+      "period": 15,
+      "c": [
+        0.2903260385,
+        0.0164315132
+      ],
+      "deg_x_bound": 29,
+      "deg2p_cancel_residual": 1.9362959574246591e-121,
+      "lam_roots": [
+        5.438666
+      ],
+      "first_lambda_star": 5.438666,
+      "stability_windows": [
+        [
+          0.0,
+          5.438666
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 111.603,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999964539729,
+        -0.000963763569485,
+        0.000220021247902,
+        1.31594564904e-06,
+        -2.00061316197e-06,
+        2.38939446707e-08
+      ],
+      "longitudinal_mod": 0.499697
+    },
+    {
+      "period": 16,
+      "c": [
+        0.2858575338,
+        0.0135256839
+      ],
+      "deg_x_bound": 31,
+      "deg2p_cancel_residual": 1.8465957235571472e-127,
+      "lam_roots": [
+        5.0598541
+      ],
+      "first_lambda_star": 5.0598541,
+      "stability_windows": [
+        [
+          0.0,
+          5.059854
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 94.746,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999939741056,
+        -0.000790118017046,
+        0.000173920739834,
+        7.71920376905e-07,
+        -1.38973560583e-06,
+        7.97539615273e-09
+      ],
+      "longitudinal_mod": 0.594346
+    },
+    {
+      "period": 17,
+      "c": [
+        0.2820667861,
+        0.0112555053
+      ],
+      "deg_x_bound": 33,
+      "deg2p_cancel_residual": 8.353341618944232e-153,
+      "lam_roots": [
+        5.1796963
+      ],
+      "first_lambda_star": 5.1796963,
+      "stability_windows": [
+        [
+          0.0,
+          5.179696
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 79.583,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999904748608,
+        -0.000668335202814,
+        0.000140279440215,
+        9.78210892822e-07,
+        -1.04717286109e-06,
+        2.56519650086e-09
+      ],
+      "longitudinal_mod": 0.688999
+    },
+    {
+      "period": 18,
+      "c": [
+        0.2788290268,
+        0.0094578355
+      ],
+      "deg_x_bound": 35,
+      "deg2p_cancel_residual": 5.690262398681798e-159,
+      "lam_roots": [
+        5.3499588
+      ],
+      "first_lambda_star": 5.3499588,
+      "stability_windows": [
+        [
+          0.0,
+          5.349959
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 74.43,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999857363915,
+        -0.000581775712604,
+        0.000115598484998,
+        1.46231225593e-06,
+        -8.45191072931e-07,
+        1.06648950412e-09
+      ],
+      "longitudinal_mod": 0.783609
+    },
+    {
+      "period": 19,
+      "c": [
+        0.2760453859,
+        0.0080169675
+      ],
+      "deg_x_bound": 37,
+      "deg2p_cancel_residual": 3.2559942619410315e-165,
+      "lam_roots": [
+        5.4464676
+      ],
+      "first_lambda_star": 5.4464676,
+      "stability_windows": [
+        [
+          0.0,
+          5.446468
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 73.293,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999795327998,
+        -0.000518872068448,
+        9.71222344555e-05,
+        2.04007532999e-06,
+        -7.21882350806e-07,
+        1.06995373821e-09
+      ],
+      "longitudinal_mod": 0.878152
+    },
+    {
+      "period": 20,
+      "c": [
+        0.273491925,
+        0.007134501
+      ],
+      "deg_x_bound": 39,
+      "deg2p_cancel_residual": 1.516190479482073e-174,
+      "lam_roots": [
+        6.0111249
+      ],
+      "first_lambda_star": 6.0111249,
+      "stability_windows": [
+        [
+          0.0,
+          6.011125
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 25.503,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999998926302,
+        -0.000262844840846,
+        7.92196701951e-05,
+        -5.49567367477e-06,
+        -5.94321944805e-08,
+        -1.97380170661e-09
+      ],
+      "longitudinal_mod": 0.209071
+    },
+    {
+      "period": 21,
+      "c": [
+        0.2714156111,
+        0.0061553141
+      ],
+      "deg_x_bound": 41,
+      "deg2p_cancel_residual": 1.204959932551442e-181,
+      "lam_roots": [
+        6.1191554
+      ],
+      "first_lambda_star": 6.1191554,
+      "stability_windows": [
+        [
+          0.0,
+          6.119155
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 23.291,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999997229666,
+        -0.000215029789785,
+        6.28671946473e-05,
+        -4.17448559209e-06,
+        -5.21866109712e-08,
+        -1.8049076686e-09
+      ],
+      "longitudinal_mod": 0.265149
+    },
+    {
+      "period": 22,
+      "c": [
+        0.2695978963,
+        0.0053452283
+      ],
+      "deg_x_bound": 43,
+      "deg2p_cancel_residual": 7.182120874830735e-189,
+      "lam_roots": [
+        6.2217676
+      ],
+      "first_lambda_star": 6.2217676,
+      "stability_windows": [
+        [
+          0.0,
+          6.221768
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 21.152,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999994276143,
+        -0.000181498705715,
+        5.12472348715e-05,
+        -3.21945191555e-06,
+        -4.81828496424e-08,
+        -1.53351337532e-09
+      ],
+      "longitudinal_mod": 0.321832
+    },
+    {
+      "period": 23,
+      "c": [
+        0.2679983918,
+        0.0046694972
+      ],
+      "deg_x_bound": 45,
+      "deg2p_cancel_residual": 8.561755269564074e-196,
+      "lam_roots": [
+        6.3178857
+      ],
+      "first_lambda_star": 6.3178857,
+      "stability_windows": [
+        [
+          0.0,
+          6.317886
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 19.138,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999989643747,
+        -0.000157928624339,
+        4.29392720464e-05,
+        -2.52237272266e-06,
+        -4.58019972327e-08,
+        -1.24642832918e-09
+      ],
+      "longitudinal_mod": 0.378814
+    },
+    {
+      "period": 24,
+      "c": [
+        0.2665841233,
+        0.0041015627
+      ],
+      "deg_x_bound": 47,
+      "deg2p_cancel_residual": 5.103203814961955e-203,
+      "lam_roots": [
+        6.4079912
+      ],
+      "first_lambda_star": 6.4079912,
+      "stability_windows": [
+        [
+          0.0,
+          6.407991
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 17.212,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999982874165,
+        -0.000141284088693,
+        3.69382228995e-05,
+        -2.00481739069e-06,
+        -4.44215705282e-08,
+        -9.75392722221e-10
+      ],
+      "longitudinal_mod": 0.435946
+    },
+    {
+      "period": 25,
+      "c": [
+        0.2653279984,
+        0.0036208977
+      ],
+      "deg_x_bound": 49,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        6.4926466
+      ],
+      "first_lambda_star": 6.4926466,
+      "stability_windows": [
+        [
+          0.0,
+          6.492647
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 15.354,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999973482168,
+        -0.00012943620745,
+        3.25373491871e-05,
+        -1.61112287816e-06,
+        -4.38113816169e-08,
+        -7.2946993102e-10
+      ],
+      "longitudinal_mod": 0.493151
+    },
+    {
+      "period": 26,
+      "c": [
+        0.2642076185,
+        0.0032114724
+      ],
+      "deg_x_bound": 51,
+      "deg2p_cancel_residual": 4.532555499780559e-217,
+      "lam_roots": [
+        6.572388
+      ],
+      "first_lambda_star": 6.572388,
+      "stability_windows": [
+        [
+          0.0,
+          6.572388
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 13.546,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999960963853,
+        -0.000120893358578,
+        2.92419122572e-05,
+        -1.30236319102e-06,
+        -4.38778684099e-08,
+        -5.08903497557e-10
+      ],
+      "longitudinal_mod": 0.550384
+    },
+    {
+      "period": 27,
+      "c": [
+        0.2632043546,
+        0.0028606493
+      ],
+      "deg_x_bound": 53,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        6.6477518
+      ],
+      "first_lambda_star": 6.6477518,
+      "stability_windows": [
+        [
+          0.0,
+          6.647752
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 11.772,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999944803618,
+        -0.000114611740308,
+        2.67068480818e-05,
+        -1.05162267565e-06,
+        -4.45628648809e-08,
+        -3.10968437636e-10
+      ],
+      "longitudinal_mod": 0.607618
+    },
+    {
+      "period": 28,
+      "c": [
+        0.2623026238,
+        0.0025583771
+      ],
+      "deg_x_bound": 55,
+      "deg2p_cancel_residual": 0.0,
+      "lam_roots": [
+        6.7192485
+      ],
+      "first_lambda_star": 6.7192485,
+      "stability_windows": [
+        [
+          0.0,
+          6.719248
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 10.021,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.9999244799,
+        -0.00010986235969,
+        2.46923452583e-05,
+        -8.4046875615e-07,
+        -4.58087787442e-08,
+        -1.32341992863e-10
+      ],
+      "longitudinal_mod": 0.664837
+    },
+    {
+      "period": 29,
+      "c": [
+        0.2614893194,
+        0.0022965958
+      ],
+      "deg_x_bound": 57,
+      "deg2p_cancel_residual": 3.8992117161286405e-240,
+      "lam_roots": [
+        6.7873471
+      ],
+      "first_lambda_star": 6.7873471,
+      "stability_windows": [
+        [
+          0.0,
+          6.787347
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 8.281,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999899469798,
+        -0.000106137664508,
+        2.30324172888e-05,
+        -6.56394055266e-07,
+        -4.7550660618e-08,
+        3.00260165163e-11
+      ],
+      "longitudinal_mod": 0.722029
+    },
+    {
+      "period": 30,
+      "c": [
+        0.2607533596,
+        0.0020687926
+      ],
+      "deg_x_bound": 59,
+      "deg2p_cancel_residual": 7.151111669042735e-248,
+      "lam_roots": [
+        6.852469
+      ],
+      "first_lambda_star": 6.852469,
+      "stability_windows": [
+        [
+          0.0,
+          6.852469
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 6.546,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.99986925272,
+        -0.000103085944993,
+        2.16127614341e-05,
+        -4.90994360516e-07,
+        -4.97178727015e-08,
+        1.78670120661e-10
+      ],
+      "longitudinal_mod": 0.779189
+    },
+    {
+      "period": 31,
+      "c": [
+        0.2874274006,
+        0.0157064276
+      ],
+      "deg_x_bound": 61,
+      "deg2p_cancel_residual": 8.561755269564074e-196,
+      "lam_roots": [
+        5.4989368
+      ],
+      "first_lambda_star": 5.4989368,
+      "stability_windows": [
+        [
+          0.0,
+          5.498937
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 54.332,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999999981042,
+        -1.77273226838e-06,
+        1.60277738374e-06,
+        -5.54152714912e-07,
+        7.65532031706e-08,
+        -1.95081319397e-09
+      ],
+      "longitudinal_mod": 0.473817
+    },
+    {
+      "period": 32,
+      "c": [
+        0.3204866882,
+        0.0464682996
+      ],
+      "deg_x_bound": 63,
+      "deg2p_cancel_residual": 4.851809534342634e-173,
+      "lam_roots": [
+        2.9086086
+      ],
+      "first_lambda_star": 2.9086086,
+      "stability_windows": [
+        [
+          0.0,
+          2.908609
+        ]
+      ],
+      "multi_window": false,
+      "critical_angle_deg": 63.753,
+      "resonance_class": "GENERIC_NS",
+      "coeffs_sample_head": [
+        0.999999999961,
+        -4.5747118155e-09,
+        -1.3705065561e-08,
+        3.77579859323e-09,
+        5.74721475351e-09,
+        -3.05990574466e-09
+      ],
+      "longitudinal_mod": 0.745245
+    }
+  ],
+  "targeted_boundary_orbits_checked": 257,
+  "multi_window_counterexamples_count": 0,
+  "multi_window_counterexamples": [],
+  "transient_and_precision": {
+    "transient_scaling": [
+      {
+        "eps": 0.0001,
+        "departure_step_1e_2": null,
+        "escape_step": null
+      },
+      {
+        "eps": 0.0003,
+        "departure_step_1e_2": null,
+        "escape_step": null
+      },
+      {
+        "eps": 0.001,
+        "departure_step_1e_2": 21141,
+        "escape_step": 23815
+      },
+      {
+        "eps": 0.003,
+        "departure_step_1e_2": 7062,
+        "escape_step": 8114
+      },
+      {
+        "eps": 0.01,
+        "departure_step_1e_2": 2133,
+        "escape_step": 2500
+      },
+      {
+        "eps": 0.03,
+        "departure_step_1e_2": 726,
+        "escape_step": 864
+      }
+    ],
+    "escape_step_vs_eps_slope_alpha": -0.975,
+    "precision_departure_origin_lam_0_45": {
+      "fp32_escape_step": 625,
+      "fp64_escape_step": 1273,
+      "mp100_bounded_through_1500": true
+    }
+  },
+  "weighted_2delay_memory": [
+    {
+      "w1": 1.0,
+      "w2": 0.0,
+      "stability_windows": [
+        [
+          0.0,
+          0.416
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.416,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    },
+    {
+      "w1": 0.75,
+      "w2": 0.25,
+      "stability_windows": [
+        [
+          0.0,
+          0.604
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.604,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    },
+    {
+      "w1": 0.5,
+      "w2": 0.5,
+      "stability_windows": [
+        [
+          0.0,
+          0.8
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.8,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    },
+    {
+      "w1": 0.25,
+      "w2": 0.75,
+      "stability_windows": [
+        [
+          0.0,
+          0.786
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.786,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    },
+    {
+      "w1": 0.0,
+      "w2": 1.0,
+      "stability_windows": [
+        [
+          0.0,
+          0.642
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.642,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    },
+    {
+      "w1": 1.5,
+      "w2": -0.5,
+      "stability_windows": [
+        [
+          0.0,
+          0.244
+        ]
+      ],
+      "multi_window_found": false,
+      "first_lam_star": 0.244,
+      "nl_12d_below_bounded": true,
+      "nl_12d_above_bounded": false
+    }
+  ]
+}

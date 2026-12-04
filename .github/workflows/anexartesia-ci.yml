@@ -1,0 +1,60 @@
+name: ZKAEDI ANEXARTESIA v7.0.0 Verification CI
+# Status: CONFIGURED_NOT_YET_EXECUTED_OFF_HOST
+
+on:
+  push:
+    branches: ["main", "master", "research/*"]
+    paths:
+      - "anexartesia/**"
+      - ".github/workflows/anexartesia-ci.yml"
+  pull_request:
+    paths:
+      - "anexartesia/**"
+  workflow_dispatch:
+
+jobs:
+  verify-anexartesia:
+    name: Verify (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify C99 toolchain availability (Linux/macOS)
+        if: runner.os != 'Windows'
+        run: |
+          cc -std=c99 -O2 anexartesia/ANEXARTESIA_SDK/c99/katharos_vm_v3.c -o kath3_vm_ci
+          cc -std=c99 -O2 anexartesia/ANEXARTESIA_SDK/c99/ed25519_verify_c99.c -o ed25519_c99_ci
+          ./ed25519_c99_ci --selftest
+          rm -f kath3_vm_ci ed25519_c99_ci
+
+      - name: Verify .zka Bundles Offline via zkaedi CLI
+        run: |
+          python anexartesia/zkaedi_cli.py verify anexartesia/bundles/bitcoin_fee_oracle.zka --offline
+          python anexartesia/zkaedi_cli.py verify anexartesia/bundles/fx_settlement_guard.zka --offline
+          python anexartesia/zkaedi_cli.py verify anexartesia/bundles/high_fuel_reject.zka --offline
+
+      - name: Run zero-import Independent Verifier & 80-Mutation Audit
+        shell: python
+        run: |
+          import hashlib, pathlib, subprocess, sys
+          root = pathlib.Path("anexartesia")
+          anchor = hashlib.sha256((root / "SHA256SUMS").read_bytes()).hexdigest()
+          cmd = [
+              sys.executable,
+              str(root / "ANEXARTESIA_INDEPENDENT_VERIFIER.py"),
+              "--release-root", str(root),
+              "--trust-policy", str(root / "EXTERNAL_TRUST_POLICY.json"),
+              "--manifest-anchor", anchor,
+              "--run-mutations",
+          ]
+          raise SystemExit(subprocess.call(cmd))

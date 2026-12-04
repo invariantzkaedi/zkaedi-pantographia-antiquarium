@@ -1,0 +1,17 @@
+{
+  "campaign": "POLYSILICON_HORNER_AND_WASM_1024",
+  "horner_vs_complex_eigensolver": {
+    "evals": 5000000,
+    "classification_agreements": 100000,
+    "horner_sec": 0.005017,
+    "complex_eig_sec": 0.219841,
+    "horner_speedup": 43.82
+  },
+  "wasm_1024pt_corpus": {
+    "corpus_size": 1024,
+    "wasm_bytes": 859,
+    "mismatches_vs_gcc_c99": 0,
+    "bounded_q10": 57,
+    "escaped_q10": 967
+  }
+}

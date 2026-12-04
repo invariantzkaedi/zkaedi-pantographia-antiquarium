@@ -1,0 +1,167 @@
+{
+  "failed_families": 0,
+  "generated_at": "2026-12-04T11:40:54.483407Z",
+  "not_supported_families": 1,
+  "protocols": {
+    "A2A": {
+      "evidence_level": 3,
+      "failure_test": {
+        "missing_task_id_status": 422
+      },
+      "protocol": "A2A",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "agent_name": "PantographiaLabAgent-lab-primary",
+        "task_status": "completed"
+      }
+    },
+    "AMQP": {
+      "evidence_level": 3,
+      "failure_test": {
+        "bad_header_negotiation_rejected": true
+      },
+      "protocol": "AMQP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "connection_start_frame": true
+      }
+    },
+    "GraphQL": {
+      "evidence_level": 3,
+      "failure_test": {
+        "unknown_field_status": 400
+      },
+      "protocol": "GraphQL",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "introspection_types": 2
+      }
+    },
+    "JSON-RPC": {
+      "evidence_level": 3,
+      "failure_test": {
+        "error_code": -32601
+      },
+      "protocol": "JSON-RPC",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "math_add": 42
+      }
+    },
+    "MCP": {
+      "evidence_level": 3,
+      "failure_test": {
+        "unknown_method_code": -32601
+      },
+      "protocol": "MCP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "tools_discovered": 1
+      }
+    },
+    "MQTT": {
+      "evidence_level": 3,
+      "failure_test": {
+        "invalid_proto_rejected": true
+      },
+      "protocol": "MQTT",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "connack_0": true,
+        "pingresp": true
+      }
+    },
+    "OData": {
+      "evidence_level": 3,
+      "failure_test": {
+        "metadata_verified": true
+      },
+      "protocol": "OData",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "top_1_count": 1,
+        "top_2_count": 2
+      }
+    },
+    "REST": {
+      "evidence_level": 4,
+      "failure_test": {
+        "bad_param_status": 400,
+        "missing_route_status": 404
+      },
+      "protocol": "REST",
+      "reproduced_on_secondary": true,
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "count": 1,
+        "status": 200
+      }
+    },
+    "SOAP": {
+      "evidence_level": 3,
+      "failure_test": {
+        "fault_status": 500
+      },
+      "protocol": "SOAP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "echo_status": 200,
+        "wsdl_status": 200
+      }
+    },
+    "SSE": {
+      "evidence_level": 4,
+      "failure_test": {
+        "classification": "BUFFERED_OR_FAKE_SSE",
+        "event_count": 3,
+        "incremental_streaming_verified": false,
+        "spread_ms": 0.009
+      },
+      "protocol": "SSE",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "classification": "INCREMENTAL_SSE_VERIFIED",
+        "event_count": 3,
+        "incremental_streaming_verified": true,
+        "spread_ms": 65.059
+      }
+    },
+    "WebSocket": {
+      "evidence_level": 3,
+      "failure_test": {
+        "missing_key_400": true
+      },
+      "protocol": "WebSocket",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED",
+      "success_test": {
+        "echo_verified": true,
+        "handshake_101": true
+      }
+    },
+    "gRPC": {
+      "evidence_level": 0,
+      "failure_test": {
+        "detected_missing": true
+      },
+      "protocol": "gRPC",
+      "reason": "grpcio Python library and grpcurl CLI are not installed in this environment; HTTP/2 protobuf reflection cannot execute",
+      "source_provenance": "RUNTIME_PROBE",
+      "status": "NOT_SUPPORTED",
+      "success_test": null
+    }
+  },
+  "schema": "zkaedi.pantographia.protocol_matrix.v4",
+  "total_families": 12,
+  "verified_families": 11
+}

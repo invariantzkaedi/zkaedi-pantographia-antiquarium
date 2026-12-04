@@ -1,0 +1,147 @@
+{
+  "platform": "ZKAEDI API CARTOGRAPHER v3.0 \u2014 CHARTOGRAPHIA",
+  "version": "3.0.0",
+  "generated_at": "2026-12-02T09:44:13Z",
+  "epistemic_summary": {
+    "total_claims": 19,
+    "sdk_eligible_claims": 12,
+    "by_evidence_level": {
+      "OBSERVED": 7,
+      "INFERRED": 0,
+      "CORROBORATED": 0,
+      "BEHAVIORALLY_VERIFIED": 9,
+      "REPRODUCED": 3
+    },
+    "by_status": {
+      "ACTIVE": 12,
+      "UNKNOWN": 0,
+      "UNVERIFIED": 0,
+      "CONTRADICTED": 6,
+      "DEPRECATED": 1
+    },
+    "total_receipts": 53,
+    "total_observations": 50,
+    "total_inferences": 0,
+    "total_counterexamples": 6,
+    "total_unknowns": 2
+  },
+  "campaign_metrics": {
+    "sse_live": {
+      "status_code": 200,
+      "content_type": "text/event-stream",
+      "event_count": 3,
+      "arrival_timestamps_ms": [
+        1.88,
+        37.04,
+        72.6
+      ],
+      "spread_ms": 70.72,
+      "incremental_streaming_verified": true,
+      "classification": "INCREMENTAL_SSE_VERIFIED",
+      "events": [
+        {
+          "t_ms": 1.88,
+          "raw": "event: tick\ndata: {\"seq\": 0}"
+        },
+        {
+          "t_ms": 37.04,
+          "raw": "event: tick\ndata: {\"seq\": 1}"
+        },
+        {
+          "t_ms": 72.6,
+          "raw": "event: tick\ndata: {\"seq\": 2}"
+        }
+      ]
+    },
+    "sse_buffered": {
+      "status_code": 200,
+      "content_type": "text/event-stream",
+      "event_count": 3,
+      "arrival_timestamps_ms": [
+        1.47,
+        1.49,
+        1.5
+      ],
+      "spread_ms": 0.03,
+      "incremental_streaming_verified": false,
+      "classification": "BUFFERED_OR_FAKE_SSE",
+      "events": [
+        {
+          "t_ms": 1.47,
+          "raw": "event: tick\ndata: {\"seq\": 0}"
+        },
+        {
+          "t_ms": 1.49,
+          "raw": "event: tick\ndata: {\"seq\": 1}"
+        },
+        {
+          "t_ms": 1.5,
+          "raw": "event: tick\ndata: {\"seq\": 2}"
+        }
+      ]
+    },
+    "websocket": {
+      "handshake_ok": true,
+      "status_line": "HTTP/1.1 101 Switching Protocols",
+      "accept_signature_valid": true,
+      "sent_message": "chartographia-ws-ping",
+      "echo_received": "echo:chartographia-ws-ping",
+      "roundtrip_verified": true,
+      "latency_ms": 1.12
+    },
+    "reproduced_count": 3,
+    "redaction_verified_count": 5,
+    "prompt_injection_events": 1
+  },
+  "metron_conservation_verified": true,
+  "receipt_integrity_verified": true,
+  "receipt_errors": [],
+  "eig_vs_uniform": {
+    "budget_usd": 0.1,
+    "uniform_baseline": {
+      "selected": [
+        "cheap_differential_query",
+        "cheap_required_ablation",
+        "sse_chunk_timing_probe",
+        "expensive_paid_call_low_eig",
+        "jsonrpc_param_differential"
+      ],
+      "spent_usd": 0.073,
+      "info_bits_gained": 4.03
+    },
+    "eig_policy": {
+      "selected": [
+        "cheap_differential_query",
+        "jsonrpc_param_differential",
+        "cheap_required_ablation",
+        "sse_chunk_timing_probe",
+        "expensive_redundant_poll"
+      ],
+      "spent_usd": 0.068,
+      "info_bits_gained": 4.07
+    },
+    "eig_beats_uniform_bits": 0.04
+  },
+  "sdk_generation": {
+    "promotable_methods": 12,
+    "excluded_claims": 7,
+    "live_python_sdk_output": "{'health': {'status': 'healthy', 'env': 'lab-primary', 'version': 'v1'}, 'catalog_limit_1': 1, 'rpc_sum': 7}"
+  },
+  "championship_holdout_metrics": {
+    "apis_tested": 4,
+    "perfect_inference_apis": 4,
+    "holdout_exact_rate": 1.0,
+    "false_capability_rate": 0.0,
+    "sse_separation_accuracy": 1.0
+  },
+  "crucible_all_16_defeated": true,
+  "thresholds_observed": {
+    "crucible_bosses_defeated": 16,
+    "holdout_exact_rate": 1.0,
+    "false_capability_rate": 0.0,
+    "sse_separation_accuracy": 1.0,
+    "budget_conservation_error": 0.0,
+    "receipt_signature_failures": 0,
+    "observatory_external_urls": 0
+  }
+}

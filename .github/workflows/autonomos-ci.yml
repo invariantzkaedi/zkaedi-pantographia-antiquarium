@@ -1,0 +1,62 @@
+name: ZKAEDI AUTONOMOS v8.0.0 Verification CI
+# Status: CONFIGURED_NOT_YET_EXECUTED_OFF_HOST
+
+on:
+  push:
+    branches: ["main", "master", "research/*"]
+    paths:
+      - "autonomos/**"
+      - ".github/workflows/autonomos-ci.yml"
+  pull_request:
+    paths:
+      - "autonomos/**"
+  workflow_dispatch:
+
+jobs:
+  verify-autonomos:
+    name: Verify (${{ matrix.os }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, ubuntu-24.04-arm, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify C99 toolchain & KATHAROS IV / Ed25519 compilation (Linux/ARM64/macOS)
+        if: runner.os != 'Windows'
+        run: |
+          cc -std=c99 -O2 autonomos/AUTONOMOS_SDK/c99/katharos_vm_v4.c -o kath4_vm_ci
+          cc -std=c99 -O2 autonomos/AUTONOMOS_SDK/c99/ed25519_verify_c99.c -o ed25519_c99_ci
+          cc -std=c99 -O3 -pthread autonomos/AUTONOMOS_SDK/c99/pantheon_iii_server.c -o pantheon3_ci
+          ./ed25519_c99_ci --selftest
+          rm -f kath4_vm_ci ed25519_c99_ci pantheon3_ci
+
+      - name: Verify .zka Bundles Offline & Registry Signatures
+        run: |
+          python autonomos/zkaedi_cli.py verify autonomos/bundles/bitcoin_fee_oracle.zka --offline
+          python autonomos/zkaedi_cli.py verify autonomos/bundles/fx_settlement_guard.zka --offline
+          python autonomos/zkaedi_cli.py verify autonomos/bundles/high_fuel_reject.zka --offline
+          python autonomos/zkaedi_cli.py registry-check autonomos/registry/REGISTRY_INDEX.json
+
+      - name: Run zero-import Independent Verifier & 90-Mutation Audit
+        shell: python
+        run: |
+          import hashlib, pathlib, subprocess, sys
+          root = pathlib.Path("autonomos")
+          anchor = hashlib.sha256((root / "SHA256SUMS").read_bytes()).hexdigest()
+          cmd = [
+              sys.executable,
+              str(root / "AUTONOMOS_INDEPENDENT_VERIFIER.py"),
+              "--release-root", str(root),
+              "--trust-policy", str(root / "EXTERNAL_TRUST_POLICY.json"),
+              "--manifest-anchor", anchor,
+              "--run-mutations",
+          ]
+          raise SystemExit(subprocess.call(cmd))

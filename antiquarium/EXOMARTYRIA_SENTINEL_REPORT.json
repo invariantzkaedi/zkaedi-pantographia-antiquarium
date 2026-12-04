@@ -1,0 +1,89 @@
+{
+  "api_schema_drift": {
+    "endpoints_tracked": 1089,
+    "live_drift_status": "CLEAN_NO_BREAKING_DRIFT",
+    "negative_control_removed_endpoint": "1forge.com:1forge.com:0.0.1:GET:/quotes",
+    "negative_control_synthetic_breaking_drift_detected": true,
+    "schemas_tracked": 2002,
+    "structural_sha256": "2d3d026f75e98dfeb03da9bd0ad54a1cd252a3bc8c63ae0b13741d43cc249050"
+  },
+  "generated_at": "2026-12-04T11:44:43.379948Z",
+  "osv_dependency_intelligence": [
+    {
+      "attribution": "Data via api.osv.dev (CC-BY 4.0)",
+      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "ecosystem": "PyPI",
+      "http_status": 200,
+      "package": "urllib3",
+      "version": "1.26.5",
+      "vuln_count": 20,
+      "vuln_ids": [
+        "GHSA-2xpw-w6gg-jr37",
+        "GHSA-34jh-p97f-mpxf",
+        "GHSA-38jv-5279-wg99",
+        "GHSA-8988-9cw3-xx77",
+        "GHSA-g4mx-q9vg-27p4",
+        "GHSA-gm62-xv2j-4w53"
+      ]
+    },
+    {
+      "attribution": "Data via api.osv.dev (CC-BY 4.0)",
+      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "ecosystem": "PyPI",
+      "http_status": 200,
+      "package": "cryptography",
+      "version": "41.0.0",
+      "vuln_count": 20,
+      "vuln_ids": [
+        "GHSA-3ww4-gg4f-jr7f",
+        "GHSA-537c-gmf6-5ccf",
+        "GHSA-6vqw-3v5j-54x4",
+        "GHSA-9v9h-cgj8-h64p",
+        "GHSA-cf7p-gm2m-833m",
+        "GHSA-h4gh-qq45-vh27"
+      ]
+    },
+    {
+      "attribution": "Data via api.osv.dev (CC-BY 4.0)",
+      "connected_peer_ip": "2607:f8b0:4005:80a::2013",
+      "ecosystem": "PyPI",
+      "http_status": 200,
+      "package": "fastapi",
+      "version": "0.100.0",
+      "vuln_count": 1,
+      "vuln_ids": [
+        "PYSEC-2024-38"
+      ]
+    }
+  ],
+  "pantographia_crypto_audit": {
+    "ed25519_pubkey_fingerprint": "e892b8034084a8463d011c89",
+    "ed25519_signature_valid": true,
+    "ed25519_tamper_rejected": true,
+    "ledger_chain_valid": true,
+    "ledger_entries": 125,
+    "target_release": "ZKAEDI PANTOGRAPHIA OMEGA v4.5.1",
+    "version": "4.5.1"
+  },
+  "schema": "zkaedi.exomartyria.release_sentinel.v1",
+  "subscription_monitoring_tiers": [
+    {
+      "cadence": "ON_DEMAND_CLI",
+      "drift_alerts": "SUMMARY",
+      "osv_queries": true,
+      "tier": "FREE"
+    },
+    {
+      "cadence": "DAILY_CRON_VERIFIED",
+      "drift_alerts": "BREAKING_DIFF_JSON",
+      "osv_queries": true,
+      "tier": "PROFESSIONAL"
+    },
+    {
+      "cadence": "HOURLY_WEBHOOK_AND_ED25519_RECEIPTS",
+      "drift_alerts": "SIGNED_ATTESTATION_BUNDLE",
+      "osv_queries": true,
+      "tier": "COMMERCIAL"
+    }
+  ]
+}

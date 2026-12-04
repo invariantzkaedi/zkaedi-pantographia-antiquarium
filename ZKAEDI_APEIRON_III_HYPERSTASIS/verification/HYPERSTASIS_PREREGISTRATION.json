@@ -1,0 +1,49 @@
+{
+  "campaign_id": "ZKAEDI_APEIRON_III_HYPERSTASIS_V1",
+  "frozen_timestamp_utc": "2026-12-04T07:45:00Z",
+  "immutable_baselines": {
+    "ZKAEDI_APEIRON_OMEGA": 32,
+    "ZKAEDI_APEIRON_II_ANASTASIS": 23,
+    "total_sealed_entries": 55
+  },
+  "primary_targets": {
+    "MONOTONIA_pilot_p3": {
+      "target_bracket": [
+        "0.41440268332678175711802324926360",
+        "0.41440268332678175711802324926362"
+      ],
+      "target_width_max": 2e-32,
+      "required_iv_dps": 120,
+      "prove_negative_derivative_for_all_x_ge_0": true,
+      "prove_sturm_unique_positive_root": true
+    },
+    "POLYNOMIA_1000": {
+      "target_certified_orbits": 1000,
+      "periods_range": [1, 8],
+      "verify_degree_le_2p_minus_1": true,
+      "search_multi_window_counterexamples": true
+    },
+    "LYAPUNOVIA_ROTATORIA": {
+      "check_supercritical_vs_subcritical": true,
+      "amplitude_scaling_fit": true,
+      "max_iterations_4d_8d": 4096
+    },
+    "ANAGNORISIS_II_100": {
+      "num_unseen_holdout_parameters": 100,
+      "predict_strictly_from_polynomial_roots": true,
+      "cuda_perturbations_per_lam": 2048
+    },
+    "CASCADE_III": {
+      "compare_baselines": ["numpy_shrinking_fp64", "c99_gcc_dense_fp64", "cuda_fp64"],
+      "verify_complete_trapping_enclosure": true,
+      "allowed_false_escapes": 0,
+      "allowed_false_bounded": 0,
+      "preregistered_speedup_target_vs_c99_dense": 10.0,
+      "note": "Honest reporting; classify VERIFIED or FALSIFIED without post-hoc target shifts."
+    },
+    "POLYSILICON_WASM_1024": {
+      "corpus_size": 1024,
+      "allowed_mismatches_vs_c99": 0
+    }
+  }
+}

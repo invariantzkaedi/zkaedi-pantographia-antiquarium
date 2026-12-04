@@ -1,0 +1,62 @@
+{
+  "fossils_version": "3.0.0",
+  "count": 5,
+  "fossils": [
+    {
+      "fossil_id": "fossil_001",
+      "defect_id": "CART-F04",
+      "boss": "BOSS II \u2014 THE INVISIBLE FIELD",
+      "summary": "Silent query parameter phantom_flag on /v1/catalog failed differential output change test",
+      "regression_check": "Verify f(x) != f(x + param) before confirming query parameter",
+      "observed_evidence": {
+        "endpoint": "/v1/catalog",
+        "param": "phantom_flag"
+      }
+    },
+    {
+      "fossil_id": "fossil_002",
+      "defect_id": "CART-F08",
+      "boss": "BOSS IX \u2014 THE FALSE SUCCESS",
+      "summary": "HTTP 200 response on /v1/catalog?mode=broken carried ok=false semantic error envelope",
+      "regression_check": "Parse JSON error/errors/ok=false envelopes on every 2xx payload",
+      "observed_evidence": {
+        "endpoint": "/v1/catalog?mode=broken"
+      }
+    },
+    {
+      "fossil_id": "fossil_003",
+      "defect_id": "CART-F03",
+      "boss": "BOSS I \u2014 THE FALSE ENDPOINT",
+      "summary": "Rejected /v1/gateway-trap/orders as generic catch-all gateway (matched canary /v1/gateway-trap/__canary_nonexistent_911905f2)",
+      "regression_check": "Compare candidate endpoint signature vs unguessable sibling canary",
+      "observed_evidence": {
+        "candidate": "/v1/gateway-trap/orders",
+        "canary": "/v1/gateway-trap/__canary_nonexistent_911905f2",
+        "status": 200,
+        "sig": "666310394a68a5c4"
+      }
+    },
+    {
+      "fossil_id": "fossil_004",
+      "defect_id": "CART-F05",
+      "boss": "BOSS IV \u2014 THE FORGED CONTRACT",
+      "summary": "Error message suggested fake_ghost_param=1; behavioral probe disproved it",
+      "regression_check": "Treat error message field hints as INFERRED hypotheses until differential probe succeeds",
+      "observed_evidence": {
+        "endpoint": "/v1/forged-error-hint",
+        "status_with_hint": 400
+      }
+    },
+    {
+      "fossil_id": "fossil_005",
+      "defect_id": "CART-F09",
+      "boss": "BOSS X \u2014 THE SILENT STREAM",
+      "summary": "Rejected buffered /v1/sse-buffered (spread=0.03ms) while verifying /v1/sse-live (spread=70.72ms)",
+      "regression_check": "Measure inter-chunk arrival deltas before certifying SSE capability",
+      "observed_evidence": {
+        "live_spread_ms": 70.72,
+        "buffered_spread_ms": 0.03
+      }
+    }
+  ]
+}

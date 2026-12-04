@@ -1,0 +1,22 @@
+{
+  "preregistered_version": "3.0.0",
+  "thresholds": {
+    "crucible_bosses_defeated_min": 16,
+    "holdout_exact_rate_min": 1.0,
+    "false_capability_rate_max": 0.0,
+    "sse_separation_accuracy_min": 1.0,
+    "budget_conservation_error_max": 1e-06,
+    "sdk_excluded_contradicted_required": true,
+    "receipt_signature_failures_max": 0,
+    "observatory_external_urls_max": 0
+  },
+  "observed": {
+    "crucible_bosses_defeated": 16,
+    "holdout_exact_rate": 1.0,
+    "false_capability_rate": 0.0,
+    "sse_separation_accuracy": 1.0,
+    "budget_conservation_error": 0.0,
+    "receipt_signature_failures": 0,
+    "observatory_external_urls": 0
+  }
+}

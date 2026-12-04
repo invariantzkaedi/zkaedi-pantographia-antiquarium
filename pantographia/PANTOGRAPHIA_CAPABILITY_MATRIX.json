@@ -1,0 +1,90 @@
+{
+  "capabilities": [
+    {
+      "capability_id": "proto:A2A",
+      "evidence_level": 3,
+      "protocol": "A2A",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:AMQP",
+      "evidence_level": 3,
+      "protocol": "AMQP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:GraphQL",
+      "evidence_level": 3,
+      "protocol": "GraphQL",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:JSON-RPC",
+      "evidence_level": 3,
+      "protocol": "JSON-RPC",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:MCP",
+      "evidence_level": 3,
+      "protocol": "MCP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:MQTT",
+      "evidence_level": 3,
+      "protocol": "MQTT",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:OData",
+      "evidence_level": 3,
+      "protocol": "OData",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:REST",
+      "evidence_level": 4,
+      "protocol": "REST",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:SOAP",
+      "evidence_level": 3,
+      "protocol": "SOAP",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:SSE",
+      "evidence_level": 4,
+      "protocol": "SSE",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:WebSocket",
+      "evidence_level": 3,
+      "protocol": "WebSocket",
+      "source_provenance": "LAB_FIXTURE",
+      "status": "VERIFIED"
+    },
+    {
+      "capability_id": "proto:gRPC",
+      "evidence_level": 0,
+      "protocol": "gRPC",
+      "source_provenance": "RUNTIME_PROBE",
+      "status": "NOT_SUPPORTED"
+    }
+  ],
+  "generated_at": "2026-12-04T11:40:54.483420Z",
+  "schema": "zkaedi.pantographia.capability_matrix.v4"
+}

@@ -1,0 +1,15 @@
+{
+  "algorithm": "Ed25519",
+  "pubkey_file": "PANTOGRAPHIA_RELEASE_PUBKEY.pem",
+  "schema": "zkaedi.pantographia.ed25519_signature.v45",
+  "signature_b64": "2KMkLjLQGuep8LJabC309bKs/6+Y7vBbXWg+/PdytlCEwv51h7EXPzP8XLZH+tzC2OGLkwT1NGEOIHQqwbKLBA==",
+  "signed_at": "2026-12-04T11:41:04.302691Z",
+  "signed_payload": {
+    "endpoints_sha256": "702e98eb3918031a36747fe646aea458527e97f7243e4c5ce920bbc92738fe38",
+    "ledger_sha256": "88de17858d3eda3fa890a77fb09ade53a32d61c9df0fdbc04847069ec951760c",
+    "manifest_sha256": "f8268105b2f3039cf46df0ff5a383a608fb66a7491ebbfcb712b6faacaeacfa3",
+    "observatory_sha256": "dc1ce648cfe7d336e1202d9e761e6205c69619cc25199b14368d0119d1bea60b",
+    "pubkey_fingerprint": "e892b8034084a8463d011c89",
+    "universe_sha256": "36bbe1da2c0ac9216459e597c84b33c5f2191d40405298634b20b092b4eca2b8"
+  }
+}

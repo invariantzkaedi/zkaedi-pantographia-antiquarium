@@ -1,0 +1,93 @@
+[
+  {
+    "artifact_id": "artic_594",
+    "title": "Ring with a Scarab Bezel",
+    "date_display": "Second Intermediate Period, Dynasty 15 (about 1650\u20131550 BCE)",
+    "origin": "Egypt",
+    "medium": "Gold and green jasper",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/594",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_845",
+    "title": "Fragment of a Necklace",
+    "date_display": "3rd century",
+    "origin": "Roman Empire",
+    "medium": "Gold",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/845",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_807",
+    "title": "Necklace with Pendant",
+    "date_display": "2nd-3rd century",
+    "origin": "Roman Empire",
+    "medium": "Gold, garnet, and emerald",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/807",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_5704",
+    "title": "Aureus (Coin) Portraying Emperor Gordian III",
+    "date_display": "239 (late July-December), issued by Gordian III",
+    "origin": "Rome",
+    "medium": "Gold",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/5704",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_5616",
+    "title": "Aureus (Coin) Portraying Emperor Otho",
+    "date_display": "69 (January-April), issued by Otho",
+    "origin": "Rome",
+    "medium": "Gold",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/5616",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_182871",
+    "title": "Aureus (Coin) Portraying Emperor Hadrian",
+    "date_display": "120-123, issued by Hadrian",
+    "origin": "Roman Empire",
+    "medium": "Gold",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/182871",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  },
+  {
+    "artifact_id": "artic_10006",
+    "title": "Aureus (Coin) Portraying Emperor Antoninus Pius",
+    "date_display": "138",
+    "origin": "Roman Empire",
+    "medium": "Gold",
+    "source_institution": "Art Institute of Chicago",
+    "source_url": "https://api.artic.edu/api/v1/artworks/10006",
+    "license": "CC0 1.0 Public Domain",
+    "commercial_use_permitted": true,
+    "attribution_required": false,
+    "provenance": "LIVE_MUSEUM_OPEN_ACCESS"
+  }
+]

@@ -1,0 +1,154 @@
+{
+  "generated_from": "CHARTOGRAPHIA v3.0 ConstitutionalLedger",
+  "promotable_methods_count": 12,
+  "excluded_claims_count": 7,
+  "promotable": [
+    {
+      "claim_id": "claim_rest_health",
+      "method_name": "service_health",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/health",
+      "http_method": "GET",
+      "evidence_level": "REPRODUCED"
+    },
+    {
+      "claim_id": "claim_qparam_v1_catalog_limit",
+      "method_name": "pagination_limit",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/catalog",
+      "http_method": "GET",
+      "evidence_level": "REPRODUCED"
+    },
+    {
+      "claim_id": "claim_qparam_v1_catalog_category",
+      "method_name": "category_filter",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/catalog",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_qparam_v1_catalog_sort",
+      "method_name": "sort_descending",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/catalog",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_req_v1_items_name",
+      "method_name": "required_field_name",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/items",
+      "http_method": "POST",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_jsonrpc_math_add",
+      "method_name": "jsonrpc_math_add",
+      "protocol": "jsonrpc/2.0",
+      "endpoint": "/rpc",
+      "http_method": "POST",
+      "evidence_level": "REPRODUCED"
+    },
+    {
+      "claim_id": "claim_graphql_introspection",
+      "method_name": "graphql_introspection",
+      "protocol": "graphql/2021",
+      "endpoint": "/graphql",
+      "http_method": "POST",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_mcp_get_catalog_stats",
+      "method_name": "mcp_get_catalog_stats",
+      "protocol": "mcp/2025-06",
+      "endpoint": "/mcp",
+      "http_method": "POST",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_grpc_oracle_descriptor",
+      "method_name": "grpc_oracleservice",
+      "protocol": "grpc-descriptor/v1",
+      "endpoint": "/grpc/descriptor",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_sse_live",
+      "method_name": "incremental_sse_streaming",
+      "protocol": "sse/1.0",
+      "endpoint": "/v1/sse-live",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_websocket_echo",
+      "method_name": "rfc6455_bidirectional_frames",
+      "protocol": "websocket/rfc6455",
+      "endpoint": "/ws",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    },
+    {
+      "claim_id": "claim_x402_v2_challenge",
+      "method_name": "x402_v2_payment_challenge",
+      "protocol": "x402/v2",
+      "endpoint": "/v1/paid-asset",
+      "http_method": "GET",
+      "evidence_level": "BEHAVIORALLY_VERIFIED"
+    }
+  ],
+  "excluded": [
+    {
+      "claim_id": "claim_qparam_v1_catalog_phantom_flag",
+      "capability_name": "phantom_flag_support",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_qparam_v1_catalog_mode",
+      "capability_name": "mode_broken_support",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_gw_9e3e5342",
+      "capability_name": "distinct_resource_route",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_forged_hint_ghost_param",
+      "capability_name": "fake_ghost_param",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_qparam_v1_forged-error-hint_real_token",
+      "capability_name": "real_token_auth",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_sse_buffered_trap",
+      "capability_name": "incremental_sse_streaming",
+      "evidence_level": "OBSERVED",
+      "status": "CONTRADICTED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    },
+    {
+      "claim_id": "claim_legacy_v1_route",
+      "capability_name": "legacy_endpoint_active",
+      "evidence_level": "OBSERVED",
+      "status": "DEPRECATED",
+      "reason": "Failed constitutional threshold (must be ACTIVE + BEHAVIORALLY_VERIFIED/REPRODUCED without counterexamples)"
+    }
+  ]
+}

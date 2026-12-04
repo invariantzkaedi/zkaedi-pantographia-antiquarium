@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CHARTOGRAPHIA Constitutional Endpoint Evidence Schema v3.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "evidence_levels",
+    "claim_statuses",
+    "constitutional_principles",
+    "provenance_policy"
+  ],
+  "schema_version": "3.0.0",
+  "evidence_levels": [
+    "OBSERVED",
+    "INFERRED",
+    "CORROBORATED",
+    "BEHAVIORALLY_VERIFIED",
+    "REPRODUCED"
+  ],
+  "claim_statuses": [
+    "ACTIVE",
+    "UNKNOWN",
+    "UNVERIFIED",
+    "CONTRADICTED",
+    "DEPRECATED"
+  ],
+  "constitutional_principles": [
+    "Every response is an observation.",
+    "Every interpretation is a hypothesis.",
+    "Every confirmed capability requires evidence.",
+    "HTTP status codes never substitute for behavioral verification.",
+    "Unexplored or budget-blocked paths are emitted as UNKNOWN, never guessed."
+  ],
+  "provenance_policy": {
+    "local_hmac_means": "capture_integrity_only",
+    "provider_certified_requires": "external_provider_cert",
+    "redaction_enforced_pre_persistence": true
+  }
+}

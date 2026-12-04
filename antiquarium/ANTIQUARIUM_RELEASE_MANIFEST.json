@@ -1,0 +1,18 @@
+{
+  "arbitrage_pairs": 3,
+  "commerce_workflow_passed": true,
+  "commercial_mode": "SANDBOX_MODE_NO_REAL_CUSTOMERS_OR_REVENUE",
+  "ed25519_pubkey_fingerprint": "e892b8034084a8463d011c89",
+  "generated_at": "2026-12-04T11:44:43.637040Z",
+  "ledger_entries": 14,
+  "ledger_tail_sha256": "a2dbfb6352713a1af33ea0e6d32fd34e5aedb0886702a7495063ab99b80a2ce6",
+  "museum_cc0_artifacts": 7,
+  "openrouter_models": 468,
+  "osv_packages_checked": 3,
+  "platform": "ZKAEDI PANTOGRAPHIA OMEGA \u2014 ANTIQUARIUM GENESIS",
+  "realized_customers": 0,
+  "realized_revenue_usd": 0.0,
+  "schema": "zkaedi.antiquarium.release_manifest.v1",
+  "synthesized_svg_relics": 8,
+  "version": "1.0.0"
+}

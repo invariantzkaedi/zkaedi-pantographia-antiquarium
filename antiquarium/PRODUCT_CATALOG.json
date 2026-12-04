@@ -1,0 +1,81 @@
+{
+  "products": [
+    {
+      "billing": "FREE_OPEN_PREVIEW",
+      "deliverables": [
+        "relic_phyllotaxis_phi.svg",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_grant": "Personal evaluation & CC0 museum attribution preview",
+      "price_usd": 0.0,
+      "product": "ANTIQUARIUM \u2014 Relic Forge",
+      "sku": "antiquarium-free-starter",
+      "tier": "FREE"
+    },
+    {
+      "billing": "MONTHLY_OR_PACK_SANDBOX",
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "cc0_museum_manifest.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_grant": "Single-seat commercial SVG relics, Keplerian star charts & animated SVGs",
+      "price_usd": 19.0,
+      "product": "ANTIQUARIUM \u2014 Relic Forge",
+      "sku": "antiquarium-relic-pro",
+      "tier": "PROFESSIONAL"
+    },
+    {
+      "billing": "COMMERCIAL_SEAT_SANDBOX",
+      "deliverables": [
+        "all_8_synthesized_relics.svg",
+        "chrysopoeia_arbitrage.json",
+        "exomartyria_sentinel.json",
+        "LICENSE_PROVENANCE.json"
+      ],
+      "license_grant": "Multi-seat commercial redistribution of generated mathematical/celestial SVGs + custom rights matrix",
+      "price_usd": 49.0,
+      "product": "ANTIQUARIUM \u2014 Full Studio Commercial",
+      "sku": "antiquarium-commercial-studio",
+      "tier": "COMMERCIAL"
+    },
+    {
+      "billing": "MONTHLY_SUBSCRIPTION_SANDBOX",
+      "deliverables": [
+        "CHRYSOPOEIA_ARBITRAGE_REPORT.json",
+        "commercial_rights_catalog.json"
+      ],
+      "license_grant": "Live OpenRouter >=128k arbitrage matrix + commercial rights map + shared-ingestion cost specs",
+      "price_usd": 29.0,
+      "product": "CHRYSOPOEIA \u2014 API Arbitrage",
+      "sku": "chrysopoeia-arbitrage-pro",
+      "tier": "PROFESSIONAL"
+    },
+    {
+      "billing": "MONTHLY_SUBSCRIPTION_SANDBOX",
+      "deliverables": [
+        "EXOMARTYRIA_SENTINEL_REPORT.json",
+        "ed25519_verification_receipt.json"
+      ],
+      "license_grant": "Live OSV dependency CVE feed + 1,089-endpoint schema drift monitor + Ed25519 audit receipt",
+      "price_usd": 39.0,
+      "product": "EXOMARTYRIA \u2014 Release Sentinel",
+      "sku": "exomartyria-sentinel-pro",
+      "tier": "PROFESSIONAL"
+    },
+    {
+      "billing": "COMMERCIAL_ENTERPRISE_SANDBOX",
+      "deliverables": [
+        "FULL_COMMERCIAL_ASSET_BUNDLE.json",
+        "LICENSE_PROVENANCE.json",
+        "EXOMARTYRIA_SENTINEL_REPORT.json"
+      ],
+      "license_grant": "Full commercial suite across Relic Forge, Chrysopoeia Arbitrage, Release Sentinel & Ed25519 attestations",
+      "price_usd": 149.0,
+      "product": "ZKAEDI ANTIQUARIUM OMEGA \u2014 Full Commercial Bundle",
+      "sku": "pantographia-sovereign-bundle",
+      "tier": "COMMERCIAL"
+    }
+  ],
+  "schema": "zkaedi.antiquarium.catalog.v1"
+}

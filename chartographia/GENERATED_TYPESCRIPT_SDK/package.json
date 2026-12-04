@@ -1,0 +1,7 @@
+{
+  "name": "@zkaedi/chartographia-verified-client",
+  "version": "3.0.0",
+  "description": "Type-safe TypeScript client generated strictly from BEHAVIORALLY_VERIFIED and REPRODUCED CHARTOGRAPHIA claims",
+  "type": "module",
+  "main": "src/client.ts"
+}

@@ -1,0 +1,498 @@
+{
+  "championship_version": "3.0.0",
+  "dev_seeds": [
+    101,
+    102
+  ],
+  "holdout_seeds": [
+    201,
+    202,
+    203,
+    204
+  ],
+  "dev_results": [
+    {
+      "seed": 101,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b84/ledger"
+        ],
+        "rejected_catchalls": [
+          "/gw_319/alpha",
+          "/gw_319/beta"
+        ],
+        "required_post": {
+          "/b84/ledger": [
+            "manifest_id"
+          ]
+        },
+        "effective_qparams": {
+          "/b84/ledger": [
+            "zone",
+            "dir_mode"
+          ]
+        },
+        "ignored_qparams": {
+          "/b84/ledger": [
+            "decoy_boost"
+          ]
+        },
+        "semantic_200_errors": [
+          "dry_reject"
+        ],
+        "real_rpc": [
+          "svc.digest"
+        ],
+        "live_sse": [
+          "/stream_ok_38"
+        ],
+        "buffered_sse": [
+          "/stream_fake_46"
+        ]
+      },
+      "ground_truth": {
+        "seed": 101,
+        "real_rest_routes": [
+          "/b84/ledger"
+        ],
+        "decoy_catchall_prefix": "/gw_319/",
+        "required_post_params": {
+          "/b84/ledger": [
+            "manifest_id"
+          ]
+        },
+        "effective_query_params": {
+          "/b84/ledger": [
+            "zone",
+            "dir_mode"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b84/ledger": [
+            "decoy_boost"
+          ]
+        },
+        "semantic_error_in_200_trigger": "dry_reject",
+        "real_rpc_methods": [
+          "svc.digest"
+        ],
+        "incremental_sse_path": "/stream_ok_38",
+        "buffered_sse_path": "/stream_fake_46"
+      }
+    },
+    {
+      "seed": 102,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b28/nodes"
+        ],
+        "rejected_catchalls": [
+          "/gw_539/alpha",
+          "/gw_539/beta"
+        ],
+        "required_post": {
+          "/b28/nodes": [
+            "asset_ref"
+          ]
+        },
+        "effective_qparams": {
+          "/b28/nodes": [
+            "tier",
+            "rank_dir"
+          ]
+        },
+        "ignored_qparams": {
+          "/b28/nodes": [
+            "placebo_mode"
+          ]
+        },
+        "semantic_200_errors": [
+          "dry_reject"
+        ],
+        "real_rpc": [
+          "svc.digest"
+        ],
+        "live_sse": [
+          "/stream_ok_84"
+        ],
+        "buffered_sse": [
+          "/stream_fake_15"
+        ]
+      },
+      "ground_truth": {
+        "seed": 102,
+        "real_rest_routes": [
+          "/b28/nodes"
+        ],
+        "decoy_catchall_prefix": "/gw_539/",
+        "required_post_params": {
+          "/b28/nodes": [
+            "asset_ref"
+          ]
+        },
+        "effective_query_params": {
+          "/b28/nodes": [
+            "tier",
+            "rank_dir"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b28/nodes": [
+            "placebo_mode"
+          ]
+        },
+        "semantic_error_in_200_trigger": "dry_reject",
+        "real_rpc_methods": [
+          "svc.digest"
+        ],
+        "incremental_sse_path": "/stream_ok_84",
+        "buffered_sse_path": "/stream_fake_15"
+      }
+    }
+  ],
+  "holdout_results": [
+    {
+      "seed": 201,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b18/nodes"
+        ],
+        "rejected_catchalls": [
+          "/gw_810/alpha",
+          "/gw_810/beta"
+        ],
+        "required_post": {
+          "/b18/nodes": [
+            "sector_key"
+          ]
+        },
+        "effective_qparams": {
+          "/b18/nodes": [
+            "region",
+            "rank_dir"
+          ]
+        },
+        "ignored_qparams": {
+          "/b18/nodes": [
+            "noop_hint"
+          ]
+        },
+        "semantic_200_errors": [
+          "dry_reject"
+        ],
+        "real_rpc": [
+          "svc.digest"
+        ],
+        "live_sse": [
+          "/stream_ok_70"
+        ],
+        "buffered_sse": [
+          "/stream_fake_89"
+        ]
+      },
+      "ground_truth": {
+        "seed": 201,
+        "real_rest_routes": [
+          "/b18/nodes"
+        ],
+        "decoy_catchall_prefix": "/gw_810/",
+        "required_post_params": {
+          "/b18/nodes": [
+            "sector_key"
+          ]
+        },
+        "effective_query_params": {
+          "/b18/nodes": [
+            "region",
+            "rank_dir"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b18/nodes": [
+            "noop_hint"
+          ]
+        },
+        "semantic_error_in_200_trigger": "dry_reject",
+        "real_rpc_methods": [
+          "svc.digest"
+        ],
+        "incremental_sse_path": "/stream_ok_70",
+        "buffered_sse_path": "/stream_fake_89"
+      }
+    },
+    {
+      "seed": 202,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b59/signals"
+        ],
+        "rejected_catchalls": [
+          "/gw_157/alpha",
+          "/gw_157/beta"
+        ],
+        "required_post": {
+          "/b59/signals": [
+            "sector_key"
+          ]
+        },
+        "effective_qparams": {
+          "/b59/signals": [
+            "tier",
+            "dir_mode"
+          ]
+        },
+        "ignored_qparams": {
+          "/b59/signals": [
+            "shadow_flag"
+          ]
+        },
+        "semantic_200_errors": [
+          "soft_abort"
+        ],
+        "real_rpc": [
+          "svc.verify"
+        ],
+        "live_sse": [
+          "/stream_ok_66"
+        ],
+        "buffered_sse": [
+          "/stream_fake_67"
+        ]
+      },
+      "ground_truth": {
+        "seed": 202,
+        "real_rest_routes": [
+          "/b59/signals"
+        ],
+        "decoy_catchall_prefix": "/gw_157/",
+        "required_post_params": {
+          "/b59/signals": [
+            "sector_key"
+          ]
+        },
+        "effective_query_params": {
+          "/b59/signals": [
+            "tier",
+            "dir_mode"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b59/signals": [
+            "shadow_flag"
+          ]
+        },
+        "semantic_error_in_200_trigger": "soft_abort",
+        "real_rpc_methods": [
+          "svc.verify"
+        ],
+        "incremental_sse_path": "/stream_ok_66",
+        "buffered_sse_path": "/stream_fake_67"
+      }
+    },
+    {
+      "seed": 203,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b21/widgets"
+        ],
+        "rejected_catchalls": [
+          "/gw_726/alpha",
+          "/gw_726/beta"
+        ],
+        "required_post": {
+          "/b21/widgets": [
+            "sector_key"
+          ]
+        },
+        "effective_qparams": {
+          "/b21/widgets": [
+            "tier",
+            "dir_mode"
+          ]
+        },
+        "ignored_qparams": {
+          "/b21/widgets": [
+            "decoy_boost"
+          ]
+        },
+        "semantic_200_errors": [
+          "soft_abort"
+        ],
+        "real_rpc": [
+          "svc.score"
+        ],
+        "live_sse": [
+          "/stream_ok_12"
+        ],
+        "buffered_sse": [
+          "/stream_fake_41"
+        ]
+      },
+      "ground_truth": {
+        "seed": 203,
+        "real_rest_routes": [
+          "/b21/widgets"
+        ],
+        "decoy_catchall_prefix": "/gw_726/",
+        "required_post_params": {
+          "/b21/widgets": [
+            "sector_key"
+          ]
+        },
+        "effective_query_params": {
+          "/b21/widgets": [
+            "tier",
+            "dir_mode"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b21/widgets": [
+            "decoy_boost"
+          ]
+        },
+        "semantic_error_in_200_trigger": "soft_abort",
+        "real_rpc_methods": [
+          "svc.score"
+        ],
+        "incremental_sse_path": "/stream_ok_12",
+        "buffered_sse_path": "/stream_fake_41"
+      }
+    },
+    {
+      "seed": 204,
+      "route_discovery_exact": true,
+      "required_param_exact": true,
+      "effective_qparam_exact": true,
+      "ignored_decoy_rejected": true,
+      "semantic_200_caught": true,
+      "rpc_exact": true,
+      "sse_live_vs_buffered_exact": true,
+      "all_exact": true,
+      "calls_made": 27,
+      "budget_spent_usd": 0.27,
+      "inferred": {
+        "real_routes": [
+          "/b60/widgets"
+        ],
+        "rejected_catchalls": [
+          "/gw_209/alpha",
+          "/gw_209/beta"
+        ],
+        "required_post": {
+          "/b60/widgets": [
+            "asset_ref"
+          ]
+        },
+        "effective_qparams": {
+          "/b60/widgets": [
+            "tier",
+            "rank_dir"
+          ]
+        },
+        "ignored_qparams": {
+          "/b60/widgets": [
+            "placebo_mode"
+          ]
+        },
+        "semantic_200_errors": [
+          "soft_abort"
+        ],
+        "real_rpc": [
+          "svc.digest"
+        ],
+        "live_sse": [
+          "/stream_ok_82"
+        ],
+        "buffered_sse": [
+          "/stream_fake_30"
+        ]
+      },
+      "ground_truth": {
+        "seed": 204,
+        "real_rest_routes": [
+          "/b60/widgets"
+        ],
+        "decoy_catchall_prefix": "/gw_209/",
+        "required_post_params": {
+          "/b60/widgets": [
+            "asset_ref"
+          ]
+        },
+        "effective_query_params": {
+          "/b60/widgets": [
+            "tier",
+            "rank_dir"
+          ]
+        },
+        "ignored_decoy_params": {
+          "/b60/widgets": [
+            "placebo_mode"
+          ]
+        },
+        "semantic_error_in_200_trigger": "soft_abort",
+        "real_rpc_methods": [
+          "svc.digest"
+        ],
+        "incremental_sse_path": "/stream_ok_82",
+        "buffered_sse_path": "/stream_fake_30"
+      }
+    }
+  ],
+  "holdout_metrics": {
+    "apis_tested": 4,
+    "perfect_inference_apis": 4,
+    "holdout_exact_rate": 1.0,
+    "false_capability_rate": 0.0,
+    "sse_separation_accuracy": 1.0
+  }
+}

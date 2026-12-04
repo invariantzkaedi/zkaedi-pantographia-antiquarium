@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-04T11:40:59.314293Z",
+  "live_cross_runtime_parity": true,
+  "schema": "zkaedi.pantographia.compatibility_matrix.v4",
+  "targets": {
+    "c99_gcc": {
+      "compiler": "wsl gcc -O2 -std=c99",
+      "file": "sdks/pantographia_kernel.c",
+      "status": "VERIFIED"
+    },
+    "go": {
+      "file": "sdks/pantographia_sdk.go",
+      "reason": "go compiler not installed in Windows or WSL environment; contract emitted without compilation parity claim",
+      "status": "NOT_SUPPORTED"
+    },
+    "javascript": {
+      "file": "sdks/pantographia_sdk.mjs",
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
+    },
+    "powershell": {
+      "file": "sdks/PantographiaSdk.ps1",
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
+    },
+    "python": {
+      "file": "sdks/pantographia_sdk.py",
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
+    },
+    "rust": {
+      "file": "sdks/pantographia_sdk.rs",
+      "reason": "rustc compiler not installed in Windows or WSL environment; contract emitted without compilation parity claim",
+      "status": "NOT_SUPPORTED"
+    },
+    "typescript": {
+      "file": "sdks/pantographia_sdk.ts",
+      "output": {
+        "health": {
+          "env": "lab-sdk",
+          "status": "healthy",
+          "version": "v1"
+        },
+        "items_count": 1,
+        "usd": {
+          "amount": 1.25,
+          "unit": "USD"
+        }
+      },
+      "returncode": 0,
+      "status": "VERIFIED"
+    },
+    "wasm32_zcc": {
+      "compiler": "H:\\__DOWNLOADS\\zcc_github_upload\\zcc.exe",
+      "file": "sdks/pantographia_kernel.wasm",
+      "status": "VERIFIED",
+      "wasm_bytes": 955,
+      "wasm_sha256": "426dbbadac878244fc4c8670e58dc0de720f474fb4295c04d15f7d73b0f74638"
+    }
+  }
+}

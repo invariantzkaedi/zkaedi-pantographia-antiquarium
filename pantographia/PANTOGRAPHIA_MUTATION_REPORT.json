@@ -1,0 +1,349 @@
+{
+  "critical_surviving_mutants": 0,
+  "generated_at": "2026-12-04T11:41:03.863074Z",
+  "kill_rate": 1.0,
+  "killed": 28,
+  "mutants": [
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Budget request overrun allowed",
+      "mutant_id": "M01_budget_request_limit_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Budget USD overrun allowed",
+      "mutant_id": "M02_budget_usd_limit_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 5,
+      "critical": true,
+      "kill_reason": "AssertionError: 403 marked supported",
+      "mutant_id": "M03_schema_403_false_positive",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Promoted E3 on 404",
+      "mutant_id": "M04_promote_e3_on_404",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Secret leaked",
+      "mutant_id": "M05_redaction_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: SSRF allowed",
+      "mutant_id": "M06_ssrf_policy_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Tampered ledger accepted",
+      "mutant_id": "M07_ledger_tamper_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Buffered SSE accepted",
+      "mutant_id": "M08_sse_buffered_accepted",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: HTML 200 accepted",
+      "mutant_id": "M09_html_mimic_accepted",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Mutating wormhole allowed",
+      "mutant_id": "M10_wormhole_mutation_gate_bypass",
+      "status": "KILLED",
+      "target_module": "synapsis"
+    },
+    {
+      "ast_edits": 2,
+      "critical": true,
+      "kill_reason": "AssertionError: Phase cap overrun allowed",
+      "mutant_id": "M11_phase_budget_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Truncated body accepted",
+      "mutant_id": "M12_truncated_json_accepted",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Duplicate side effect executed",
+      "mutant_id": "M13_idempotency_replay_broken",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Expired secret unsealed",
+      "mutant_id": "M14_kryptos_ttl_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Ignored field marked supported",
+      "mutant_id": "M15_silently_ignored_accepted",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Schema cycle missed",
+      "mutant_id": "M16_schema_cycle_detector_disabled",
+      "status": "KILLED",
+      "target_module": "omnicatalog"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: IPv6-mapped CGNAT SSRF allowed",
+      "mutant_id": "M17_ipv6_mapped_ssrf_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Userinfo smuggling allowed",
+      "mutant_id": "M18_userinfo_smuggling_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: CRLF header injection allowed",
+      "mutant_id": "M19_crlf_header_injection_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Query secret leaked in redact_url",
+      "mutant_id": "M20_query_secret_redaction_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Gzip bomb cap bypassed",
+      "mutant_id": "M21_gzip_bomb_cap_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: CircuitBreaker failed to block OPEN origin",
+      "mutant_id": "M22_circuit_breaker_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: AEAD accepted forged Poly1305 tag",
+      "mutant_id": "M23_aead_tag_check_bypass",
+      "status": "KILLED",
+      "target_module": "crypto_aead"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: KryptosVault AEAD accepted mismatched label",
+      "mutant_id": "M24_aead_label_aad_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Ed25519 accepted tampered message",
+      "mutant_id": "M25_ed25519_verify_bypass",
+      "status": "KILLED",
+      "target_module": "crypto_aead"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: IPv6-mapped CGNAT SSRF allowed",
+      "mutant_id": "M26_dns_pinning_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: SQLite WAL budget overrun allowed",
+      "mutant_id": "M27_wal_budget_overrun_bypass",
+      "status": "KILLED",
+      "target_module": "foundation"
+    },
+    {
+      "ast_edits": 1,
+      "critical": true,
+      "kill_reason": "AssertionError: Serve allowlist exposed private ledger file",
+      "mutant_id": "M28_serve_allowlist_bypass",
+      "status": "KILLED",
+      "target_module": "pantographia_cli"
+    }
+  ],
+  "nemesis_1m_corpus": {
+    "categories": [
+      {
+        "cases": 66666,
+        "category": "false_positive_endpoint",
+        "elapsed_ms": 17.18,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "invalid_schema",
+        "elapsed_ms": 20.07,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "ignored_fields",
+        "elapsed_ms": 235.35,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "streaming_corruption",
+        "elapsed_ms": 43.91,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "malformed_serialization",
+        "elapsed_ms": 66.74,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "credential_leakage",
+        "elapsed_ms": 177.15,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "policy_violations",
+        "elapsed_ms": 166.55,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "resource_exhaustion",
+        "elapsed_ms": 2.97,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "concurrent_budget_reservation",
+        "elapsed_ms": 5.79,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "recursive_cycles",
+        "elapsed_ms": 12.3,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "corrupted_evidence",
+        "elapsed_ms": 267.83,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "false_semantic_equivalence",
+        "elapsed_ms": 294.76,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "retry_duplication",
+        "elapsed_ms": 16.78,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66666,
+        "category": "historical_drift",
+        "elapsed_ms": 4.99,
+        "failed": 0,
+        "passed": 66666
+      },
+      {
+        "cases": 66676,
+        "category": "invalid_signatures",
+        "elapsed_ms": 131.04,
+        "failed": 0,
+        "passed": 66676
+      }
+    ],
+    "seed": 20261204,
+    "total_cases": 1000000,
+    "total_elapsed_sec": 1.464,
+    "total_failed": 0,
+    "total_passed": 1000000
+  },
+  "schema": "zkaedi.pantographia.mutation_report.v4",
+  "survived": 0,
+  "total_mutants": 28
+}

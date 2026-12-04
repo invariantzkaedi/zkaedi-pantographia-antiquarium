@@ -1,0 +1,8 @@
+{
+  "all_commerce_workflow_tests_passed": true,
+  "commercial_entitled_download_ok": true,
+  "commercial_unpaid_blocked": true,
+  "free_tier_download_ok": true,
+  "sandbox_checkout_signed": true,
+  "tampered_entitlement_rejected": true
+}

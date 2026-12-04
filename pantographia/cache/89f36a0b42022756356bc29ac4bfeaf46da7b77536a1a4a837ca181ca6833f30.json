@@ -1,0 +1,1 @@
+{"url": "https://mempool.space/api/v1/fees/recommended", "fetched_at": "2026-12-04T10:27:10.223781Z", "sha256": "0ef5fab453da8612ace2445ad24c63db16d6c5554cc704534ff0e2de4ffa2c3c", "payload": {"fastestFee": 3, "halfHourFee": 3, "hourFee": 2, "economyFee": 2, "minimumFee": 1}}

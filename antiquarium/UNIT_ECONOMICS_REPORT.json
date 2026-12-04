@@ -1,0 +1,25 @@
+{
+  "accounting_mode": "MODELED_SANDBOX_HONEST_DISCLOSURE",
+  "generated_at": "2026-12-04T11:44:43.576320Z",
+  "local_svg_relics_synthesized": 8,
+  "measured_external_api_cost_usd": 0.0,
+  "measured_ingestion_requests": 9,
+  "modeled_infrastructure_monthly_usd": {
+    "cloudflare_pages": 0.0,
+    "cloudflare_workers_paid_base": 5.0,
+    "local_sqlite_wal_zcc": 0.0,
+    "total_fixed_infra_usd": 5.0
+  },
+  "modeled_payment_processing_formula": "2.9% + $0.30 per settled Stripe-standard transaction",
+  "modeled_pro_tier_example": {
+    "amortized_api_cost_usd": 0.0,
+    "modeled_gross_margin_before_fixed_usd": 47.28,
+    "payment_fee_usd": 1.72,
+    "price_usd": 49.0
+  },
+  "museum_cc0_artifacts_ingested": 7,
+  "notes": "No customer demand validated yet; all prices and subscriber figures are modeled sandbox configurations.",
+  "realized_customers": 0,
+  "realized_revenue_usd": 0.0,
+  "schema": "zkaedi.antiquarium.unit_economics.v1"
+}

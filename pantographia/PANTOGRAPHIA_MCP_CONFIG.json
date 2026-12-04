@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "zkaedi-pantographia": {
+      "command": "python",
+      "args": [
+        "C:/Users/zkaed/.gemini/antigravity/scratch/bitcoin-api-cartographer/pantographia/PANTOGRAPHIA_MCP_SERVER.py"
+      ],
+      "env": {}
+    }
+  }
+}

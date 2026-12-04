@@ -1,0 +1,4675 @@
+{
+  "apis_guru_metrics_snapshot": {
+    "datasets": [
+      {
+        "data": {
+          "Others": 804,
+          "adyen.com": 89,
+          "amadeus.com": 32,
+          "amazonaws.com": 286,
+          "apideck.com": 16,
+          "apisetu.gov.in": 181,
+          "azure.com": 1829,
+          "ebay.com": 20,
+          "fungenerators.com": 12,
+          "github.com": 21,
+          "googleapis.com": 464,
+          "hubapi.com": 12,
+          "interzoid.com": 20,
+          "mastercard.com": 14,
+          "microsoft.com": 27,
+          "nexmo.com": 20,
+          "nytimes.com": 11,
+          "parliament.uk": 11,
+          "sportsdata.io": 35,
+          "twilio.com": 44,
+          "vtex.local": 34,
+          "windows.net": 10
+        },
+        "title": "providerCount"
+      }
+    ],
+    "fixedPct": 23,
+    "fixes": 84860,
+    "invalid": 688,
+    "issues": 35,
+    "numAPIs": 2529,
+    "numDrivers": 10,
+    "numEndpoints": 108837,
+    "numProviders": 677,
+    "numSpecs": 3992,
+    "stars": 3151,
+    "thisWeek": {
+      "added": 9,
+      "updated": 437
+    },
+    "unofficial": 25,
+    "unreachable": 166
+  },
+  "cache_stats": {
+    "hits": 44,
+    "misses": 0
+  },
+  "deprecated_versions_tracked": 64,
+  "endpoints_per_service": 5.98,
+  "fetch_observations": [
+    {
+      "cached": true,
+      "sha256": "30431f1a42f7c30c714d9d6cf43966ebd510d233fa63e484814621494c11ab1a",
+      "status": 200,
+      "target": "apis_guru_metrics",
+      "url": "https://api.apis.guru/v2/metrics.json"
+    },
+    {
+      "cached": true,
+      "sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "status": 200,
+      "target": "apis_guru_list",
+      "url": "https://api.apis.guru/v2/list.json"
+    },
+    {
+      "cached": true,
+      "sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "status": 200,
+      "target": "google_discovery",
+      "url": "https://discovery.googleapis.com/discovery/v1/apis"
+    },
+    {
+      "cached": true,
+      "sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "status": 200,
+      "target": "mcp_registry_p0",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers"
+    },
+    {
+      "cached": true,
+      "sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "status": 200,
+      "target": "mcp_registry_p1",
+      "url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0"
+    },
+    {
+      "cached": true,
+      "sha256": "7a438ad9cab8254436870c86a24b5a2921463e7fe351604a46b272384fd1b053",
+      "status": 200,
+      "target": "openrouter_models",
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "cached": true,
+      "sha256": "ae478b69cdac6449e3b834dca636300f830dde552ac6abc180b1d5e82e2f1d35",
+      "status": 200,
+      "target": "weather_gov_openapi",
+      "url": "https://api.weather.gov/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "0ef5fab453da8612ace2445ad24c63db16d6c5554cc704534ff0e2de4ffa2c3c",
+      "status": 200,
+      "target": "mempool:space_fees",
+      "url": "https://mempool.space/api/v1/fees/recommended"
+    },
+    {
+      "cached": true,
+      "sha256": "8c0cb12e4fad2e39f79eb5b04d545cab11fffa8f7c7fae1f7bc44ff517154b8d",
+      "status": 200,
+      "target": "usgs:earthquakes",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5"
+    },
+    {
+      "cached": true,
+      "sha256": "fb1f64450ecb41864d7465a9eb1b5387eb05644f52189f1af527c8d002245f4e",
+      "status": 200,
+      "target": "recursive_1forge.com",
+      "url": "https://api.apis.guru/v2/specs/1forge.com/0.0.1/swagger.json"
+    },
+    {
+      "cached": true,
+      "sha256": "a0b312c4d85d4bc07894225260c79e88e8a1d568218bb9c297b4fd0d78b85a22",
+      "status": 200,
+      "target": "recursive_1password.com:events",
+      "url": "https://api.apis.guru/v2/specs/1password.com/events/1.0.0/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "cf419ac953e31ab216a0450ccd1bf9105201c215d34e9860213aa03338351e43",
+      "status": 200,
+      "target": "recursive_1password.local:connect",
+      "url": "https://api.apis.guru/v2/specs/1password.local/connect/1.5.7/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "c80f55a97519b0b77838e17d309a1dea17c9659a3316c17b9b084c4ed7037a82",
+      "status": 200,
+      "target": "recursive_6-dot-authentiqio.appspot.com",
+      "url": "https://api.apis.guru/v2/specs/6-dot-authentiqio.appspot.com/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "e2d7989f73b78ac62ff925692797e6c7a07e0c5423e7bb5a118174848f294d41",
+      "status": 200,
+      "target": "recursive_ably.io:platform",
+      "url": "https://api.apis.guru/v2/specs/ably.io/platform/1.1.0/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "d36c6c5cc58cb2556019d5a174024b6c6609f5ebc23698e1c7dcdb2c7c289e02",
+      "status": 200,
+      "target": "recursive_ably.net:control",
+      "url": "https://api.apis.guru/v2/specs/ably.net/control/1.0.14/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "5f6e8c821cc406727963c89fcd62b5fdf145029fee58c179058ce9b8ad6196d7",
+      "status": 200,
+      "target": "recursive_abstractapi.com:geolocation",
+      "url": "https://api.apis.guru/v2/specs/abstractapi.com/geolocation/1.0.0/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "f778bda6c8cb627ca1539412d75515997288efb7b776343b561470a1481e345d",
+      "status": 200,
+      "target": "recursive_adafruit.com",
+      "url": "https://api.apis.guru/v2/specs/adafruit.com/2.0.0/swagger.json"
+    },
+    {
+      "cached": true,
+      "sha256": "ec812606758838d0b58608eef3dab96a4336f08d0d765cee4a966866d685e895",
+      "status": 200,
+      "target": "recursive_adobe.com:aem",
+      "url": "https://api.apis.guru/v2/specs/adobe.com/aem/3.7.1-pre.0/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "908d8242ca116c739c7c2b83875e50d7dcc18052ac8f4c1b31ae5d618878006e",
+      "status": 200,
+      "target": "recursive_adyen.com:AccountService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/AccountService/6/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "e9b33b8b7b686c54001b31731899aa2c5355691fa3b78784ebd45e112629f635",
+      "status": 200,
+      "target": "recursive_adyen.com:BalanceControlService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalanceControlService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "76984b2b006ad13199e55faac7bfecb9f2f2413ded92bdeaae7e2379831fed5d",
+      "status": 200,
+      "target": "recursive_adyen.com:BalancePlatformConfigurationNotification-v1",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformConfigurationNotification-v1/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "1f5a690680381218ffca7754d1fa4cfde76d14ec1c8737b1930324591df40ce7",
+      "status": 200,
+      "target": "recursive_adyen.com:BalancePlatformPaymentNotification-v1",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformPaymentNotification-v1/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "f117cb08f9f8ca580f4169dcf6cff21d29044d754fc263ada9518961bf114329",
+      "status": 200,
+      "target": "recursive_adyen.com:BalancePlatformReportNotification-v1",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformReportNotification-v1/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "b9b512fa0dab50c9664a49b0e28d503dfd26e05ff854a17ba81202ac6e882142",
+      "status": 200,
+      "target": "recursive_adyen.com:BalancePlatformService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformService/2/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "8cb9d919480995d998e8d0d048ff09d0d34737d70e2617be12908093ee0d24ce",
+      "status": 200,
+      "target": "recursive_adyen.com:BalancePlatformTransferNotification-v3",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformTransferNotification-v3/3/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "fd58b45bd7f4978caac5f4f83428d73797d986bbd4ade3f4515eae7153c694e9",
+      "status": 200,
+      "target": "recursive_adyen.com:BinLookupService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/BinLookupService/54/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "8b1a8042d8d63c3176ca378ace46d6e4b45dbc89d633b7c504a8deb678949489",
+      "status": 200,
+      "target": "recursive_adyen.com:CheckoutService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/CheckoutService/70/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "a72a663f851c8e352908e2861b0b7fcddfad8a108e5dac7a1b64149b476b4ebb",
+      "status": 200,
+      "target": "recursive_adyen.com:CheckoutUtilityService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/CheckoutUtilityService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "919b94583e7c57236419ab6ec94fc4fac6a759643fef3a3aceafec6f4bd7bae8",
+      "status": 200,
+      "target": "recursive_adyen.com:DataProtectionService",
+      "url": "https://api.apis.guru/v2/specs/adyen.com/DataProtectionService/1/openapi.json"
+    },
+    {
+      "cached": true,
+      "sha256": "b9cbbd2c78381717f0ac8e5d40a1af3bd10829d066ac97eda958aad30bc3693c",
+      "status": 200,
+      "target": "recursive_bigquery",
+      "url": "https://bigquery.googleapis.com/$discovery/rest?version=v2"
+    },
+    {
+      "cached": true,
+      "sha256": "9f5278d0514452469b3b74b7489881b120598c2aaf26228ff6ac41e49202b239",
+      "status": 200,
+      "target": "recursive_blogger",
+      "url": "https://blogger.googleapis.com/$discovery/rest?version=v3"
+    },
+    {
+      "cached": true,
+      "sha256": "a545a4242aba1948535dbb141776bb03881cf58b3db582c0142e2cf3c3daf9f7",
+      "status": 200,
+      "target": "recursive_books",
+      "url": "https://books.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "a7af7be61e8af8791a55a12bcf9e2a3eaeaff1ec9a25610e440c16d4775e7044",
+      "status": 200,
+      "target": "recursive_calendar",
+      "url": "https://calendar-json.googleapis.com/$discovery/rest?version=v3"
+    },
+    {
+      "cached": true,
+      "sha256": "09e6f03840430531b00a6b3a940fbd0564381b4f7ae69a4f5d5c958d23c0babe",
+      "status": 200,
+      "target": "recursive_discovery",
+      "url": "https://discovery.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "963f852871b04ae97fdc94c1864144b30c04324ecfc646d772f9cda04b3fec72",
+      "status": 200,
+      "target": "recursive_dns",
+      "url": "https://dns.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "62de9e7cead83af70133d912e0fe682a213fd815909039b64d7230e51d4d72b6",
+      "status": 200,
+      "target": "recursive_docs",
+      "url": "https://docs.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "540f029268ae3cd5f0c54798f2d59020f26ef93424bc8a58bedd5f8e30360766",
+      "status": 200,
+      "target": "recursive_drive",
+      "url": "https://www.googleapis.com/discovery/v1/apis/drive/v3/rest"
+    },
+    {
+      "cached": true,
+      "sha256": "6d57958d3fd0af5b3112e52ef5601d0ed030459a67f36bb040d5afcc4c74693c",
+      "status": 200,
+      "target": "recursive_gmail",
+      "url": "https://gmail.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "4a1d6b68a866302b8ea5ab414b02d7a847b9d9336c4a7485d395041c5e916e16",
+      "status": 200,
+      "target": "recursive_oauth2",
+      "url": "https://www.googleapis.com/discovery/v1/apis/oauth2/v2/rest"
+    },
+    {
+      "cached": true,
+      "sha256": "89fa7c9e7c10a68953cff5c172c246340fba36a66d95b9324fa99030b2ed963d",
+      "status": 200,
+      "target": "recursive_pubsub",
+      "url": "https://pubsub.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "387edaea1590450845c502b4834705af69d5de028f6e87b1fb4793345913c490",
+      "status": 200,
+      "target": "recursive_sheets",
+      "url": "https://sheets.googleapis.com/$discovery/rest?version=v4"
+    },
+    {
+      "cached": true,
+      "sha256": "194be32da7d9c368a48a1ecd8d7204ab9e4322053dda5fe563b2b28dbc37483f",
+      "status": 200,
+      "target": "recursive_storage",
+      "url": "https://storage.googleapis.com/$discovery/rest?version=v1"
+    },
+    {
+      "cached": true,
+      "sha256": "abb215785a2ae86f6a86be65e836a815497c9e36218bbb677aa5e81b15ccf603",
+      "status": 200,
+      "target": "recursive_translate",
+      "url": "https://translation.googleapis.com/$discovery/rest?version=v3"
+    },
+    {
+      "cached": true,
+      "sha256": "655eca1d5911965f0e97e69833ef36e786feab8c7dff0534dc45094d9dac762b",
+      "status": 200,
+      "target": "recursive_youtube",
+      "url": "https://youtube.googleapis.com/$discovery/rest?version=v3"
+    }
+  ],
+  "generated_at": "2026-12-04T11:40:53.722652Z",
+  "live_public_services": 180,
+  "local_sovereign_services": 2,
+  "openrouter_sample_models": [
+    {
+      "completion_usd_per_1m": 3.1,
+      "context_length": 1000000,
+      "id": "minimax/minimax-m4",
+      "prompt_usd_per_1m": 0.8,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.0,
+      "context_length": 262144,
+      "id": "~recursive/flint-latest:free",
+      "prompt_usd_per_1m": 0.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.0,
+      "context_length": 262144,
+      "id": "recursive/flint-v1.1:free",
+      "prompt_usd_per_1m": 0.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 4.4,
+      "context_length": 1048576,
+      "id": "z-ai/glm-5.4",
+      "prompt_usd_per_1m": 1.4,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 3.0,
+      "context_length": 1048576,
+      "id": "amazon/ergo-1.0",
+      "prompt_usd_per_1m": 1.0,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.0,
+      "context_length": 1000000,
+      "id": "scaledown/toolcall:free",
+      "prompt_usd_per_1m": 0.0,
+      "supported_parameters": [
+        "tool_choice",
+        "tools"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 7.5,
+      "context_length": 1048576,
+      "id": "~google/gemini-hydrogen-latest",
+      "prompt_usd_per_1m": 1.5,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 20.0,
+      "context_length": 1048576,
+      "id": "~google/gemini-carbon-latest",
+      "prompt_usd_per_1m": 4.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 15.0,
+      "context_length": 1048576,
+      "id": "~google/gemini-neon-latest",
+      "prompt_usd_per_1m": 3.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 8.1523,
+      "context_length": 1048576,
+      "id": "~moonshotai/kimi-pro-latest",
+      "prompt_usd_per_1m": 0.2403,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 2.7,
+      "context_length": 1048576,
+      "id": "stepfun/step-5",
+      "prompt_usd_per_1m": 1.0,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.18,
+      "context_length": 131072,
+      "id": "inclusionai/lingsante-3.1-air-vl",
+      "prompt_usd_per_1m": 0.06,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 1.0,
+      "context_length": 262144,
+      "id": "inclusionai/ling-3.2-air",
+      "prompt_usd_per_1m": 0.5,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "seed",
+        "stop",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.04,
+      "context_length": 524288,
+      "id": "upstage/solar-mini-4-5",
+      "prompt_usd_per_1m": 0.01,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.36,
+      "context_length": 524288,
+      "id": "upstage/solar-pro-4-contributor",
+      "prompt_usd_per_1m": 0.09,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "parallel_tool_calls",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.5,
+      "context_length": 1048576,
+      "id": "xiaomi/mimo-v2.6-flash-mopd",
+      "prompt_usd_per_1m": 0.25,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.24,
+      "context_length": 1048576,
+      "id": "thinkingmachines/inkling-2-mini",
+      "prompt_usd_per_1m": 0.06,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 1.875,
+      "context_length": 262144,
+      "id": "radixark/daisyrose-27b",
+      "prompt_usd_per_1m": 0.15,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 6.0,
+      "context_length": 128000,
+      "id": "mistralai/pixtral-large-2502",
+      "prompt_usd_per_1m": 2.0,
+      "supported_parameters": [
+        "max_tokens",
+        "stop",
+        "temperature",
+        "top_k",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 15.0,
+      "context_length": 1048576,
+      "id": "google/gemini-4-neon",
+      "prompt_usd_per_1m": 3.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 7.5,
+      "context_length": 1048576,
+      "id": "google/gemini-4-neon:batch",
+      "prompt_usd_per_1m": 1.5,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 40.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-astra-pro",
+      "prompt_usd_per_1m": 8.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 20.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-astra-pro:batch",
+      "prompt_usd_per_1m": 4.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 40.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-astra",
+      "prompt_usd_per_1m": 8.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 20.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-astra:batch",
+      "prompt_usd_per_1m": 4.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 10.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-sol-pro",
+      "prompt_usd_per_1m": 2.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 5.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-sol-pro:batch",
+      "prompt_usd_per_1m": 1.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 10.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-sol",
+      "prompt_usd_per_1m": 2.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 5.0,
+      "context_length": 1050000,
+      "id": "openai/gpt-6.2-sol:batch",
+      "prompt_usd_per_1m": 1.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.281,
+      "context_length": 1048576,
+      "id": "tencent/hy4-flash",
+      "prompt_usd_per_1m": 0.07,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 4.275,
+      "context_length": 1000000,
+      "id": "qwen/qwen4-max",
+      "prompt_usd_per_1m": 1.425,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 7.5,
+      "context_length": 1048576,
+      "id": "google/gemini-4-hydrogen",
+      "prompt_usd_per_1m": 1.5,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 3.75,
+      "context_length": 1048576,
+      "id": "google/gemini-4-hydrogen:batch",
+      "prompt_usd_per_1m": 0.75,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.0,
+      "context_length": 1024000,
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "prompt_usd_per_1m": 0.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 3.94,
+      "context_length": 1024000,
+      "id": "baidu/ernie-light-dt-1.0-intl",
+      "prompt_usd_per_1m": 1.13,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 20.0,
+      "context_length": 1048576,
+      "id": "google/gemini-4-carbon",
+      "prompt_usd_per_1m": 4.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 10.0,
+      "context_length": 1048576,
+      "id": "google/gemini-4-carbon:batch",
+      "prompt_usd_per_1m": 2.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 0.5,
+      "context_length": 1048576,
+      "id": "thinkingmachines/inkling-2-small",
+      "prompt_usd_per_1m": 0.15,
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logit_bias",
+        "logprobs",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 40.0,
+      "context_length": 1000000,
+      "id": "anthropic/claude-fable-5.2",
+      "prompt_usd_per_1m": 8.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_completion_tokens",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    },
+    {
+      "completion_usd_per_1m": 20.0,
+      "context_length": 1000000,
+      "id": "anthropic/claude-fable-5.2:batch",
+      "prompt_usd_per_1m": 4.0,
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "response_format",
+        "stop",
+        "structured_outputs",
+        "tool_choice",
+        "tools",
+        "verbosity"
+      ]
+    }
+  ],
+  "recursion_bound": 4,
+  "schema": "zkaedi.pantographia.api_universe.v4",
+  "services": [
+    {
+      "all_versions": [
+        "0.0.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "financial"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "1forge.com",
+      "preferred_version": "0.0.1",
+      "provider": "1forge.com",
+      "service_id": "apisguru:1forge.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/1forge.com/0.0.1/swagger.json",
+      "title": "1Forge Finance APIs"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "security"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "1password.com:events",
+      "preferred_version": "1.0.0",
+      "provider": "1password.com",
+      "service_id": "apisguru:1password.com:events",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/1password.com/events/1.0.0/openapi.json",
+      "title": "Events API"
+    },
+    {
+      "all_versions": [
+        "1.5.7"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "security"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "1password.local:connect",
+      "preferred_version": "1.5.7",
+      "provider": "1password.local",
+      "service_id": "apisguru:1password.local:connect",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.2",
+      "spec_url": "https://api.apis.guru/v2/specs/1password.local/connect/1.5.7/openapi.json",
+      "title": "1Password Connect"
+    },
+    {
+      "all_versions": [
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "security"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "6-dot-authentiqio.appspot.com",
+      "preferred_version": "6",
+      "provider": "6-dot-authentiqio.appspot.com",
+      "service_id": "apisguru:6-dot-authentiqio.appspot.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/6-dot-authentiqio.appspot.com/6/openapi.json",
+      "title": "Authentiq API"
+    },
+    {
+      "all_versions": [
+        "1.1.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "ably.io:platform",
+      "preferred_version": "1.1.0",
+      "provider": "ably.io",
+      "service_id": "apisguru:ably.io:platform",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.1",
+      "spec_url": "https://api.apis.guru/v2/specs/ably.io/platform/1.1.0/openapi.json",
+      "title": "Platform API"
+    },
+    {
+      "all_versions": [
+        "1.0.14"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "ably.net:control",
+      "preferred_version": "1.0.14",
+      "provider": "ably.net",
+      "service_id": "apisguru:ably.net:control",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.1",
+      "spec_url": "https://api.apis.guru/v2/specs/ably.net/control/1.0.14/openapi.json",
+      "title": "Control API v1"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "location"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "abstractapi.com:geolocation",
+      "preferred_version": "1.0.0",
+      "provider": "abstractapi.com",
+      "service_id": "apisguru:abstractapi.com:geolocation",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.1",
+      "spec_url": "https://api.apis.guru/v2/specs/abstractapi.com/geolocation/1.0.0/openapi.json",
+      "title": "IP geolocation API"
+    },
+    {
+      "all_versions": [
+        "2.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "iot"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adafruit.com",
+      "preferred_version": "2.0.0",
+      "provider": "adafruit.com",
+      "service_id": "apisguru:adafruit.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adafruit.com/2.0.0/swagger.json",
+      "title": "Adafruit IO REST API"
+    },
+    {
+      "all_versions": [
+        "3.7.1-pre.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "marketing"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adobe.com:aem",
+      "preferred_version": "3.7.1-pre.0",
+      "provider": "adobe.com",
+      "service_id": "apisguru:adobe.com:aem",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adobe.com/aem/3.7.1-pre.0/openapi.json",
+      "title": "Adobe Experience Manager (AEM) API"
+    },
+    {
+      "all_versions": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 3,
+      "evidence_level": 2,
+      "name": "adyen.com:AccountService",
+      "preferred_version": "6",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:AccountService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/AccountService/6/openapi.json",
+      "title": "Account API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:BalanceControlService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalanceControlService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalanceControlService/1/openapi.json",
+      "title": "Adyen Balance Control API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:BalancePlatformConfigurationNotification-v1",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalancePlatformConfigurationNotification-v1",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformConfigurationNotification-v1/1/openapi.json",
+      "title": "Configuration webhooks"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:BalancePlatformPaymentNotification-v1",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalancePlatformPaymentNotification-v1",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformPaymentNotification-v1/1/openapi.json",
+      "title": "Payment webhooks (deprecated)"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:BalancePlatformReportNotification-v1",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalancePlatformReportNotification-v1",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformReportNotification-v1/1/openapi.json",
+      "title": "Report webhooks"
+    },
+    {
+      "all_versions": [
+        "1",
+        "2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 1,
+      "evidence_level": 2,
+      "name": "adyen.com:BalancePlatformService",
+      "preferred_version": "2",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalancePlatformService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformService/2/openapi.json",
+      "title": "Configuration API"
+    },
+    {
+      "all_versions": [
+        "3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:BalancePlatformTransferNotification-v3",
+      "preferred_version": "3",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BalancePlatformTransferNotification-v3",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BalancePlatformTransferNotification-v3/3/openapi.json",
+      "title": "Transfer webhooks"
+    },
+    {
+      "all_versions": [
+        "40",
+        "50",
+        "52",
+        "53",
+        "54"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 4,
+      "evidence_level": 2,
+      "name": "adyen.com:BinLookupService",
+      "preferred_version": "54",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:BinLookupService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/BinLookupService/54/openapi.json",
+      "title": "Adyen BinLookup API"
+    },
+    {
+      "all_versions": [
+        "37",
+        "40",
+        "41",
+        "46",
+        "49",
+        "50",
+        "51",
+        "52",
+        "53",
+        "64",
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 15,
+      "evidence_level": 2,
+      "name": "adyen.com:CheckoutService",
+      "preferred_version": "70",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:CheckoutService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/CheckoutService/70/openapi.json",
+      "title": "Adyen Checkout API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:CheckoutUtilityService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:CheckoutUtilityService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/CheckoutUtilityService/1/openapi.json",
+      "title": "Adyen Checkout Utility Service"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:DataProtectionService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:DataProtectionService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/DataProtectionService/1/openapi.json",
+      "title": "Adyen Data Protection API"
+    },
+    {
+      "all_versions": [
+        "3",
+        "5",
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 2,
+      "evidence_level": 2,
+      "name": "adyen.com:FundService",
+      "preferred_version": "6",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:FundService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/FundService/6/openapi.json",
+      "title": "Fund API"
+    },
+    {
+      "all_versions": [
+        "1",
+        "5",
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 2,
+      "evidence_level": 2,
+      "name": "adyen.com:HopService",
+      "preferred_version": "6",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:HopService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/HopService/6/openapi.json",
+      "title": "Hosted onboarding API"
+    },
+    {
+      "all_versions": [
+        "1",
+        "2",
+        "3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 2,
+      "evidence_level": 2,
+      "name": "adyen.com:LegalEntityService",
+      "preferred_version": "3",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:LegalEntityService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/LegalEntityService/3/openapi.json",
+      "title": "Legal Entity Management API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:ManagementNotificationService-v1",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:ManagementNotificationService-v1",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/ManagementNotificationService-v1/1/openapi.json",
+      "title": "Management Webhooks"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:ManagementService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:ManagementService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/ManagementService/1/openapi.json",
+      "title": "Management API"
+    },
+    {
+      "all_versions": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 3,
+      "evidence_level": 2,
+      "name": "adyen.com:MarketPayNotificationService",
+      "preferred_version": "6",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:MarketPayNotificationService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/MarketPayNotificationService/6/openapi.json",
+      "title": "Classic Platforms - Notifications"
+    },
+    {
+      "all_versions": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 5,
+      "evidence_level": 2,
+      "name": "adyen.com:NotificationConfigurationService",
+      "preferred_version": "6",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:NotificationConfigurationService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/NotificationConfigurationService/6/openapi.json",
+      "title": "Notification Configuration API"
+    },
+    {
+      "all_versions": [
+        "25",
+        "30",
+        "40",
+        "46",
+        "49",
+        "50",
+        "51",
+        "52",
+        "64",
+        "67",
+        "68"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 10,
+      "evidence_level": 2,
+      "name": "adyen.com:PaymentService",
+      "preferred_version": "68",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:PaymentService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/PaymentService/68/openapi.json",
+      "title": "Adyen Payment API"
+    },
+    {
+      "all_versions": [
+        "30",
+        "40",
+        "46",
+        "49",
+        "50",
+        "51",
+        "52",
+        "64",
+        "67",
+        "68"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 9,
+      "evidence_level": 2,
+      "name": "adyen.com:PayoutService",
+      "preferred_version": "68",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:PayoutService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/PayoutService/68/openapi.json",
+      "title": "Adyen Payout API"
+    },
+    {
+      "all_versions": [
+        "18",
+        "25",
+        "30",
+        "40",
+        "49",
+        "67",
+        "68"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 6,
+      "evidence_level": 2,
+      "name": "adyen.com:RecurringService",
+      "preferred_version": "68",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:RecurringService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/RecurringService/68/openapi.json",
+      "title": "Adyen Recurring API"
+    },
+    {
+      "all_versions": [
+        "46"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:StoredValueService",
+      "preferred_version": "46",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:StoredValueService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/StoredValueService/46/openapi.json",
+      "title": "Adyen Stored Value API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:TestCardService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:TestCardService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/TestCardService/1/openapi.json",
+      "title": "Adyen Test Cards API"
+    },
+    {
+      "all_versions": [
+        "1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adyen.com:TfmAPIService",
+      "preferred_version": "1",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:TfmAPIService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/TfmAPIService/1/openapi.json",
+      "title": "POS Terminal Management API"
+    },
+    {
+      "all_versions": [
+        "1",
+        "2",
+        "3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "payment"
+      ],
+      "deprecated_versions": 2,
+      "evidence_level": 2,
+      "name": "adyen.com:TransferService",
+      "preferred_version": "3",
+      "provider": "adyen.com",
+      "service_id": "apisguru:adyen.com:TransferService",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.1.0",
+      "spec_url": "https://api.apis.guru/v2/specs/adyen.com/TransferService/3/openapi.json",
+      "title": "Transfers API"
+    },
+    {
+      "all_versions": [
+        "3.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "financial"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "afterbanks.com",
+      "preferred_version": "3.0.0",
+      "provider": "afterbanks.com",
+      "service_id": "apisguru:afterbanks.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/afterbanks.com/3.0.0/swagger.json",
+      "title": "Afterbanks API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "ecommerce"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "agco-ats.com",
+      "preferred_version": "v1",
+      "provider": "agco-ats.com",
+      "service_id": "apisguru:agco-ats.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/agco-ats.com/v1/openapi.json",
+      "title": "AGCO API"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "machine_learning"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "aiception.com",
+      "preferred_version": "1.0.0",
+      "provider": "aiception.com",
+      "service_id": "apisguru:aiception.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/aiception.com/1.0.0/swagger.json",
+      "title": "AIception Interactive"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "developer_tools"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "airbyte.local:config",
+      "preferred_version": "1.0.0",
+      "provider": "airbyte.local",
+      "service_id": "apisguru:airbyte.local:config",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/airbyte.local/config/1.0.0/openapi.json",
+      "title": "Airbyte Configuration API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "transport"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "airport-web.appspot.com",
+      "preferred_version": "v1",
+      "provider": "airport-web.appspot.com",
+      "service_id": "apisguru:airport-web.appspot.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/airport-web.appspot.com/v1/swagger.json",
+      "title": "airportsapi"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "enterprise"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "akeneo.com",
+      "preferred_version": "1.0.0",
+      "provider": "akeneo.com",
+      "service_id": "apisguru:akeneo.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/akeneo.com/1.0.0/swagger.json",
+      "title": "Akeneo PIM REST API"
+    },
+    {
+      "all_versions": [
+        "1.6.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "alertersystem.com",
+      "preferred_version": "1.6.0",
+      "provider": "alertersystem.com",
+      "service_id": "apisguru:alertersystem.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/alertersystem.com/1.6.0/openapi.json",
+      "title": "Alerter System API"
+    },
+    {
+      "all_versions": [
+        "2.2.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "location"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com",
+      "preferred_version": "2.2.0",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/2.2.0/openapi.json",
+      "title": "Flight Offers Search"
+    },
+    {
+      "all_versions": [
+        "1.1.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-airline-code-lookup",
+      "preferred_version": "1.1.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-airline-code-lookup",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-airline-code-lookup/1.1.1/swagger.json",
+      "title": "Airline Code Lookup API"
+    },
+    {
+      "all_versions": [
+        "1.2.3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-airport-&-city-search",
+      "preferred_version": "1.2.3",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-airport-&-city-search",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-airport-&-city-search/1.2.3/swagger.json",
+      "title": "Airport & City Search"
+    },
+    {
+      "all_versions": [
+        "1.1.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-airport-nearest-relevant",
+      "preferred_version": "1.1.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-airport-nearest-relevant",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-airport-nearest-relevant/1.1.2/swagger.json",
+      "title": "Airport Nearest Relevant"
+    },
+    {
+      "all_versions": [
+        "1.0.4"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-airport-on-time-performance",
+      "preferred_version": "1.0.4",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-airport-on-time-performance",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-airport-on-time-performance/1.0.4/swagger.json",
+      "title": "Airport On-Time Performance"
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-branded-fares-upsell",
+      "preferred_version": "1.0.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-branded-fares-upsell",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-branded-fares-upsell/1.0.1/swagger.json",
+      "title": "Branded Fares Upsell"
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-availabilities-search",
+      "preferred_version": "1.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-availabilities-search",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-availabilities-search/1.0.2/swagger.json",
+      "title": "Flight Availibilities Search"
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-busiest-traveling-period",
+      "preferred_version": "1.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-busiest-traveling-period",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-busiest-traveling-period/1.0.2/swagger.json",
+      "title": "Flight Busiest Traveling Period"
+    },
+    {
+      "all_versions": [
+        "1.0.6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-cheapest-date-search",
+      "preferred_version": "1.0.6",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-cheapest-date-search",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-cheapest-date-search/1.0.6/swagger.json",
+      "title": "Flight Cheapest Date Search"
+    },
+    {
+      "all_versions": [
+        "2.1.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-check-in-links",
+      "preferred_version": "2.1.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-check-in-links",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-check-in-links/2.1.2/swagger.json",
+      "title": "Flight Check-in Links"
+    },
+    {
+      "all_versions": [
+        "2.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-choice-prediction",
+      "preferred_version": "2.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-choice-prediction",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-choice-prediction/2.0.2/swagger.json",
+      "title": "Flight Choice Prediction"
+    },
+    {
+      "all_versions": [
+        "1.9.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-create-orders",
+      "preferred_version": "1.9.0",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-create-orders",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-create-orders/1.9.0/swagger.json",
+      "title": "Flight Create Orders"
+    },
+    {
+      "all_versions": [
+        "1.0.6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-delay-prediction",
+      "preferred_version": "1.0.6",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-delay-prediction",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-delay-prediction/1.0.6/swagger.json",
+      "title": "Flight Delay Prediction"
+    },
+    {
+      "all_versions": [
+        "1.0.6"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-inspiration-search",
+      "preferred_version": "1.0.6",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-inspiration-search",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-inspiration-search/1.0.6/swagger.json",
+      "title": "Flight Inspiration Search"
+    },
+    {
+      "all_versions": [
+        "1.1.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-most-booked-destinations",
+      "preferred_version": "1.1.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-most-booked-destinations",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-most-booked-destinations/1.1.1/swagger.json",
+      "title": "Flight Most Booked Destinations"
+    },
+    {
+      "all_versions": [
+        "1.1.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-most-traveled-destinations",
+      "preferred_version": "1.1.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-most-traveled-destinations",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-most-traveled-destinations/1.1.1/swagger.json",
+      "title": "Flight Most Traveled Destinations"
+    },
+    {
+      "all_versions": [
+        "1.2.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-offers-price",
+      "preferred_version": "1.2.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-offers-price",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-offers-price/1.2.2/swagger.json",
+      "title": "Flight Offers Price"
+    },
+    {
+      "all_versions": [
+        "1.9.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-order-management",
+      "preferred_version": "1.9.0",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-order-management",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-order-management/1.9.0/swagger.json",
+      "title": "Flight Order Management"
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-flight-price-analysis",
+      "preferred_version": "1.0.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-flight-price-analysis",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-flight-price-analysis/1.0.1/openapi.json",
+      "title": "Flight Price Analysis API"
+    },
+    {
+      "all_versions": [
+        "1.1.3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-hotel-booking",
+      "preferred_version": "1.1.3",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-hotel-booking",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-hotel-booking/1.1.3/swagger.json",
+      "title": "Hotel Booking"
+    },
+    {
+      "all_versions": [
+        "1.0.3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-hotel-name-autocomplete",
+      "preferred_version": "1.0.3",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-hotel-name-autocomplete",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-hotel-name-autocomplete/1.0.3/swagger.json",
+      "title": "Hotel Name Autocomplete"
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-hotel-ratings",
+      "preferred_version": "1.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-hotel-ratings",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-hotel-ratings/1.0.2/swagger.json",
+      "title": "Hotel Ratings"
+    },
+    {
+      "all_versions": [
+        "3.0.8"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-hotel-search",
+      "preferred_version": "3.0.8",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-hotel-search",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-hotel-search/3.0.8/swagger.json",
+      "title": "Hotel Search API"
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-location-score",
+      "preferred_version": "1.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-location-score",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-location-score/1.0.2/openapi.json",
+      "title": "Location Score"
+    },
+    {
+      "all_versions": [
+        "2.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-on-demand-flight-status",
+      "preferred_version": "2.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-on-demand-flight-status",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-on-demand-flight-status/2.0.2/swagger.json",
+      "title": "On-Demand Flight Status"
+    },
+    {
+      "all_versions": [
+        "1.1.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-points-of-interest",
+      "preferred_version": "1.1.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-points-of-interest",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-points-of-interest/1.1.1/swagger.json",
+      "title": "Points of Interest"
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-safe-place-",
+      "preferred_version": "1.0.0",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-safe-place-",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-safe-place-/1.0.0/swagger.json",
+      "title": "Safe Place"
+    },
+    {
+      "all_versions": [
+        "1.9.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-seatmap-display",
+      "preferred_version": "1.9.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-seatmap-display",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-seatmap-display/1.9.2/swagger.json",
+      "title": "Seatmap Display"
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-tours-and-activities",
+      "preferred_version": "1.0.2",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-tours-and-activities",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-tours-and-activities/1.0.2/swagger.json",
+      "title": "Tours and Activities"
+    },
+    {
+      "all_versions": [
+        "1.0.3"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-travel-recommendations",
+      "preferred_version": "1.0.3",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-travel-recommendations",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-travel-recommendations/1.0.3/openapi.json",
+      "title": "Travel Recommendations API"
+    },
+    {
+      "all_versions": [
+        "3.0.1"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-trip-parser",
+      "preferred_version": "3.0.1",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-trip-parser",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-trip-parser/3.0.1/openapi.json",
+      "title": "Trip Parser"
+    },
+    {
+      "all_versions": [
+        "1.1.4"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amadeus.com:amadeus-trip-purpose-prediction",
+      "preferred_version": "1.1.4",
+      "provider": "amadeus.com",
+      "service_id": "apisguru:amadeus.com:amadeus-trip-purpose-prediction",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "2.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amadeus.com/amadeus-trip-purpose-prediction/1.1.4/swagger.json",
+      "title": "Trip Purpose Prediction"
+    },
+    {
+      "all_versions": [
+        "2017-05-31"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:AWSMigrationHub",
+      "preferred_version": "2017-05-31",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:AWSMigrationHub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/AWSMigrationHub/2017-05-31/openapi.json",
+      "title": "AWS Migration Hub"
+    },
+    {
+      "all_versions": [
+        "2019-11-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:accessanalyzer",
+      "preferred_version": "2019-11-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:accessanalyzer",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/accessanalyzer/2019-11-01/openapi.json",
+      "title": "Access Analyzer"
+    },
+    {
+      "all_versions": [
+        "2015-12-08"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:acm",
+      "preferred_version": "2015-12-08",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:acm",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/acm/2015-12-08/openapi.json",
+      "title": "AWS Certificate Manager"
+    },
+    {
+      "all_versions": [
+        "2017-08-22"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:acm-pca",
+      "preferred_version": "2017-08-22",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:acm-pca",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/acm-pca/2017-08-22/openapi.json",
+      "title": "AWS Certificate Manager Private Certificate Authority"
+    },
+    {
+      "all_versions": [
+        "2017-11-09"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:alexaforbusiness",
+      "preferred_version": "2017-11-09",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:alexaforbusiness",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/alexaforbusiness/2017-11-09/openapi.json",
+      "title": "Alexa For Business"
+    },
+    {
+      "all_versions": [
+        "2020-08-01"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:amp",
+      "preferred_version": "2020-08-01",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:amp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/amp/2020-08-01/openapi.json",
+      "title": "Amazon Prometheus Service"
+    },
+    {
+      "all_versions": [
+        "2017-07-25"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:amplify",
+      "preferred_version": "2017-07-25",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:amplify",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/amplify/2017-07-25/openapi.json",
+      "title": "AWS Amplify"
+    },
+    {
+      "all_versions": [
+        "2020-08-11"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:amplifybackend",
+      "preferred_version": "2020-08-11",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:amplifybackend",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/amplifybackend/2020-08-11/openapi.json",
+      "title": "AmplifyBackend"
+    },
+    {
+      "all_versions": [
+        "2015-07-09"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:apigateway",
+      "preferred_version": "2015-07-09",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:apigateway",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/apigateway/2015-07-09/openapi.json",
+      "title": "Amazon API Gateway"
+    },
+    {
+      "all_versions": [
+        "2018-11-29"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:apigatewaymanagementapi",
+      "preferred_version": "2018-11-29",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:apigatewaymanagementapi",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/apigatewaymanagementapi/2018-11-29/openapi.json",
+      "title": "AmazonApiGatewayManagementApi"
+    },
+    {
+      "all_versions": [
+        "2018-11-29"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:apigatewayv2",
+      "preferred_version": "2018-11-29",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:apigatewayv2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/apigatewayv2/2018-11-29/openapi.json",
+      "title": "AmazonApiGatewayV2"
+    },
+    {
+      "all_versions": [
+        "2019-10-09"
+      ],
+      "catalog_sha256": "dfac835d2d1f13dfdb82723d72be1acf567df53c1b710bf6d68e28b795696e66",
+      "categories": [
+        "cloud"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "amazonaws.com:appconfig",
+      "preferred_version": "2019-10-09",
+      "provider": "amazonaws.com",
+      "service_id": "apisguru:amazonaws.com:appconfig",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "3.0.0",
+      "spec_url": "https://api.apis.guru/v2/specs/amazonaws.com/appconfig/2019-10-09/openapi.json",
+      "title": "Amazon AppConfig"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "abusiveexperiencereport",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:abusiveexperiencereport",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://abusiveexperiencereport.googleapis.com/$discovery/rest?version=v1",
+      "title": "Abusive Experience Report API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "acceleratedmobilepageurl",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:acceleratedmobilepageurl",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://acceleratedmobilepageurl.googleapis.com/$discovery/rest?version=v1",
+      "title": "Accelerated Mobile Pages (AMP) URL API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "accessapproval",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:accessapproval",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://accessapproval.googleapis.com/$discovery/rest?version=v1",
+      "title": "Access Approval API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "accesscontextmanager",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:accesscontextmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://accesscontextmanager.googleapis.com/$discovery/rest?version=v1",
+      "title": "Access Context Manager API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "addressvalidation",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:addressvalidation",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://addressvalidation.googleapis.com/$discovery/rest?version=v1",
+      "title": "Address Validation API"
+    },
+    {
+      "all_versions": [
+        "v2beta1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adexchangebuyer2",
+      "preferred_version": "v2beta1",
+      "provider": "google",
+      "service_id": "google:adexchangebuyer2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://adexchangebuyer.googleapis.com/$discovery/rest?version=v2beta1",
+      "title": "Ad Exchange Buyer API II"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adexperiencereport",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:adexperiencereport",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://adexperiencereport.googleapis.com/$discovery/rest?version=v1",
+      "title": "Ad Experience Report API"
+    },
+    {
+      "all_versions": [
+        "reports_v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "admin",
+      "preferred_version": "reports_v1",
+      "provider": "google",
+      "service_id": "google:admin",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://admin.googleapis.com/$discovery/rest?version=reports_v1",
+      "title": "Admin SDK API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "admob",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:admob",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://admob.googleapis.com/$discovery/rest?version=v1",
+      "title": "AdMob API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adsense",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:adsense",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://adsense.googleapis.com/$discovery/rest?version=v2",
+      "title": "AdSense Management API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "adsenseplatform",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:adsenseplatform",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://adsenseplatform.googleapis.com/$discovery/rest?version=v1",
+      "title": "AdSense Platform API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "advisorynotifications",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:advisorynotifications",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://advisorynotifications.googleapis.com/$discovery/rest?version=v1",
+      "title": "Advisory Notifications API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "agenciesandbrands",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:agenciesandbrands",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://agenciesandbrands.googleapis.com/$discovery/rest?version=v1",
+      "title": "Agencies and Brands API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "agentidentity",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:agentidentity",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://agentidentity.googleapis.com/$discovery/rest?version=v1",
+      "title": "Agent Identity API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "agentidentitycredentials",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:agentidentitycredentials",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://agentidentitycredentials.googleapis.com/$discovery/rest?version=v1",
+      "title": "Agent Identity Credentials API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "agentregistry",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:agentregistry",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://agentregistry.googleapis.com/$discovery/rest?version=v1",
+      "title": "Agent Registry API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "aiplatform",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:aiplatform",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://aiplatform.googleapis.com/$discovery/rest?version=v1",
+      "title": "Agent Platform API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "airquality",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:airquality",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://airquality.googleapis.com/$discovery/rest?version=v1",
+      "title": "Air Quality API"
+    },
+    {
+      "all_versions": [
+        "v1beta1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "alertcenter",
+      "preferred_version": "v1beta1",
+      "provider": "google",
+      "service_id": "google:alertcenter",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://alertcenter.googleapis.com/$discovery/rest?version=v1beta1",
+      "title": "Google Workspace Alert Center API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "alloydb",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:alloydb",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://alloydb.googleapis.com/$discovery/rest?version=v1",
+      "title": "AlloyDB API"
+    },
+    {
+      "all_versions": [
+        "v1beta"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "analyticsadmin",
+      "preferred_version": "v1beta",
+      "provider": "google",
+      "service_id": "google:analyticsadmin",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://analyticsadmin.googleapis.com/$discovery/rest?version=v1beta",
+      "title": "Google Analytics Admin API"
+    },
+    {
+      "all_versions": [
+        "v1beta"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "analyticsdata",
+      "preferred_version": "v1beta",
+      "provider": "google",
+      "service_id": "google:analyticsdata",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://analyticsdata.googleapis.com/$discovery/rest?version=v1beta",
+      "title": "Google Analytics Data API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "analyticshub",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:analyticshub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://analyticshub.googleapis.com/$discovery/rest?version=v1",
+      "title": "Analytics Hub API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "androiddeveloperidstatus",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:androiddeveloperidstatus",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://androiddeveloperidstatus.googleapis.com/$discovery/rest?version=v1",
+      "title": "Android Developer ID Status API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "androiddeviceprovisioning",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:androiddeviceprovisioning",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://androiddeviceprovisioning.googleapis.com/$discovery/rest?version=v1",
+      "title": "Android Device Provisioning Partner API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "androidenterprise",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:androidenterprise",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://androidenterprise.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Play EMM API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "androidmanagement",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:androidmanagement",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://androidmanagement.googleapis.com/$discovery/rest?version=v1",
+      "title": "Android Management API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "androidpublisher",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:androidpublisher",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://androidpublisher.googleapis.com/$discovery/rest?version=v3",
+      "title": "Google Play Android Developer API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apigateway",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:apigateway",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apigateway.googleapis.com/$discovery/rest?version=v1",
+      "title": "API Gateway API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apigee",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:apigee",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apigee.googleapis.com/$discovery/rest?version=v1",
+      "title": "Apigee API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apihub",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:apihub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apihub.googleapis.com/$discovery/rest?version=v1",
+      "title": "API hub API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apikeys",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:apikeys",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apikeys.googleapis.com/$discovery/rest?version=v2",
+      "title": "API Keys API"
+    },
+    {
+      "all_versions": [
+        "v1alpha"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apim",
+      "preferred_version": "v1alpha",
+      "provider": "google",
+      "service_id": "google:apim",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apim.googleapis.com/$discovery/rest?version=v1alpha",
+      "title": "API Management API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "appengine",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:appengine",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://appengine.googleapis.com/$discovery/rest?version=v1",
+      "title": "App Engine Admin API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "apphub",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:apphub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://apphub.googleapis.com/$discovery/rest?version=v1",
+      "title": "App Hub API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "appsmarket",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:appsmarket",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://appsmarket.googleapis.com/$discovery/rest?version=v2",
+      "title": "Google Workspace Marketplace API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "areainsights",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:areainsights",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://areainsights.googleapis.com/$discovery/rest?version=v1",
+      "title": "Places Aggregate API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "artifactregistry",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:artifactregistry",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://artifactregistry.googleapis.com/$discovery/rest?version=v1",
+      "title": "Artifact Registry API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "assuredworkloads",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:assuredworkloads",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://assuredworkloads.googleapis.com/$discovery/rest?version=v1",
+      "title": "Assured Workloads API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "auditmanager",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:auditmanager",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://auditmanager.googleapis.com/$discovery/rest?version=v1",
+      "title": "Audit Manager API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bigquery",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:bigquery",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://bigquery.googleapis.com/$discovery/rest?version=v2",
+      "title": "BigQuery API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "blogger",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:blogger",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://blogger.googleapis.com/$discovery/rest?version=v3",
+      "title": "Blogger API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "books",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:books",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://books.googleapis.com/$discovery/rest?version=v1",
+      "title": "Books API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "calendar",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:calendar",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://calendar-json.googleapis.com/$discovery/rest?version=v3",
+      "title": "Google Calendar API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "discovery",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:discovery",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://discovery.googleapis.com/$discovery/rest?version=v1",
+      "title": "API Discovery Service"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "dns",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:dns",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://dns.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud DNS API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "docs",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:docs",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://docs.googleapis.com/$discovery/rest?version=v1",
+      "title": "Google Docs API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "drive",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:drive",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://www.googleapis.com/discovery/v1/apis/drive/v3/rest",
+      "title": "Drive API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "gmail",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:gmail",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://gmail.googleapis.com/$discovery/rest?version=v1",
+      "title": "Gmail API"
+    },
+    {
+      "all_versions": [
+        "v2"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "oauth2",
+      "preferred_version": "v2",
+      "provider": "google",
+      "service_id": "google:oauth2",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://www.googleapis.com/discovery/v1/apis/oauth2/v2/rest",
+      "title": "Google OAuth2 API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "pubsub",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:pubsub",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://pubsub.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Pub/Sub API"
+    },
+    {
+      "all_versions": [
+        "v4"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "sheets",
+      "preferred_version": "v4",
+      "provider": "google",
+      "service_id": "google:sheets",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://sheets.googleapis.com/$discovery/rest?version=v4",
+      "title": "Google Sheets API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "storage",
+      "preferred_version": "v1",
+      "provider": "google",
+      "service_id": "google:storage",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://storage.googleapis.com/$discovery/rest?version=v1",
+      "title": "Cloud Storage API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "translate",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:translate",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://translation.googleapis.com/$discovery/rest?version=v3",
+      "title": "Cloud Translation API"
+    },
+    {
+      "all_versions": [
+        "v3"
+      ],
+      "catalog_sha256": "bbd5d4bf6ea1e2ca251319417076ba5077ba096aa022522e0c12e235a95bb966",
+      "categories": [
+        "google_discovery"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "youtube",
+      "preferred_version": "v3",
+      "provider": "google",
+      "service_id": "google:youtube",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "google-discovery-v1",
+      "spec_url": "https://youtube.googleapis.com/$discovery/rest?version=v3",
+      "title": "YouTube Data API v3"
+    },
+    {
+      "all_versions": [
+        "1.1.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ac.compare/air-conditioners",
+      "preferred_version": "1.1.0",
+      "provider": "ac.compare",
+      "service_id": "mcp:ac.compare/air-conditioners",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "US space heaters, air purifiers, humidifiers, dehumidifiers and ACs in stock, with dated prices."
+    },
+    {
+      "all_versions": [
+        "2.0.1"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ac.inference.sh/mcp",
+      "preferred_version": "2.0.1",
+      "provider": "ac.inference.sh",
+      "service_id": "mcp:ac.inference.sh/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "run any ai model. compose agents, stack knowledge, connect tools. one api, pay per run."
+    },
+    {
+      "all_versions": [
+        "1.2.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ac.mizan/registry",
+      "preferred_version": "1.2.0",
+      "provider": "ac.mizan",
+      "service_id": "mcp:ac.mizan/registry",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Player ban records from 560+ game community ban lists, with Steam's own bans. Reads need no key."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ac.snag/snag",
+      "preferred_version": "1.0.0",
+      "provider": "ac.snag",
+      "service_id": "mcp:ac.snag/snag",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Gives your coding agent the captured console, network, replay and screenshot evidence for a bug."
+    },
+    {
+      "all_versions": [
+        "0.3.2"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ac.tandem/docs-mcp",
+      "preferred_version": "0.3.2",
+      "provider": "ac.tandem",
+      "service_id": "mcp:ac.tandem/docs-mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Remote MCP server for Tandem docs, install guides, SDKs, workflows, and agent setup help."
+    },
+    {
+      "all_versions": [
+        "1.0.2"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "academy.apexai/apex-ai-academy",
+      "preferred_version": "1.0.2",
+      "provider": "academy.apexai",
+      "service_id": "mcp:academy.apexai/apex-ai-academy",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Co-Learn with your Agent: fact-checked AI lessons with Human and Agent views."
+    },
+    {
+      "all_versions": [
+        "2026.4.1"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "academy.ase/periodic-system",
+      "preferred_version": "2026.4.1",
+      "provider": "academy.ase",
+      "service_id": "mcp:academy.ase/periodic-system",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Practices for building software with coding agents, each with a test you check on your repo."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "academy.jasonlau/classes",
+      "preferred_version": "1.0.0",
+      "provider": "academy.jasonlau",
+      "service_id": "mcp:academy.jasonlau/classes",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Vibe coding classes for teens in Hong Kong: class info, AI tool age limits, guides, enquiries."
+    },
+    {
+      "all_versions": [
+        "0.1.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "academy.mycontent/google-ads",
+      "preferred_version": "0.1.0",
+      "provider": "academy.mycontent",
+      "service_id": "mcp:academy.mycontent/google-ads",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Google Ads reporting and reviewable change plans using your own Google authorization."
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "academy.serviceengineer/se-ai",
+      "preferred_version": "1.0.1",
+      "provider": "academy.serviceengineer",
+      "service_id": "mcp:academy.serviceengineer/se-ai",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Medical equipment troubleshooting and spare parts lookup for biomedical and service engineers."
+    },
+    {
+      "all_versions": [
+        "1.1.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.apogee/apogee",
+      "preferred_version": "1.1.0",
+      "provider": "ad.apogee",
+      "service_id": "mcp:ad.apogee/apogee",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Bulk-launch and manage ads across many Meta, TikTok and Snapchat ad accounts for agencies."
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.getle/leads",
+      "preferred_version": "1.0.1",
+      "provider": "ad.getle",
+      "service_id": "mcp:ad.getle/leads",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Find B2B leads with verified work emails, find and verify emails, and run cold email outreach."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.inside/inside-ads",
+      "preferred_version": "1.0.0",
+      "provider": "ad.inside",
+      "service_id": "mcp:ad.inside/inside-ads",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Telegram ad exchange: estimate reach and cost with no account, then create and run campaigns."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.pantheon/mcp",
+      "preferred_version": "1.0.0",
+      "provider": "ad.pantheon",
+      "service_id": "mcp:ad.pantheon/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Meta ads library, competitor ads, brand voice, avatars and offer briefs from your Pantheon account."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.spiral/spiral",
+      "preferred_version": "1.0.0",
+      "provider": "ad.spiral",
+      "service_id": "mcp:ad.spiral/spiral",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Research competitor ads, spot creative trends, and generate ads for your app."
+    },
+    {
+      "all_versions": [
+        "2.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.tide/mcp",
+      "preferred_version": "2.0.0",
+      "provider": "ad.tide",
+      "service_id": "mcp:ad.tide/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Sui blockchain data in plain English: transactions, wallets, coins, balances, fund flows and SQL."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ad.tributs/mcp",
+      "preferred_version": "1.0.0",
+      "provider": "ad.tributs",
+      "service_id": "mcp:ad.tributs/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Read-only access to Andorran accounting and tax data in Tributs: invoices, bank, IGI filings."
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "d3fc1937f2e3ed0b88f569f1c63906a0aafce67f49fcc85bccc14b91088e3f17",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.alexeysound/alexey-sound",
+      "preferred_version": "1.0.1",
+      "provider": "ae.alexeysound",
+      "service_id": "mcp:ae.alexeysound/alexey-sound",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers",
+      "title": "Find and book a location sound recordist / production sound mixer in Dubai and the UAE."
+    },
+    {
+      "all_versions": [
+        "0.3.3"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.beachclubs/mcp",
+      "preferred_version": "0.3.3",
+      "provider": "ae.beachclubs",
+      "service_id": "mcp:ae.beachclubs/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Search UAE beach clubs, day pass prices, amenities, opening hours and events across all 7 emirates."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.begad/account",
+      "preferred_version": "1.0.0",
+      "provider": "ae.begad",
+      "service_id": "mcp:ae.begad/account",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Your Begad orders with live tracking, cart and wishlist, after you approve access (OAuth)."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.begad/shop",
+      "preferred_version": "1.0.0",
+      "provider": "ae.begad",
+      "service_id": "mcp:ae.begad/shop",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Search and compare products on Begad, a UAE marketplace: deals, delivery fees, tracking, cart links."
+    },
+    {
+      "all_versions": [
+        "0.1.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.brainy.tax/uae-tax-rules",
+      "preferred_version": "0.1.0",
+      "provider": "ae.brainy.tax",
+      "service_id": "mcp:ae.brainy.tax/uae-tax-rules",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Read-only UAE Corporate Tax, VAT and e-invoicing calculators with official legal citations."
+    },
+    {
+      "all_versions": [
+        "1.0.1"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.brainy.tipline/gta6",
+      "preferred_version": "1.0.1",
+      "provider": "ae.brainy.tipline",
+      "service_id": "mcp:ae.brainy.tipline/gta6",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Unofficial GTA 6 guide: sourced facts on characters, places, vehicles and release times."
+    },
+    {
+      "all_versions": [
+        "0.3.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.brainy/brainy-48",
+      "preferred_version": "0.3.0",
+      "provider": "ae.brainy",
+      "service_id": "mcp:ae.brainy/brainy-48",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Custom, model-agnostic AI automation. Free 48h diagnosis, receipts-to-Excel."
+    },
+    {
+      "all_versions": [
+        "2.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.brainy/grocery-prices",
+      "preferred_version": "2.0.0",
+      "provider": "ae.brainy",
+      "service_id": "mcp:ae.brainy/grocery-prices",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Source-backed UAE costs: groceries, schools, housing, transport, utilities, telecom and relocation"
+    },
+    {
+      "all_versions": [
+        "1.1.1"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.datadubai/dubai-real-estate",
+      "preferred_version": "1.1.1",
+      "provider": "ae.datadubai",
+      "service_id": "mcp:ae.datadubai/dubai-real-estate",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Dubai property prices, AED/sqft, sales, rents, yields and projects from DLD registered transactions."
+    },
+    {
+      "all_versions": [
+        "1.1.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.discond/discond",
+      "preferred_version": "1.1.0",
+      "provider": "ae.discond",
+      "service_id": "mcp:ae.discond/discond",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "UAE restaurant picks and live discounts across Fazaa, The Entertainer, Talabat and more."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.easyvoice/tts",
+      "preferred_version": "1.0.0",
+      "provider": "ae.easyvoice",
+      "service_id": "mcp:ae.easyvoice/tts",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Hosted text-to-speech MCP server: 66 voices in 9 languages, long-form narration, podcasts."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.employerofrecord/moha",
+      "preferred_version": "1.0.0",
+      "provider": "ae.employerofrecord",
+      "service_id": "mcp:ae.employerofrecord/moha",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Hire in the UAE without a local company: guide, quotes and accounts via an Employer of Record."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.employerofrecord/moha-account",
+      "preferred_version": "1.0.0",
+      "provider": "ae.employerofrecord",
+      "service_id": "mcp:ae.employerofrecord/moha-account",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Act in your Moha workspace (OAuth): team, hires, approvals, time off, expenses, payroll."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.framerfy/store-builder",
+      "preferred_version": "1.0.0",
+      "provider": "ae.framerfy",
+      "service_id": "mcp:ae.framerfy/store-builder",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Build a Shopify-backed Framer store: sync products, theme, cart, checkout, publish and verify."
+    },
+    {
+      "all_versions": [
+        "1.2.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.genosys/genosys",
+      "preferred_version": "1.2.0",
+      "provider": "ae.genosys",
+      "service_id": "mcp:ae.genosys/genosys",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Shop GENOSYS Korean skincare in the UAE from chat: find products, AED prices, order and pay."
+    },
+    {
+      "all_versions": [
+        "1.3.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.grovisor/grotax",
+      "preferred_version": "1.3.0",
+      "provider": "ae.grovisor",
+      "service_id": "mcp:ae.grovisor/grotax",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "UAE Corporate Tax: CT computation, SBR, penalties, free zone test, TP and health-check."
+    },
+    {
+      "all_versions": [
+        "1.0.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.mrk/dubai-property",
+      "preferred_version": "1.0.0",
+      "provider": "ae.mrk",
+      "service_id": "mcp:ae.mrk/dubai-property",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Dubai real estate data: 2,400+ projects, developers, communities, purchase costs and Golden Visa."
+    },
+    {
+      "all_versions": [
+        "1.1.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.plantguide/dubai-gardening",
+      "preferred_version": "1.1.0",
+      "provider": "ae.plantguide",
+      "service_id": "mcp:ae.plantguide/dubai-gardening",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "What to plant in Dubai, indoor plants, plant care in the heat, garden styles and Garden Care prices."
+    },
+    {
+      "all_versions": [
+        "0.7.0"
+      ],
+      "catalog_sha256": "77e20a79380d1cc561a90b9d9a484cb1ea54865070bf019bd542b853220ac1d8",
+      "categories": [
+        "mcp"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 1,
+      "name": "ae.projectory/mcp",
+      "preferred_version": "0.7.0",
+      "provider": "ae.projectory",
+      "service_id": "mcp:ae.projectory/mcp",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "mcp-registry-v0.1",
+      "spec_url": "https://registry.modelcontextprotocol.io/v0.1/servers?cursor=ae.beachclubs/mcp%3A0.2.0",
+      "title": "Find UAE off-plan developments, registered residential sales and research reports."
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "0ef5fab453da8612ace2445ad24c63db16d6c5554cc704534ff0e2de4ffa2c3c",
+      "categories": [
+        "bitcoin"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 3,
+      "name": "mempool:space_fees",
+      "preferred_version": "v1",
+      "provider": "mempool",
+      "service_id": "mempool:space_fees",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "json-rest",
+      "spec_url": "https://mempool.space/api/v1/fees/recommended",
+      "title": "MEMPOOL Live Read-Only Endpoint"
+    },
+    {
+      "all_versions": [
+        "3.12.2"
+      ],
+      "catalog_sha256": "ae478b69cdac6449e3b834dca636300f830dde552ac6abc180b1d5e82e2f1d35",
+      "categories": [
+        "scientific",
+        "weather"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "api.weather.gov",
+      "preferred_version": "3.12.2",
+      "provider": "noaa",
+      "service_id": "noaa:weather_gov",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "openapi-3.0",
+      "spec_url": "https://api.weather.gov/openapi.json",
+      "title": "National Weather Service API"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "7a438ad9cab8254436870c86a24b5a2921463e7fe351604a46b272384fd1b053",
+      "categories": [
+        "ai_inference",
+        "pricing"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "openrouter/models",
+      "preferred_version": "v1",
+      "provider": "openrouter",
+      "service_id": "openrouter:models_catalog",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "json-catalog",
+      "spec_url": "https://openrouter.ai/api/v1/models",
+      "title": "OpenRouter Unified Model & Pricing Catalog"
+    },
+    {
+      "all_versions": [
+        "v1"
+      ],
+      "catalog_sha256": "8c0cb12e4fad2e39f79eb5b04d545cab11fffa8f7c7fae1f7bc44ff517154b8d",
+      "categories": [
+        "scientific"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 3,
+      "name": "usgs:earthquakes",
+      "preferred_version": "v1",
+      "provider": "usgs",
+      "service_id": "usgs:earthquakes",
+      "source_provenance": "LIVE_PUBLIC_CATALOG",
+      "spec_format": "json-rest",
+      "spec_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&limit=5",
+      "title": "USGS Live Read-Only Endpoint"
+    },
+    {
+      "all_versions": [
+        "1.0-nov-2026"
+      ],
+      "catalog_sha256": "3689a31929ccc1bad5ba878b9a1e1275294b57d85255fb73ae4f798a1df67598",
+      "categories": [
+        "sovereign_local"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "bitcoin_cartographer_v2",
+      "preferred_version": "1.0-nov-2026",
+      "provider": "zkaedi_btc",
+      "service_id": "zkaedi_btc:bitcoin_cartographer_v2",
+      "source_provenance": "LOCAL_SOVEREIGN_SPEC",
+      "spec_format": "openapi-3.1.0",
+      "spec_url": "C:\\Users\\zkaed\\.gemini\\antigravity\\scratch\\bitcoin-api-cartographer\\out\\bitcoin_api_openapi_3_1.json",
+      "title": "ZKAEDI Bitcoin & Ordinals Cartographed API Atlas"
+    },
+    {
+      "all_versions": [
+        "2.5.0"
+      ],
+      "catalog_sha256": "4ec750d2f8cfaa71ae12f4ca2da8388dcc4a9a8ef77799562cb0c30696dede0f",
+      "categories": [
+        "sovereign_local"
+      ],
+      "deprecated_versions": 0,
+      "evidence_level": 2,
+      "name": "sovereign_blackwell_studio",
+      "preferred_version": "2.5.0",
+      "provider": "zkaedi_zcc",
+      "service_id": "zkaedi_zcc:sovereign_blackwell_studio",
+      "source_provenance": "LOCAL_SOVEREIGN_SPEC",
+      "spec_format": "openapi-3.1.0",
+      "spec_url": "H:\\__DOWNLOADS\\zcc_github_upload\\docs\\openapi.json",
+      "title": "ZKAEDI ZCC Sovereign Blackwell AI API"
+    }
+  ],
+  "total_services": 182
+}

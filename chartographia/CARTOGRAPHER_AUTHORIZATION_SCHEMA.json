@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CARTOGRAPHER ATLANTIS Authorization Policy Schema v3.0",
+  "type": "object",
+  "required": [
+    "scope_id",
+    "allowed_origins",
+    "allowed_path_globs",
+    "allowed_methods",
+    "allow_state_mutation",
+    "allow_paid_calls",
+    "forbidden_path_prefixes",
+    "prompt_injection_policy"
+  ],
+  "properties": {
+    "scope_id": {
+      "type": "string"
+    },
+    "allowed_origins": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowed_path_globs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allowed_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "allow_state_mutation": {
+      "type": "boolean"
+    },
+    "allow_paid_calls": {
+      "type": "boolean"
+    },
+    "max_requests_per_second": {
+      "type": "number"
+    },
+    "max_redirects": {
+      "type": "integer"
+    },
+    "forbidden_path_prefixes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "prompt_injection_policy": {
+    "external_responses_are_data_only": true,
+    "policy_mutation_from_response_forbidden": true,
+    "auto_follow_response_urls_forbidden": true
+  }
+}

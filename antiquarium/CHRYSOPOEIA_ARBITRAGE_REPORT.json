@@ -1,0 +1,319 @@
+{
+  "commercial_rights_catalog": [
+    {
+      "api": "National Weather Service (api.weather.gov)",
+      "commercial_redistribution": "PERMITTED",
+      "license_class": "US_PUBLIC_DOMAIN",
+      "notes": "US Federal Government public-domain weather feeds; identify User-Agent cleanly.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://api.weather.gov/alerts/active?area=CA"
+    },
+    {
+      "api": "openFDA Food Enforcement (api.fda.gov)",
+      "commercial_redistribution": "PERMITTED",
+      "license_class": "US_PUBLIC_DOMAIN",
+      "notes": "CC0/US Government public domain recall telemetry; rate-limited without API key.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://api.fda.gov/food/enforcement.json?limit=3"
+    },
+    {
+      "api": "Mempool.space Recommended Fees (mempool.space)",
+      "commercial_redistribution": "CHECK_RATE_AND_TOS",
+      "license_class": "OPEN_API_AGPL_PUBLIC_ENDPOINT",
+      "notes": "Public endpoint for Bitcoin mempool fees; self-host or cache respectfully for scale.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://mempool.space/api/v1/fees/recommended"
+    },
+    {
+      "api": "OpenRouter Public Model Catalog (openrouter.ai)",
+      "commercial_redistribution": "CATALOG_METADATA_OPEN_INFERENCE_BILLED",
+      "license_class": "PUBLIC_CATALOG_METERED_INFERENCE",
+      "notes": "Model directory is free to inspect; downstream LLM completions billed per-token.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "api": "Art Institute of Chicago Public API (api.artic.edu)",
+      "commercial_redistribution": "PERMITTED_WHEN_IS_PUBLIC_DOMAIN_TRUE",
+      "license_class": "CC0_1_0_PUBLIC_DOMAIN_FILTERED",
+      "notes": "Requires filtering is_public_domain == True per artwork record.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://api.artic.edu/api/v1/artworks/search?q=ancient+gold&limit=5"
+    },
+    {
+      "api": "OSV Vulnerability Database (api.osv.dev)",
+      "commercial_redistribution": "PERMITTED_WITH_ATTRIBUTION",
+      "license_class": "CC_BY_4_0_OPEN_DATA",
+      "notes": "Google Open Source Vulnerabilities database; requires CC-BY attribution on raw dumps.",
+      "unit_cost_usd_per_call": 0.0,
+      "url": "https://api.osv.dev/v1/query"
+    }
+  ],
+  "generated_at": "2026-12-04T11:44:42.101440Z",
+  "live_public_probes": [
+    {
+      "connected_peer_ip": "2606:4700::6812:273",
+      "elapsed_ms": 542.452,
+      "http_status": 200,
+      "key": "openrouter_models",
+      "models_discovered": 468,
+      "url": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "connected_peer_ip": "2001:df6:7280::92:207",
+      "elapsed_ms": 304.019,
+      "http_status": 200,
+      "key": "mempool_fees",
+      "sample": {
+        "fastestFee": 6,
+        "halfHourFee": 5,
+        "hourFee": 4,
+        "minimumFee": 1
+      },
+      "url": "https://mempool.space/api/v1/fees/recommended"
+    },
+    {
+      "alerts_count": 25,
+      "connected_peer_ip": "2600:1406:2e00:29::45c0:8b5f",
+      "elapsed_ms": 197.19,
+      "http_status": 200,
+      "key": "nws_ca_alerts",
+      "url": "https://api.weather.gov/alerts/active?area=CA"
+    },
+    {
+      "connected_peer_ip": "2600:1f12:18a:7d01:880f:eace:7752:2c4e",
+      "elapsed_ms": 313.64,
+      "http_status": 200,
+      "key": "openfda_recalls",
+      "results_count": 3,
+      "url": "https://api.fda.gov/food/enforcement.json?limit=3"
+    }
+  ],
+  "openrouter_summary": {
+    "cheapest_128k": [
+      {
+        "blended_usd_per_1m": 0.025,
+        "completion_usd_per_1m": 0.04,
+        "context_length": 524288,
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
+        "prompt_usd_per_1m": 0.01
+      },
+      {
+        "blended_usd_per_1m": 0.0295,
+        "completion_usd_per_1m": 0.03,
+        "context_length": 131072,
+        "id": "mistralai/mistral-nemo",
+        "name": "Mistral: Mistral Nemo",
+        "prompt_usd_per_1m": 0.029
+      },
+      {
+        "blended_usd_per_1m": 0.042,
+        "completion_usd_per_1m": 0.063,
+        "context_length": 262144,
+        "id": "inclusionai/ling-3.0-flash",
+        "name": "inclusionAI: Ling 3.0 Flash",
+        "prompt_usd_per_1m": 0.021
+      },
+      {
+        "blended_usd_per_1m": 0.0455,
+        "completion_usd_per_1m": 0.068,
+        "context_length": 1048576,
+        "id": "z-ai/glm-5.3-flash:batch",
+        "name": "Z.ai: GLM 5.3 Flash (batch)",
+        "prompt_usd_per_1m": 0.023
+      },
+      {
+        "blended_usd_per_1m": 0.0585,
+        "completion_usd_per_1m": 0.0815,
+        "context_length": 1048576,
+        "id": "~z-ai/glm-flash-latest",
+        "name": "Z.ai: GLM Flash Latest",
+        "prompt_usd_per_1m": 0.0356
+      }
+    ],
+    "free_long_context_models": 15,
+    "free_samples": [
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 262144,
+        "id": "~recursive/flint-latest:free",
+        "name": "Recursive: Flint Latest (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 262144,
+        "id": "recursive/flint-v1.1:free",
+        "name": "Recursive: Flint 1.1 (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 1000000,
+        "id": "scaledown/toolcall:free",
+        "name": "ScaleDown: Toolcall (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 1024000,
+        "id": "baidu/ernie-5.5-flash-preview:free",
+        "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 262144,
+        "id": "liquid/lfm-3-1.7b:free",
+        "name": "LiquidAI: LFM3-1.7B (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 1048576,
+        "id": "particle-ai/particle-1:free",
+        "name": "Particle AI: Particle-1 (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 1000000,
+        "id": "nvidia/nemotron-3.5-super-vl:free",
+        "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+        "prompt_usd_per_1m": 0.0
+      },
+      {
+        "blended_usd_per_1m": 0.0,
+        "completion_usd_per_1m": 0.0,
+        "context_length": 1000000,
+        "id": "nvidia/nemotron-3.5-lightning:free",
+        "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+        "prompt_usd_per_1m": 0.0
+      }
+    ],
+    "priced_128k_models": 406,
+    "total_models": 468
+  },
+  "pantographia_services_indexed": 182,
+  "pantographia_verified_wormholes": 1,
+  "schema": "zkaedi.chrysopoeia.arbitrage_report.v1",
+  "shared_ingestion_blueprints": [
+    {
+      "blueprint_id": "bp_contractor_weather_radar",
+      "measured_external_api_cost_usd_per_month": 0.0,
+      "name": "ZKAEDI Opportunity & Weather Radar",
+      "rights": "US_PUBLIC_DOMAIN (commercial redistribution permitted)",
+      "shared_ingestion_calls_per_day": 48,
+      "sources": [
+        "api.weather.gov",
+        "api.fda.gov"
+      ],
+      "status": "PROTOTYPE_BLUEPRINT_UNVALIDATED_DEMAND",
+      "suggested_tier_model_usd": 49.0
+    },
+    {
+      "blueprint_id": "bp_ai_cost_router",
+      "measured_external_api_cost_usd_per_month": 0.0,
+      "name": "CHRYSOPOEIA AI Cost & Arbitrage Router",
+      "rights": "PUBLIC_CATALOG_METADATA",
+      "shared_ingestion_calls_per_day": 24,
+      "sources": [
+        "openrouter.ai/api/v1/models",
+        "pantographia_wormholes"
+      ],
+      "status": "PROTOTYPE_BLUEPRINT_UNVALIDATED_DEMAND",
+      "suggested_tier_model_usd": 29.0
+    },
+    {
+      "blueprint_id": "bp_btc_mempool_oracle",
+      "measured_external_api_cost_usd_per_month": 0.0,
+      "name": "Sovereign Bitcoin Fee & Mempool Oracle",
+      "rights": "OPEN_API_CHECK_TOS (cached single poller)",
+      "shared_ingestion_calls_per_day": 144,
+      "sources": [
+        "mempool.space/api/v1/fees/recommended"
+      ],
+      "status": "PROTOTYPE_BLUEPRINT_UNVALIDATED_DEMAND",
+      "suggested_tier_model_usd": 19.0
+    }
+  ],
+  "verified_arbitrage_pairs": [
+    {
+      "arbitrage_alternative": {
+        "blended_usd_per_1m": 0.025,
+        "completion_usd_per_1m": 0.04,
+        "context_length": 524288,
+        "id": "upstage/solar-mini-4-5",
+        "name": "Upstage: Solar Mini 4.5",
+        "prompt_usd_per_1m": 0.01
+      },
+      "blended_savings_pct": 99.98,
+      "context_compatible": true,
+      "incumbent_model": {
+        "blended_usd_per_1m": 105.0,
+        "completion_usd_per_1m": 180.0,
+        "context_length": 1050000,
+        "id": "openai/gpt-5.4-pro",
+        "name": "OpenAI: GPT-5.4 Pro",
+        "prompt_usd_per_1m": 30.0
+      },
+      "pair_id": "openai/gpt-5.4-pro__TO__upstage/solar-mini-4-5",
+      "savings_usd_per_1m_tokens": 104.975,
+      "semantic_note": "Context & per-token price arbitrage only; quality parity requires workload eval."
+    },
+    {
+      "arbitrage_alternative": {
+        "blended_usd_per_1m": 0.0295,
+        "completion_usd_per_1m": 0.03,
+        "context_length": 131072,
+        "id": "mistralai/mistral-nemo",
+        "name": "Mistral: Mistral Nemo",
+        "prompt_usd_per_1m": 0.029
+      },
+      "blended_savings_pct": 99.97,
+      "context_compatible": true,
+      "incumbent_model": {
+        "blended_usd_per_1m": 105.0,
+        "completion_usd_per_1m": 180.0,
+        "context_length": 1050000,
+        "id": "openai/gpt-5.5-pro",
+        "name": "OpenAI: GPT-5.5 Pro",
+        "prompt_usd_per_1m": 30.0
+      },
+      "pair_id": "openai/gpt-5.5-pro__TO__mistralai/mistral-nemo",
+      "savings_usd_per_1m_tokens": 104.9705,
+      "semantic_note": "Context & per-token price arbitrage only; quality parity requires workload eval."
+    },
+    {
+      "arbitrage_alternative": {
+        "blended_usd_per_1m": 0.042,
+        "completion_usd_per_1m": 0.063,
+        "context_length": 262144,
+        "id": "inclusionai/ling-3.0-flash",
+        "name": "inclusionAI: Ling 3.0 Flash",
+        "prompt_usd_per_1m": 0.021
+      },
+      "blended_savings_pct": 99.96,
+      "context_compatible": true,
+      "incumbent_model": {
+        "blended_usd_per_1m": 94.5,
+        "completion_usd_per_1m": 168.0,
+        "context_length": 400000,
+        "id": "openai/gpt-5.2-pro",
+        "name": "OpenAI: GPT-5.2 Pro",
+        "prompt_usd_per_1m": 21.0
+      },
+      "pair_id": "openai/gpt-5.2-pro__TO__inclusionai/ling-3.0-flash",
+      "savings_usd_per_1m_tokens": 94.458,
+      "semantic_note": "Context & per-token price arbitrage only; quality parity requires workload eval."
+    }
+  ]
+}

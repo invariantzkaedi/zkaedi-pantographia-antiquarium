@@ -1,0 +1,388 @@
+{
+  "generated_at": "2026-12-04T11:44:40.349212Z",
+  "license_provenance_file": "exports/relic_packs/LICENSE_PROVENANCE.json",
+  "museum_cc0_artifacts": [
+    {
+      "artifact_id": "artic_594",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "Second Intermediate Period, Dynasty 15 (about 1650\u20131550 BCE)",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold and green jasper",
+      "origin": "Egypt",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/594",
+      "title": "Ring with a Scarab Bezel"
+    },
+    {
+      "artifact_id": "artic_845",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "3rd century",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/845",
+      "title": "Fragment of a Necklace"
+    },
+    {
+      "artifact_id": "artic_807",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "2nd-3rd century",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold, garnet, and emerald",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/807",
+      "title": "Necklace with Pendant"
+    },
+    {
+      "artifact_id": "artic_5704",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "239 (late July-December), issued by Gordian III",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Rome",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/5704",
+      "title": "Aureus (Coin) Portraying Emperor Gordian III"
+    },
+    {
+      "artifact_id": "artic_5616",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "69 (January-April), issued by Otho",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Rome",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/5616",
+      "title": "Aureus (Coin) Portraying Emperor Otho"
+    },
+    {
+      "artifact_id": "artic_182871",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "120-123, issued by Hadrian",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/182871",
+      "title": "Aureus (Coin) Portraying Emperor Hadrian"
+    },
+    {
+      "artifact_id": "artic_10006",
+      "attribution_required": false,
+      "commercial_use_permitted": true,
+      "date_display": "138",
+      "license": "CC0 1.0 Public Domain",
+      "medium": "Gold",
+      "origin": "Roman Empire",
+      "provenance": "LIVE_MUSEUM_OPEN_ACCESS",
+      "source_institution": "Art Institute of Chicago",
+      "source_url": "https://api.artic.edu/api/v1/artworks/10006",
+      "title": "Aureus (Coin) Portraying Emperor Antoninus Pius"
+    }
+  ],
+  "museum_sources": [
+    {
+      "cc0_count": 7,
+      "connected_peer_ip": "2606:4700:10::ac42:a5e1",
+      "http_status": 200,
+      "source": "Art Institute of Chicago Public API",
+      "url": "https://api.artic.edu/api/v1/artworks/search?q=ancient+gold&limit=8&fields=id,title,date_display,artist_display,is_public_domain,place_of_origin,medium_display,api_link"
+    },
+    {
+      "cc0_count": 0,
+      "connected_peer_ip": "45.60.77.20",
+      "http_status": 410,
+      "source": "Metropolitan Museum of Art Open Access API",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/search?isPublicDomain=true&q=astrolabe"
+    }
+  ],
+  "schema": "zkaedi.antiquarium.relic_forge.v1",
+  "synthesized_relics": [
+    {
+      "category": "MATHEMATICAL_RELIC",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_phyllotaxis_phi.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_phyllotaxis_phi",
+      "sha256": "51e65add9cc26de6664920d2f6bb6f6544a724894399968b03235d2f4e7b2bd2",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><defs><radialGradient id=\"gPhy\" cx=\"50%\" cy=\"50%\" r=\"55%\"><stop offset=\"0%\" stop-color=\"#1e1033\"/><stop offset=\"65%\" stop-color=\"#090c18\"/><stop offset=\"100%\" stop-color=\"#04050a\"/></radialGradient></defs><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"url(#gPhy)\"/><circle cx=\"220\" cy=\"220\" r=\"55\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.28\" stroke-width=\"0.9\"/><circle cx=\"220\" cy=\"220\" r=\"110\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.28\" stroke-width=\"0.9\"/><circle cx=\"220\" cy=\"220\" r=\"165\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.28\" stroke-width=\"0.9\"/><circle cx=\"220\" cy=\"220\" r=\"200\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.28\" stroke-width=\"0.9\"/><circle cx=\"211.74\" cy=\"227.57\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"221.38\" cy=\"204.22\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"231.80\" cy=\"235.40\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"197.94\" cy=\"216.10\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"241.13\" cy=\"206.56\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"212.88\" cy=\"246.49\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"206.34\" cy=\"193.70\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"249.76\" cy=\"230.87\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"188.94\" cy=\"232.82\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"235.01\" cy=\"187.92\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"231.12\" cy=\"255.44\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"186.43\" cy=\"200.55\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"259.44\" cy=\"211.33\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"195.90\" cy=\"254.28\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"214.43\" cy=\"176.98\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"254.26\" cy=\"248.87\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"173.86\" cy=\"221.91\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"253.68\" cy=\"186.48\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"217.74\" cy=\"268.77\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"187.91\" cy=\"181.54\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"270.87\" cy=\"226.84\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"176.88\" cy=\"250.00\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"231.79\" cy=\"167.60\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"247.28\" cy=\"267.61\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"166.65\" cy=\"202.98\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"271.84\" cy=\"196.05\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"197.53\" cy=\"273.69\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"199.94\" cy=\"164.23\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"273.39\" cy=\"248.06\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"160.68\" cy=\"235.64\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"253.73\" cy=\"167.55\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"230.73\" cy=\"282.44\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"169.13\" cy=\"180.60\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"285.08\" cy=\"214.61\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"175.00\" cy=\"268.64\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"220.33\" cy=\"152.80\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"265.77\" cy=\"270.46\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"151.25\" cy=\"213.63\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"275.71\" cy=\"177.71\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"207.32\" cy=\"289.69\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"181.80\" cy=\"159.30\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"290.00\" cy=\"239.18\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"154.66\" cy=\"253.53\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"245.83\" cy=\"150.34\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"248.33\" cy=\"289.59\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"151.36\" cy=\"187.47\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"293.38\" cy=\"197.38\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"180.77\" cy=\"286.95\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"203.54\" cy=\"143.35\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"284.56\" cy=\"265.86\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"140.63\" cy=\"229.89\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"272.35\" cy=\"158.50\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"222.97\" cy=\"301.48\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"162.23\" cy=\"161.38\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"302.95\" cy=\"224.24\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"155.39\" cy=\"273.39\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"231.68\" cy=\"136.25\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"268.37\" cy=\"290.25\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"136.16\" cy=\"200.71\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"295.48\" cy=\"177.23\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"193.01\" cy=\"303.21\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"183.40\" cy=\"139.76\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"301.84\" cy=\"254.72\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"135.54\" cy=\"249.91\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"262.40\" cy=\"140.28\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"242.76\" cy=\"308.10\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"143.13\" cy=\"170.04\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"311.10\" cy=\"204.80\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"162.68\" cy=\"293.28\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"212.72\" cy=\"126.58\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"288.96\" cy=\"284.42\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"124.97\" cy=\"219.07\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"291.19\" cy=\"156.05\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"210.64\" cy=\"315.89\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"161.74\" cy=\"142.45\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"315.98\" cy=\"237.94\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"136.57\" cy=\"271.94\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"246.61\" cy=\"124.73\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"265.02\" cy=\"308.79\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"126.24\" cy=\"184.72\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"313.54\" cy=\"182.45\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"176.12\" cy=\"311.44\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"190.41\" cy=\"122.35\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"308.31\" cy=\"272.33\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"118.94\" cy=\"241.19\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"280.56\" cy=\"135.62\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"232.41\" cy=\"323.73\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"140.33\" cy=\"151.51\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"325.61\" cy=\"216.66\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"143.96\" cy=\"294.21\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"225.98\" cy=\"113.33\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"288.02\" cy=\"303.15\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"113.10\" cy=\"204.55\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"309.74\" cy=\"158.85\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"195.00\" cy=\"326.26\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"166.37\" cy=\"124.26\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"324.76\" cy=\"254.55\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"118.90\" cy=\"265.52\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"264.02\" cy=\"117.63\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"256.88\" cy=\"325.75\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"120.88\" cy=\"166.66\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"329.65\" cy=\"192.24\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"157.59\" cy=\"315.00\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"201.75\" cy=\"107.25\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"310.05\" cy=\"291.15\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"105.00\" cy=\"228.40\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"299.50\" cy=\"135.73\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"218.30\" cy=\"336.38\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"142.28\" cy=\"132.63\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"336.85\" cy=\"231.98\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"125.31\" cy=\"290.42\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"242.35\" cy=\"103.60\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"282.42\" cy=\"321.38\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"104.98\" cy=\"187.27\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"327.39\" cy=\"166.21\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"176.97\" cy=\"332.69\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"175.42\" cy=\"107.35\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"329.43\" cy=\"273.17\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"102.90\" cy=\"254.86\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"283.06\" cy=\"114.76\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"244.69\" cy=\"340.70\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"119.85\" cy=\"147.38\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"343.40\" cy=\"205.84\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"138.24\" cy=\"314.18\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"216.66\" cy=\"94.82\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"307.37\" cy=\"310.40\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"94.02\" cy=\"212.33\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"318.47\" cy=\"140.25\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"201.19\" cy=\"345.81\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"148.61\" cy=\"114.12\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"344.64\" cy=\"249.96\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"107.43\" cy=\"282.34\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"261.05\" cy=\"97.53\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"272.65\" cy=\"338.48\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"100.70\" cy=\"168.01\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"343.54\" cy=\"177.60\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"157.32\" cy=\"335.14\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"188.33\" cy=\"92.30\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"330.01\" cy=\"293.03\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"89.08\" cy=\"240.53\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"302.96\" cy=\"116.06\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"229.07\" cy=\"353.15\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"123.03\" cy=\"127.62\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"354.37\" cy=\"222.62\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"118.80\" cy=\"309.14\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"234.46\" cy=\"85.44\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"300.50\" cy=\"329.36\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"86.32\" cy=\"193.65\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"336.76\" cy=\"148.89\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"181.81\" cy=\"351.75\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"158.96\" cy=\"96.65\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"348.76\" cy=\"269.89\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"90.94\" cy=\"270.35\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"281.35\" cy=\"95.29\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"259.13\" cy=\"353.84\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"100.36\" cy=\"147.51\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"357.62\" cy=\"192.55\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"136.80\" cy=\"333.57\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"204.59\" cy=\"79.62\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"326.53\" cy=\"313.40\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"77.92\" cy=\"223.10\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"322.99\" cy=\"121.44\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"210.61\" cy=\"362.68\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"130.27\" cy=\"108.10\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"362.18\" cy=\"241.96\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"99.96\" cy=\"300.09\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"254.52\" cy=\"79.44\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"289.70\" cy=\"347.34\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"82.18\" cy=\"173.05\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"353.73\" cy=\"161.35\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"160.83\" cy=\"353.98\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"172.99\" cy=\"80.84\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"349.04\" cy=\"291.07\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"76.43\" cy=\"254.86\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"302.55\" cy=\"96.96\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"242.30\" cy=\"366.90\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"103.99\" cy=\"126.48\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"369.13\" cy=\"210.57\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"116.12\" cy=\"327.99\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"223.66\" cy=\"69.78\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"319.04\" cy=\"333.56\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"69.85\" cy=\"203.12\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"342.45\" cy=\"130.77\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"189.90\" cy=\"368.91\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"141.40\" cy=\"89.51\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"366.50\" cy=\"263.24\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"82.40\" cy=\"287.26\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"276.18\" cy=\"77.08\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"275.26\" cy=\"363.72\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"81.81\" cy=\"151.18\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"368.78\" cy=\"177.29\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"138.93\" cy=\"352.34\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"190.31\" cy=\"67.26\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"345.39\" cy=\"312.80\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"64.45\" cy=\"236.31\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"323.94\" cy=\"102.60\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"222.66\" cy=\"377.18\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"111.59\" cy=\"105.61\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"377.60\" cy=\"231.15\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"95.95\" cy=\"318.49\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"245.01\" cy=\"63.19\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"307.70\" cy=\"352.84\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"65.22\" cy=\"181.19\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"360.69\" cy=\"143.88\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"167.55\" cy=\"371.54\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"156.16\" cy=\"72.47\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"367.09\" cy=\"285.82\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"66.72\" cy=\"270.95\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"298.80\" cy=\"78.55\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"257.53\" cy=\"377.90\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"85.34\" cy=\"128.70\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"381.34\" cy=\"196.31\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"116.79\" cy=\"346.75\" r=\"3.04\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"210.46\" cy=\"56.44\" r=\"3.52\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"337.80\" cy=\"334.43\" r=\"4.00\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"55.46\" cy=\"215.18\" r=\"4.48\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"344.87\" cy=\"112.16\" r=\"1.60\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"200.73\" cy=\"384.24\" r=\"2.08\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"123.05\" cy=\"85.57\" r=\"2.56\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"382.67\" cy=\"253.71\" r=\"3.04\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"76.96\" cy=\"305.22\" r=\"3.52\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"268.02\" cy=\"60.18\" r=\"4.00\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"292.71\" cy=\"370.62\" r=\"4.48\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"64.30\" cy=\"157.91\" r=\"1.60\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"377.10\" cy=\"160.47\" r=\"2.08\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"144.20\" cy=\"370.35\" r=\"2.56\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"174.23\" cy=\"57.58\" r=\"3.04\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"363.78\" cy=\"309.04\" r=\"3.52\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"53.47\" cy=\"251.53\" r=\"4.00\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"321.71\" cy=\"83.97\" r=\"4.48\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><circle cx=\"236.93\" cy=\"389.38\" r=\"1.60\" fill=\"#e8a87c\" fill-opacity=\"0.86\"/><circle cx=\"92.83\" cy=\"106.29\" r=\"2.08\" fill=\"#22d3ee\" fill-opacity=\"0.86\"/><circle cx=\"390.95\" cy=\"217.94\" r=\"2.56\" fill=\"#c084fc\" fill-opacity=\"0.86\"/><text x=\"220\" y=\"422\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">ZKAEDI ANTIQUARIUM \u00b7 PHYLLOTAXIS PHI RELIC \u00b7 SYNTHETIC</text></svg>",
+      "title": "Golden-Ratio Phyllotaxis Medallion"
+    },
+    {
+      "category": "MATHEMATICAL_RELIC",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_metatron_lattice.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_metatron_lattice",
+      "sha256": "febbe2cd5fe8b232a6625812071924f76ee9ab3cdbb23737d8aa45d576aa4525",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#05060b\"/><circle cx=\"220\" cy=\"220\" r=\"192\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.4\" stroke-width=\"1.5\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"220.0\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"282.4\" y2=\"184.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"282.4\" y2=\"256.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"220.0\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"157.6\" y2=\"256.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"220.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"282.4\" y2=\"184.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"282.4\" y2=\"256.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"220.0\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"157.6\" y2=\"256.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"148.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"282.4\" y2=\"256.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"220.0\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"157.6\" y2=\"256.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"184.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"220.0\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"157.6\" y2=\"256.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"282.4\" y1=\"256.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"157.6\" y2=\"256.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"292.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"157.6\" y2=\"184.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"256.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"220.0\" y2=\"76.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"157.6\" y1=\"184.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"344.7\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"76.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"148.0\" x2=\"344.7\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"148.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"148.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"148.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"292.0\" x2=\"220.0\" y2=\"364.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"292.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"344.7\" y1=\"292.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"364.0\" x2=\"95.3\" y2=\"292.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"364.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#c084fc\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><line x1=\"95.3\" y1=\"292.0\" x2=\"95.3\" y2=\"148.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.34\" stroke-width=\"1\"/><circle cx=\"220.0\" cy=\"220.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"220.0\" cy=\"148.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"282.4\" cy=\"184.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"282.4\" cy=\"256.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"220.0\" cy=\"292.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"157.6\" cy=\"256.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"157.6\" cy=\"184.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"220.0\" cy=\"76.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"344.7\" cy=\"148.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"344.7\" cy=\"292.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"220.0\" cy=\"364.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"95.3\" cy=\"292.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><circle cx=\"95.3\" cy=\"148.0\" r=\"36\" fill=\"none\" stroke=\"#e8a87c\" stroke-opacity=\"0.72\" stroke-width=\"1.2\"/><text x=\"220\" y=\"424\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">ZKAEDI ANTIQUARIUM \u00b7 METATRON SACRED LATTICE \u00b7 SYNTHETIC</text></svg>",
+      "title": "Metatron Rose-Gold Sacred Lattice"
+    },
+    {
+      "category": "ANIMATED_SVG",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/relic_animated_astrolabe.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "relic_animated_astrolabe",
+      "sha256": "b10f955011f2db2eaae1736494d80681a7dc29d336c71e6fa3c279b7e30624f2",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><style>@keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }@keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }.cw { transform-origin: 220px 220px; animation: spinCW 28s linear infinite; }.ccw { transform-origin: 220px 220px; animation: spinCCW 19s linear infinite; }</style><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#060711\"/><circle cx=\"220\" cy=\"220\" r=\"184\" fill=\"none\" stroke=\"#e8a87c\" stroke-width=\"2\"/><line x1=\"388.0\" y1=\"220.0\" x2=\"400.0\" y2=\"220.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"385.4\" y1=\"249.2\" x2=\"397.3\" y2=\"251.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"377.9\" y1=\"277.5\" x2=\"389.1\" y2=\"281.6\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"365.5\" y1=\"304.0\" x2=\"375.9\" y2=\"310.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"348.7\" y1=\"328.0\" x2=\"357.9\" y2=\"335.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"328.0\" y1=\"348.7\" x2=\"335.7\" y2=\"357.9\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"304.0\" y1=\"365.5\" x2=\"310.0\" y2=\"375.9\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"277.5\" y1=\"377.9\" x2=\"281.6\" y2=\"389.1\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"249.2\" y1=\"385.4\" x2=\"251.3\" y2=\"397.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"220.0\" y1=\"388.0\" x2=\"220.0\" y2=\"400.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"190.8\" y1=\"385.4\" x2=\"188.7\" y2=\"397.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"162.5\" y1=\"377.9\" x2=\"158.4\" y2=\"389.1\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"136.0\" y1=\"365.5\" x2=\"130.0\" y2=\"375.9\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"112.0\" y1=\"348.7\" x2=\"104.3\" y2=\"357.9\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"91.3\" y1=\"328.0\" x2=\"82.1\" y2=\"335.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"74.5\" y1=\"304.0\" x2=\"64.1\" y2=\"310.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"62.1\" y1=\"277.5\" x2=\"50.9\" y2=\"281.6\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"54.6\" y1=\"249.2\" x2=\"42.7\" y2=\"251.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"52.0\" y1=\"220.0\" x2=\"40.0\" y2=\"220.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"54.6\" y1=\"190.8\" x2=\"42.7\" y2=\"188.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"62.1\" y1=\"162.5\" x2=\"50.9\" y2=\"158.4\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"74.5\" y1=\"136.0\" x2=\"64.1\" y2=\"130.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"91.3\" y1=\"112.0\" x2=\"82.1\" y2=\"104.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"112.0\" y1=\"91.3\" x2=\"104.3\" y2=\"82.1\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"136.0\" y1=\"74.5\" x2=\"130.0\" y2=\"64.1\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"162.5\" y1=\"62.1\" x2=\"158.4\" y2=\"50.9\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"190.8\" y1=\"54.6\" x2=\"188.7\" y2=\"42.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"220.0\" y1=\"52.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"249.2\" y1=\"54.6\" x2=\"251.3\" y2=\"42.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"277.5\" y1=\"62.1\" x2=\"281.6\" y2=\"50.9\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"304.0\" y1=\"74.5\" x2=\"310.0\" y2=\"64.1\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"328.0\" y1=\"91.3\" x2=\"335.7\" y2=\"82.1\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"348.7\" y1=\"112.0\" x2=\"357.9\" y2=\"104.3\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"365.5\" y1=\"136.0\" x2=\"375.9\" y2=\"130.0\" stroke=\"#f5c79e\" stroke-width=\"2\" stroke-opacity=\"0.78\"/><line x1=\"377.9\" y1=\"162.5\" x2=\"389.1\" y2=\"158.4\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><line x1=\"385.4\" y1=\"190.8\" x2=\"397.3\" y2=\"188.7\" stroke=\"#f5c79e\" stroke-width=\"1\" stroke-opacity=\"0.78\"/><g class=\"cw\"><circle cx=\"220\" cy=\"220\" r=\"142\" fill=\"none\" stroke=\"#22d3ee\" stroke-width=\"1.4\" stroke-dasharray=\"10 6\"/><polygon points=\"220,78 342,290 98,290\" fill=\"none\" stroke=\"#e8a87c\" stroke-width=\"1.3\"/></g><g class=\"ccw\"><circle cx=\"220\" cy=\"182\" r=\"76\" fill=\"none\" stroke=\"#c084fc\" stroke-width=\"1.4\"/><line x1=\"220\" y1=\"62\" x2=\"220\" y2=\"378\" stroke=\"#f5c79e\" stroke-width=\"1.5\"/><circle cx=\"220\" cy=\"100\" r=\"6\" fill=\"#22d3ee\"/></g><circle cx=\"220\" cy=\"220\" r=\"8\" fill=\"#fbbf24\"/><text x=\"220\" y=\"424\" text-anchor=\"middle\" fill=\"#22d3ee\" font-family=\"monospace\" font-size=\"11\">ANIMATED CSS ASTROLABE \u00b7 ZERO-JS CSP SAFE</text></svg>",
+      "title": "Obsidian Orbital Astrolabe (Animated SVG)"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 43.74,
+          "heliocentric_lon_deg": 226.002,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 21.05,
+          "heliocentric_lon_deg": 347.083,
+          "zodiac_sign": "Aries"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 44.76,
+          "heliocentric_lon_deg": 224.756,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 329.84,
+          "heliocentric_lon_deg": 286.027,
+          "zodiac_sign": "Aquarius"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 219.71,
+          "heliocentric_lon_deg": 220.647,
+          "zodiac_sign": "Scorpio"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 355.95,
+          "heliocentric_lon_deg": 351.454,
+          "zodiac_sign": "Pisces"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_alexandria_331bce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_alexandria_331bce",
+      "sha256": "9bc0cf0a4672442a67896d5e01fc83a377dab40094a4205dbc7f9a1baa068a93",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#050711\"/><circle cx=\"220\" cy=\"220\" r=\"192\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.5\" stroke-width=\"1.4\"/><circle cx=\"220\" cy=\"220\" r=\"48\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"254.7\" y2=\"253.2\" stroke=\"#22d3ee\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"254.7\" cy=\"253.2\" r=\"5.5\" fill=\"#22d3ee\"/><text x=\"262.7\" y=\"256.2\" fill=\"#22d3ee\" font-family=\"monospace\" font-size=\"9\">Mer 44\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"72\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"287.2\" y2=\"245.9\" stroke=\"#f5c79e\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"287.2\" cy=\"245.9\" r=\"5.5\" fill=\"#f5c79e\"/><text x=\"295.2\" y=\"248.9\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"9\">Ven 21\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"98\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"289.6\" y2=\"289.0\" stroke=\"#60a5fa\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"289.6\" cy=\"289.0\" r=\"5.5\" fill=\"#60a5fa\"/><text x=\"297.6\" y=\"292.0\" fill=\"#60a5fa\" font-family=\"monospace\" font-size=\"9\">Sol 45\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"124\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"327.2\" y2=\"157.7\" stroke=\"#fb7185\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"327.2\" cy=\"157.7\" r=\"5.5\" fill=\"#fb7185\"/><text x=\"335.2\" y=\"160.7\" fill=\"#fb7185\" font-family=\"monospace\" font-size=\"9\">Mar 330\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"152\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"103.1\" y2=\"122.9\" stroke=\"#fbbf24\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"103.1\" cy=\"122.9\" r=\"5.5\" fill=\"#fbbf24\"/><text x=\"111.1\" y=\"125.9\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"9\">Jup 220\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"178\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"397.6\" y2=\"207.4\" stroke=\"#c084fc\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"397.6\" cy=\"207.4\" r=\"5.5\" fill=\"#c084fc\"/><text x=\"405.6\" y=\"210.4\" fill=\"#c084fc\" font-family=\"monospace\" font-size=\"9\">Sat 356\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"6\" fill=\"#e8a87c\"/><text x=\"220\" y=\"24\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">ALEXANDRIA FOUNDING 331 BCE (JD 1600257.0)</text><text x=\"220\" y=\"426\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"10\">KEPLERIAN J2000 COMPUTATION \u00b7 SYNTHETIC SKY MAP</text></svg>",
+      "title": "Keplerian Celestial Map \u2014 Alexandria 331 BCE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 75.14,
+          "heliocentric_lon_deg": 52.332,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 125.91,
+          "heliocentric_lon_deg": 228.946,
+          "zodiac_sign": "Leo"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 81.96,
+          "heliocentric_lon_deg": 261.96,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 200.94,
+          "heliocentric_lon_deg": 237.013,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 46.62,
+          "heliocentric_lon_deg": 39.843,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 304.44,
+          "heliocentric_lon_deg": 300.508,
+          "zodiac_sign": "Aquarius"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_antikythera_100bce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_antikythera_100bce",
+      "sha256": "3b68cd3525151053f132665cdfac3b2c099243b881f9706914b1249d0fa3eb85",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#050711\"/><circle cx=\"220\" cy=\"220\" r=\"192\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.5\" stroke-width=\"1.4\"/><circle cx=\"220\" cy=\"220\" r=\"48\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"232.3\" y2=\"266.4\" stroke=\"#22d3ee\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"232.3\" cy=\"266.4\" r=\"5.5\" fill=\"#22d3ee\"/><text x=\"240.3\" y=\"269.4\" fill=\"#22d3ee\" font-family=\"monospace\" font-size=\"9\">Mer 75\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"72\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"177.8\" y2=\"278.3\" stroke=\"#f5c79e\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"177.8\" cy=\"278.3\" r=\"5.5\" fill=\"#f5c79e\"/><text x=\"185.8\" y=\"281.3\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"9\">Ven 126\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"98\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"233.7\" y2=\"317.0\" stroke=\"#60a5fa\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"233.7\" cy=\"317.0\" r=\"5.5\" fill=\"#60a5fa\"/><text x=\"241.7\" y=\"320.0\" fill=\"#60a5fa\" font-family=\"monospace\" font-size=\"9\">Sol 82\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"124\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"104.2\" y2=\"175.7\" stroke=\"#fb7185\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"104.2\" cy=\"175.7\" r=\"5.5\" fill=\"#fb7185\"/><text x=\"112.2\" y=\"178.7\" fill=\"#fb7185\" font-family=\"monospace\" font-size=\"9\">Mar 201\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"152\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"324.4\" y2=\"330.5\" stroke=\"#fbbf24\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"324.4\" cy=\"330.5\" r=\"5.5\" fill=\"#fbbf24\"/><text x=\"332.4\" y=\"333.5\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"9\">Jup 47\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"178\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"320.7\" y2=\"73.2\" stroke=\"#c084fc\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"320.7\" cy=\"73.2\" r=\"5.5\" fill=\"#c084fc\"/><text x=\"328.7\" y=\"76.2\" fill=\"#c084fc\" font-family=\"monospace\" font-size=\"9\">Sat 304\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"6\" fill=\"#e8a87c\"/><text x=\"220\" y=\"24\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">ANTIKYTHERA MECHANISM EPOCH 100 BCE (JD 1684670.0)</text><text x=\"220\" y=\"426\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"10\">KEPLERIAN J2000 COMPUTATION \u00b7 SYNTHETIC SKY MAP</text></svg>",
+      "title": "Keplerian Celestial Map \u2014 Antikythera 100 BCE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 56.41,
+          "heliocentric_lon_deg": 337.877,
+          "zodiac_sign": "Taurus"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 97.63,
+          "heliocentric_lon_deg": 125.818,
+          "zodiac_sign": "Cancer"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 78.1,
+          "heliocentric_lon_deg": 258.102,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 88.79,
+          "heliocentric_lon_deg": 95.597,
+          "zodiac_sign": "Gemini"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 208.16,
+          "heliocentric_lon_deg": 216.382,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 229.85,
+          "heliocentric_lon_deg": 232.635,
+          "zodiac_sign": "Scorpio"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_copernicus_1543ce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_copernicus_1543ce",
+      "sha256": "7be582dc090ab8b0b75e83ed38befc7c63a2d90bc8bda06af23667c4760931a6",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#050711\"/><circle cx=\"220\" cy=\"220\" r=\"192\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.5\" stroke-width=\"1.4\"/><circle cx=\"220\" cy=\"220\" r=\"48\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"246.6\" y2=\"260.0\" stroke=\"#22d3ee\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"246.6\" cy=\"260.0\" r=\"5.5\" fill=\"#22d3ee\"/><text x=\"254.6\" y=\"263.0\" fill=\"#22d3ee\" font-family=\"monospace\" font-size=\"9\">Mer 56\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"72\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"210.4\" y2=\"291.4\" stroke=\"#f5c79e\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"210.4\" cy=\"291.4\" r=\"5.5\" fill=\"#f5c79e\"/><text x=\"218.4\" y=\"294.4\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"9\">Ven 98\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"98\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"240.2\" y2=\"315.9\" stroke=\"#60a5fa\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"240.2\" cy=\"315.9\" r=\"5.5\" fill=\"#60a5fa\"/><text x=\"248.2\" y=\"318.9\" fill=\"#60a5fa\" font-family=\"monospace\" font-size=\"9\">Sol 78\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"124\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"222.6\" y2=\"344.0\" stroke=\"#fb7185\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"222.6\" cy=\"344.0\" r=\"5.5\" fill=\"#fb7185\"/><text x=\"230.6\" y=\"347.0\" fill=\"#fb7185\" font-family=\"monospace\" font-size=\"9\">Mar 89\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"152\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"86.0\" y2=\"148.3\" stroke=\"#fbbf24\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"86.0\" cy=\"148.3\" r=\"5.5\" fill=\"#fbbf24\"/><text x=\"94.0\" y=\"151.3\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"9\">Jup 208\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"178\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"105.2\" y2=\"83.9\" stroke=\"#c084fc\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"105.2\" cy=\"83.9\" r=\"5.5\" fill=\"#c084fc\"/><text x=\"113.2\" y=\"86.9\" fill=\"#c084fc\" font-family=\"monospace\" font-size=\"9\">Sat 230\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"6\" fill=\"#e8a87c\"/><text x=\"220\" y=\"24\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">COPERNICUS DE REVOLUTIONIBUS 1543 (JD 2284782.0)</text><text x=\"220\" y=\"426\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"10\">KEPLERIAN J2000 COMPUTATION \u00b7 SYNTHETIC SKY MAP</text></svg>",
+      "title": "Keplerian Celestial Map \u2014 Copernicus 1543 CE"
+    },
+    {
+      "category": "CELESTIAL_MAP",
+      "commercial_use_permitted": true,
+      "ephemeris": [
+        {
+          "body": "Mercury",
+          "color": "#22d3ee",
+          "geocentric_lon_deg": 236.77,
+          "heliocentric_lon_deg": 198.174,
+          "zodiac_sign": "Scorpio"
+        },
+        {
+          "body": "Venus",
+          "color": "#f5c79e",
+          "geocentric_lon_deg": 209.68,
+          "heliocentric_lon_deg": 96.89,
+          "zodiac_sign": "Libra"
+        },
+        {
+          "body": "Sol (Geocentric)",
+          "color": "#60a5fa",
+          "geocentric_lon_deg": 251.97,
+          "heliocentric_lon_deg": 71.967,
+          "zodiac_sign": "Sagittarius"
+        },
+        {
+          "body": "Mars",
+          "color": "#fb7185",
+          "geocentric_lon_deg": 152.81,
+          "heliocentric_lon_deg": 116.065,
+          "zodiac_sign": "Virgo"
+        },
+        {
+          "body": "Jupiter",
+          "color": "#fbbf24",
+          "geocentric_lon_deg": 146.57,
+          "heliocentric_lon_deg": 136.289,
+          "zodiac_sign": "Leo"
+        },
+        {
+          "body": "Saturn",
+          "color": "#c084fc",
+          "geocentric_lon_deg": 7.67,
+          "heliocentric_lon_deg": 13.079,
+          "zodiac_sign": "Aries"
+        }
+      ],
+      "file": "exports/relic_packs/celestial_modern_2026ce.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Astronomical Computation \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "celestial_modern_2026ce",
+      "sha256": "d77f763c99e882eaafec09282f71acf3d7046fa54718ce2e43162a561100b9a7",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#050711\"/><circle cx=\"220\" cy=\"220\" r=\"192\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.5\" stroke-width=\"1.4\"/><circle cx=\"220\" cy=\"220\" r=\"48\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"193.7\" y2=\"179.8\" stroke=\"#22d3ee\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"193.7\" cy=\"179.8\" r=\"5.5\" fill=\"#22d3ee\"/><text x=\"201.7\" y=\"182.8\" fill=\"#22d3ee\" font-family=\"monospace\" font-size=\"9\">Mer 237\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"72\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"157.4\" y2=\"184.3\" stroke=\"#f5c79e\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"157.4\" cy=\"184.3\" r=\"5.5\" fill=\"#f5c79e\"/><text x=\"165.4\" y=\"187.3\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"9\">Ven 210\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"98\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"189.7\" y2=\"126.8\" stroke=\"#60a5fa\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"189.7\" cy=\"126.8\" r=\"5.5\" fill=\"#60a5fa\"/><text x=\"197.7\" y=\"129.8\" fill=\"#60a5fa\" font-family=\"monospace\" font-size=\"9\">Sol 252\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"124\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"109.7\" y2=\"276.7\" stroke=\"#fb7185\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"109.7\" cy=\"276.7\" r=\"5.5\" fill=\"#fb7185\"/><text x=\"117.7\" y=\"279.7\" fill=\"#fb7185\" font-family=\"monospace\" font-size=\"9\">Mar 153\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"152\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"93.1\" y2=\"303.7\" stroke=\"#fbbf24\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"93.1\" cy=\"303.7\" r=\"5.5\" fill=\"#fbbf24\"/><text x=\"101.1\" y=\"306.7\" fill=\"#fbbf24\" font-family=\"monospace\" font-size=\"9\">Jup 147\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"178\" fill=\"none\" stroke=\"rgba(232,168,124,0.22)\" stroke-width=\"1\"/><line x1=\"220\" y1=\"220\" x2=\"396.4\" y2=\"243.8\" stroke=\"#c084fc\" stroke-opacity=\"0.35\" stroke-width=\"1\"/><circle cx=\"396.4\" cy=\"243.8\" r=\"5.5\" fill=\"#c084fc\"/><text x=\"404.4\" y=\"246.8\" fill=\"#c084fc\" font-family=\"monospace\" font-size=\"9\">Sat 8\u00b0</text><circle cx=\"220\" cy=\"220\" r=\"6\" fill=\"#e8a87c\"/><text x=\"220\" y=\"24\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">AURORA DIVINITY EPOCH 2026 (JD 2461379.0)</text><text x=\"220\" y=\"426\" text-anchor=\"middle\" fill=\"#94a3b8\" font-family=\"monospace\" font-size=\"10\">KEPLERIAN J2000 COMPUTATION \u00b7 SYNTHETIC SKY MAP</text></svg>",
+      "title": "Keplerian Celestial Map \u2014 Modern Epoch 2026 CE"
+    },
+    {
+      "category": "FRACTAL_ARCHITECTURE",
+      "commercial_use_permitted": true,
+      "file": "exports/relic_packs/fractal_sacred_ziggurat.svg",
+      "historical_authenticity_claim": false,
+      "license": "ZKAEDI Original Computational Synthesis \u2014 Commercial Tier Ready",
+      "provenance": "LOCAL_COMPUTATIONAL_SYNTHESIS",
+      "relic_id": "fractal_sacred_ziggurat",
+      "sha256": "245be381d86d81c9372b4ff759bae94e50f20a0df1d6fbf40b8e20d7a3c0c440",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 440\" width=\"440\" height=\"440\"><rect width=\"440\" height=\"440\" rx=\"18\" fill=\"#06070d\"/><rect x=\"50.0\" y=\"358.0\" width=\"340.0\" height=\"34.0\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#e8a87c\" stroke-width=\"1.3\"/><rect x=\"71.2\" y=\"363.0\" width=\"70.8\" height=\"24.0\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"184.6\" y=\"363.0\" width=\"70.8\" height=\"24.0\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"297.9\" y=\"363.0\" width=\"70.8\" height=\"24.0\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"90.8\" y=\"316.0\" width=\"258.4\" height=\"30.6\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#22d3ee\" stroke-width=\"1.3\"/><rect x=\"102.9\" y=\"321.0\" width=\"40.4\" height=\"20.6\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"167.5\" y=\"321.0\" width=\"40.4\" height=\"20.6\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"232.1\" y=\"321.0\" width=\"40.4\" height=\"20.6\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"296.7\" y=\"321.0\" width=\"40.4\" height=\"20.6\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"121.8\" y=\"274.0\" width=\"196.4\" height=\"27.5\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#e8a87c\" stroke-width=\"1.3\"/><rect x=\"127.9\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"160.7\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"193.4\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"226.1\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"258.9\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"291.6\" y=\"279.0\" width=\"20.5\" height=\"17.5\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"145.4\" y=\"232.0\" width=\"149.3\" height=\"24.8\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#22d3ee\" stroke-width=\"1.3\"/><rect x=\"148.2\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"163.1\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"178.0\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"192.9\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"207.9\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"222.8\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"237.7\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"252.6\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"267.6\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"282.5\" y=\"237.0\" width=\"9.3\" height=\"14.8\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"163.3\" y=\"190.0\" width=\"113.4\" height=\"22.3\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#e8a87c\" stroke-width=\"1.3\"/><rect x=\"165.4\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"176.8\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"188.1\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"199.4\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"210.8\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"222.1\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"233.5\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"244.8\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"256.2\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"267.5\" y=\"195.0\" width=\"7.1\" height=\"12.3\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"176.9\" y=\"148.0\" width=\"86.2\" height=\"20.1\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#22d3ee\" stroke-width=\"1.3\"/><rect x=\"178.5\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"187.1\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"195.8\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"204.4\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"213.0\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"221.6\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"230.2\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"238.9\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"247.5\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"256.1\" y=\"153.0\" width=\"5.4\" height=\"10.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"187.2\" y=\"106.0\" width=\"65.5\" height=\"18.1\" rx=\"3\" fill=\"rgba(147,51,234,0.16)\" stroke=\"#e8a87c\" stroke-width=\"1.3\"/><rect x=\"188.5\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"195.0\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"201.6\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"208.1\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"214.7\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"221.2\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"227.8\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"234.3\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"240.9\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><rect x=\"247.4\" y=\"111.0\" width=\"4.1\" height=\"8.1\" fill=\"none\" stroke=\"#c084fc\" stroke-opacity=\"0.65\" stroke-width=\"0.9\"/><polygon points=\"220,38 252,78 188,78\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"1.6\"/><text x=\"220\" y=\"422\" text-anchor=\"middle\" fill=\"#f5c79e\" font-family=\"monospace\" font-size=\"11\">FRACTAL ZIGGURAT ARCHITECTURAL ELEVATION \u00b7 SYNTHETIC</text></svg>",
+      "title": "Recursive Sierpinski Ziggurat Elevation"
+    }
+  ]
+}

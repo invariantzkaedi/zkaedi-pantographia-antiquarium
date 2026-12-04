@@ -1,0 +1,711 @@
+{
+  "campaign": "ANAGNORISIS_II_100_HOLDOUT",
+  "frozen_sha256": "e4135dead5321fe5c5667222ae7654169266e73219f5f9656e0250e714caf2b6",
+  "total": 100,
+  "confirmed": 100,
+  "accuracy_pct": 100.0,
+  "post_threshold_rotor_count": 18,
+  "elapsed_seconds": 164.32,
+  "results": [
+    {
+      "id": "P2-0001",
+      "period": 2,
+      "predicted_lambda_star": 1.77731005,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0010",
+      "period": 5,
+      "predicted_lambda_star": 0.49457344,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0020",
+      "period": 1,
+      "predicted_lambda_star": 1.18983436,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0030",
+      "period": 1,
+      "predicted_lambda_star": 0.99302584,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0039",
+      "period": 2,
+      "predicted_lambda_star": 1.9058918,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P3-0048",
+      "period": 3,
+      "predicted_lambda_star": 0.41209696,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0057",
+      "period": 5,
+      "predicted_lambda_star": 1.01032623,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0066",
+      "period": 5,
+      "predicted_lambda_star": 0.4912919,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0075",
+      "period": 3,
+      "predicted_lambda_star": 0.4228559,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0084",
+      "period": 5,
+      "predicted_lambda_star": 0.48455353,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0093",
+      "period": 1,
+      "predicted_lambda_star": 0.7096163,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0102",
+      "period": 5,
+      "predicted_lambda_star": 0.49105791,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0111",
+      "period": 5,
+      "predicted_lambda_star": 0.49254088,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0120",
+      "period": 4,
+      "predicted_lambda_star": 0.75652854,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0129",
+      "period": 2,
+      "predicted_lambda_star": 2.50853464,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0138",
+      "period": 5,
+      "predicted_lambda_star": 0.48994516,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0148",
+      "period": 1,
+      "predicted_lambda_star": 0.89855375,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0158",
+      "period": 5,
+      "predicted_lambda_star": 0.48175858,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0167",
+      "period": 4,
+      "predicted_lambda_star": 0.73576624,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0177",
+      "period": 4,
+      "predicted_lambda_star": 0.7536143,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0186",
+      "period": 3,
+      "predicted_lambda_star": 0.46267454,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0195",
+      "period": 5,
+      "predicted_lambda_star": 0.46514046,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0205",
+      "period": 3,
+      "predicted_lambda_star": 0.44952717,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0214",
+      "period": 5,
+      "predicted_lambda_star": 0.46841518,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0223",
+      "period": 5,
+      "predicted_lambda_star": 0.48103373,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0233",
+      "period": 1,
+      "predicted_lambda_star": 1.25043533,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0242",
+      "period": 1,
+      "predicted_lambda_star": 2.58769054,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0251",
+      "period": 1,
+      "predicted_lambda_star": 0.75575985,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0260",
+      "period": 2,
+      "predicted_lambda_star": 2.20879573,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0269",
+      "period": 2,
+      "predicted_lambda_star": 2.18421646,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0278",
+      "period": 2,
+      "predicted_lambda_star": 1.84852226,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0288",
+      "period": 2,
+      "predicted_lambda_star": 4.79322504,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0297",
+      "period": 2,
+      "predicted_lambda_star": 1.75041193,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P3-0306",
+      "period": 3,
+      "predicted_lambda_star": 0.44447661,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0316",
+      "period": 5,
+      "predicted_lambda_star": 0.47359014,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0325",
+      "period": 3,
+      "predicted_lambda_star": 0.49415261,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0335",
+      "period": 2,
+      "predicted_lambda_star": 2.5315538,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0344",
+      "period": 2,
+      "predicted_lambda_star": 1.55431214,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0354",
+      "period": 2,
+      "predicted_lambda_star": 4.05298065,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0363",
+      "period": 3,
+      "predicted_lambda_star": 0.45279922,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0372",
+      "period": 5,
+      "predicted_lambda_star": 0.4751251,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0381",
+      "period": 1,
+      "predicted_lambda_star": 2.36637423,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0390",
+      "period": 4,
+      "predicted_lambda_star": 0.74008294,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0400",
+      "period": 1,
+      "predicted_lambda_star": 1.33130403,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0409",
+      "period": 3,
+      "predicted_lambda_star": 0.48525785,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0418",
+      "period": 2,
+      "predicted_lambda_star": 1.54176559,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0427",
+      "period": 3,
+      "predicted_lambda_star": 0.50982799,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0436",
+      "period": 3,
+      "predicted_lambda_star": 0.4536111,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0446",
+      "period": 5,
+      "predicted_lambda_star": 0.46853421,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0455",
+      "period": 1,
+      "predicted_lambda_star": 1.14225361,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0464",
+      "period": 4,
+      "predicted_lambda_star": 0.73742814,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0473",
+      "period": 1,
+      "predicted_lambda_star": 1.10985783,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0482",
+      "period": 2,
+      "predicted_lambda_star": 1.99694428,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P4-0491",
+      "period": 4,
+      "predicted_lambda_star": 0.73577158,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0501",
+      "period": 5,
+      "predicted_lambda_star": 0.76680548,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0510",
+      "period": 3,
+      "predicted_lambda_star": 0.43724243,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0519",
+      "period": 5,
+      "predicted_lambda_star": 0.481694,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0529",
+      "period": 2,
+      "predicted_lambda_star": 1.52672213,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0538",
+      "period": 1,
+      "predicted_lambda_star": 0.74172764,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0547",
+      "period": 5,
+      "predicted_lambda_star": 0.47691702,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0557",
+      "period": 5,
+      "predicted_lambda_star": 0.99718648,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0566",
+      "period": 5,
+      "predicted_lambda_star": 0.49400162,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0576",
+      "period": 3,
+      "predicted_lambda_star": 0.48658095,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0585",
+      "period": 3,
+      "predicted_lambda_star": 0.42250531,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0595",
+      "period": 4,
+      "predicted_lambda_star": 0.74542096,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0604",
+      "period": 3,
+      "predicted_lambda_star": 0.45880662,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0613",
+      "period": 2,
+      "predicted_lambda_star": 1.47729481,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P1-0622",
+      "period": 1,
+      "predicted_lambda_star": 0.7851608,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0631",
+      "period": 2,
+      "predicted_lambda_star": 1.54631465,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P4-0640",
+      "period": 4,
+      "predicted_lambda_star": 0.74624314,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0649",
+      "period": 2,
+      "predicted_lambda_star": 1.74927232,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0658",
+      "period": 5,
+      "predicted_lambda_star": 1.01451945,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0667",
+      "period": 1,
+      "predicted_lambda_star": 1.37681389,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0677",
+      "period": 1,
+      "predicted_lambda_star": 0.73748737,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0686",
+      "period": 2,
+      "predicted_lambda_star": 3.1440988,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P3-0695",
+      "period": 3,
+      "predicted_lambda_star": 0.47086207,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0704",
+      "period": 3,
+      "predicted_lambda_star": 0.51060802,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0713",
+      "period": 5,
+      "predicted_lambda_star": 0.46968341,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0722",
+      "period": 5,
+      "predicted_lambda_star": 0.48996472,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0731",
+      "period": 4,
+      "predicted_lambda_star": 0.7458025,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0741",
+      "period": 1,
+      "predicted_lambda_star": 0.76377623,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0750",
+      "period": 2,
+      "predicted_lambda_star": 4.00824182,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0759",
+      "period": 1,
+      "predicted_lambda_star": 1.06262128,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0769",
+      "period": 2,
+      "predicted_lambda_star": 1.65979139,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0778",
+      "period": 5,
+      "predicted_lambda_star": 0.99972568,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0787",
+      "period": 3,
+      "predicted_lambda_star": 0.43210502,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P2-0797",
+      "period": 2,
+      "predicted_lambda_star": 2.83027518,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P2-0806",
+      "period": 2,
+      "predicted_lambda_star": 2.92880989,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": true
+    },
+    {
+      "id": "P5-0815",
+      "period": 5,
+      "predicted_lambda_star": 0.4715071,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0824",
+      "period": 5,
+      "predicted_lambda_star": 0.45653771,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0834",
+      "period": 1,
+      "predicted_lambda_star": 0.64100688,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0843",
+      "period": 4,
+      "predicted_lambda_star": 0.73753013,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0852",
+      "period": 5,
+      "predicted_lambda_star": 0.46791791,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0861",
+      "period": 5,
+      "predicted_lambda_star": 0.48958785,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0870",
+      "period": 1,
+      "predicted_lambda_star": 0.98435368,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0879",
+      "period": 5,
+      "predicted_lambda_star": 0.99746699,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P5-0888",
+      "period": 5,
+      "predicted_lambda_star": 1.0250297,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P1-0897",
+      "period": 1,
+      "predicted_lambda_star": 0.76978049,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P4-0906",
+      "period": 4,
+      "predicted_lambda_star": 0.7400778,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    },
+    {
+      "id": "P3-0915",
+      "period": 3,
+      "predicted_lambda_star": 0.43291344,
+      "verdict": "CONFIRMED",
+      "post_threshold_rotor": false
+    }
+  ]
+}

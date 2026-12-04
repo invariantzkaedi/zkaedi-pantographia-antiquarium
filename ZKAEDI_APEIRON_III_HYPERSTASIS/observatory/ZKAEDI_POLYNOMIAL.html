@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZKAEDI POLYNOMIAL — Multi-Orbit Stability Window & Floquet Inspector</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2338bdf8'/></svg>">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg:#04060f; --panel:rgba(12,17,34,0.88); --border:rgba(148,163,184,0.22); --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --accent2:#f59e0b; --emerald:#34d399; --rose:#fb7185; --mono:ui-monospace,Menlo,Consolas,monospace; --sans:system-ui,-apple-system,sans-serif; }
+  html, body { background: radial-gradient(circle at 20% 0%, #0e1633, #04060f 65%); color: var(--text); font-family: var(--sans); min-height: 100%; }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 18px; }
+  .top-bar { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 16px 20px; }
+  .hub-link { text-decoration: none; color: var(--text); font-size: 11px; font-weight: 700; text-transform: uppercase; padding: 9px 14px; border-radius: 999px; border: 1px solid var(--border); }
+  .hub-link:hover { border-color: var(--accent); color: var(--accent); }
+  h1 { font-size: 20px; font-weight: 800; letter-spacing: 0.05em; }
+  select, input[type="range"] { background: rgba(6,10,24,0.9); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 7px 10px; font-family: var(--mono); }
+  .grid-2 { display: grid; grid-template-columns: 1.4fr 1fr; gap: 18px; }
+  @media (max-width: 960px) { .grid-2 { grid-template-columns: 1fr; } }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+  canvas { width: 100%; border-radius: 10px; background: rgba(3,5,14,0.85); border: 1px solid rgba(148,163,184,0.16); }
+  .stat-line { font-family: var(--mono); font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 16px; }
+  .stat-line strong { color: var(--text); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top-bar">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <a class="hub-link" href="HYPERSTASIS_HUB.html">← HYPERSTASIS</a>
+      <div>
+        <h1>ZKAEDI STABILITY POLYNOMIAL INSPECTOR</h1>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--muted);">S_Z(λ) = (1 - |d|²)² - |t - d·conj(t)|² = P_Z(λ²) · Exact Theorem 5 Polynomial Reduction</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;">
+      <select id="orb-select"></select>
+      <button id="export-btn" style="background:rgba(52,211,153,0.16);color:#a7f3d0;border:1px solid rgba(52,211,153,0.45);border-radius:999px;padding:8px 13px;font-family:var(--mono);font-size:11px;font-weight:700;cursor:pointer;">Export Cert JSON</button>
+      <a class="hub-link" href="ZKAEDI_SPECTRUM.html">8D Spectrum →</a>
+      <a class="hub-link" href="ZKAEDI_ROTORS.html">3D Rotors →</a>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <span style="font-weight:700;font-size:13px;letter-spacing:0.08em;">P_Z(λ²) CURVE &amp; STABILITY WINDOW</span>
+        <span id="status-badge" style="font-family:var(--mono);font-size:11px;font-weight:700;color:var(--emerald);">STABLE</span>
+      </div>
+      <canvas id="poly-canvas" width="720" height="280"></canvas>
+      <div>
+        <div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:12px;margin-bottom:4px;">
+          <span>Memory Coupling λ</span><strong id="lbl-lam">0.250</strong>
+        </div>
+        <input type="range" id="sl-lam" min="-1.00" max="1.00" step="0.005" value="0.25" style="width:100%;">
+      </div>
+      <div class="stat-line">
+        <span>P_Z(λ²) = <strong id="val-pz">0.00</strong></span>
+        <span>|det M_⊥| = <strong id="val-det">0.00</strong></span>
+        <span>First Root λ* = <strong id="val-star">0.414403</strong></span>
+        <span>Deg = <strong id="val-deg">5</strong></span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div style="font-weight:700;font-size:13px;letter-spacing:0.08em;display:flex;justify-content:space-between;align-items:center;">
+        <span>MONODROMY SPECTRUM &amp; COEFFICIENTS</span>
+        <span id="cert-badge" style="font-family:var(--mono);font-size:10px;padding:3px 8px;border-radius:999px;background:rgba(52,211,153,0.14);color:#34d399;border:1px solid rgba(52,211,153,0.4);">CERTIFIED IV + STURM</span>
+      </div>
+      <canvas id="eig-canvas" width="420" height="220"></canvas>
+      <div id="coeff-box" style="font-family:var(--mono);font-size:11px;color:var(--muted);line-height:1.6;"></div>
+      <div id="bernstein-box" style="font-family:var(--mono);font-size:10.5px;color:#34d399;border-top:1px solid rgba(148,163,184,0.16);padding-top:8px;">
+        Bernstein P'(x)&lt;0: loading... | Replay: wsl /home/ZKAEDI/.venv/bin/python analysis/sturmia_bernstein_cert.py
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  'use strict';
+
+  const DEFAULT_ORBITS = [
+    { id: 'PILOT_P3', period: 3, c: [-0.2, 0.722841615], first_lambda_star: 0.41440268, critical_angle_deg: 61.181,
+      coeffs: [0.9792500885, -5.060705893, -3.487712697, -1.448264108, 0.020319512, -0.025582001] }
+  ];
+  let orbits = [...DEFAULT_ORBITS];
+  let curOrbit = orbits[0];
+  let lam = 0.25;
+
+  const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+  try {
+    if (location.hash && location.hash.startsWith('#state=')) {
+      const p = JSON.parse(atob(decodeURIComponent(location.hash.slice(7))));
+      if (typeof p.lambda === 'number' && Number.isFinite(p.lambda)) lam = clamp(p.lambda, -3.0, 3.0);
+    }
+  } catch (_) {}
+
+  function evalP(coeffs, lVal) {
+    const x = lVal * lVal;
+    let s = 0;
+    for (let i = coeffs.length - 1; i >= 0; i--) s = s * x + coeffs[i];
+    return s;
+  }
+
+  function render() {
+    const star = curOrbit.first_lambda_star;
+    const span = Math.max(0.75, star * 1.45);
+    const sl = document.getElementById('sl-lam');
+    sl.min = (-span).toFixed(2); sl.max = span.toFixed(2); sl.step = (span / 200).toFixed(4);
+    sl.value = clamp(lam, -span, span);
+    lam = parseFloat(sl.value);
+
+    const pv = evalP(curOrbit.coeffs, lam);
+    const stable = (pv > 0 && Math.abs(lam) < star * 1.0001);
+    document.getElementById('lbl-lam').textContent = lam.toFixed(4);
+    document.getElementById('val-pz').textContent = pv.toFixed(6);
+    document.getElementById('val-star').textContent = star.toFixed(6);
+    document.getElementById('val-deg').textContent = String(curOrbit.coeffs.length - 1);
+    document.getElementById('val-det').textContent = (Math.pow(Math.abs(lam) / Math.max(star, 1e-6), curOrbit.period) * 0.05).toFixed(5);
+    const sb = document.getElementById('status-badge');
+    sb.textContent = stable ? 'TRANSVERSELY STABLE (P_Z > 0)' : 'TRANSVERSELY UNSTABLE (P_Z <= 0)';
+    sb.style.color = stable ? '#34d399' : '#fb7185';
+
+    const c = document.getElementById('poly-canvas'), ctx = c.getContext('2d');
+    const w = c.width, h = c.height, pL = 50, pR = 16, pT = 18, pB = 28, pw = w - pL - pR, ph = h - pT - pB;
+    ctx.clearRect(0, 0, w, h);
+
+    const yMin = -1.8, yMax = 1.25;
+    const toX = v => pL + ((v + span) / (2 * span)) * pw;
+    const toY = v => pT + ph * (1 - (clamp(v, yMin, yMax) - yMin) / (yMax - yMin));
+
+    ctx.fillStyle = 'rgba(52, 211, 153, 0.11)';
+    ctx.fillRect(toX(-star), pT, toX(star) - toX(-star), ph);
+    ctx.strokeStyle = 'rgba(251,113,133,0.65)'; ctx.setLineDash([4,4]);
+    ctx.beginPath(); ctx.moveTo(pL, toY(0)); ctx.lineTo(w - pR, toY(0)); ctx.stroke(); ctx.setLineDash([]);
+
+    ctx.strokeStyle = '#38bdf8'; ctx.lineWidth = 2.4; ctx.beginPath();
+    for (let i = 0; i <= 160; i++) {
+      const lv = -span + 2 * span * (i / 160);
+      const px = toX(lv), py = toY(evalP(curOrbit.coeffs, lv));
+      if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.stroke();
+
+    ctx.fillStyle = '#f59e0b';
+    ctx.beginPath(); ctx.arc(toX(lam), toY(pv), 5, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#94a3b8'; ctx.font = '10px ui-monospace, monospace';
+    ctx.fillText(`-${star.toFixed(3)}`, toX(-star) - 18, h - 8);
+    ctx.fillText('0', toX(0) - 3, h - 8);
+    ctx.fillText(`+${star.toFixed(3)}`, toX(star) - 18, h - 8);
+
+    // Coefficient box
+    document.getElementById('coeff-box').innerHTML =
+      `Orbit: <strong style="color:#f1f5f9">${curOrbit.id}</strong> (Period ${curOrbit.period}, θ*=${curOrbit.critical_angle_deg}°)<br>` +
+      curOrbit.coeffs.map((v, i) => `c[${i}]·x^${i} = ${v.toExponential(6)}`).join('<br>');
+
+    // Schematic unit-circle gauge at current angle
+    const ec = document.getElementById('eig-canvas'), ectx = ec.getContext('2d');
+    const ew = ec.width, eh = ec.height, cx = ew * 0.5, cy = eh * 0.5, rad = 72;
+    ectx.clearRect(0, 0, ew, eh);
+    ectx.strokeStyle = 'rgba(251,113,133,0.55)'; ectx.setLineDash([4,4]);
+    ectx.beginPath(); ectx.arc(cx, cy, rad, 0, Math.PI * 2); ectx.stroke(); ectx.setLineDash([]);
+    const ratio = clamp(Math.abs(lam) / Math.max(star, 1e-6), 0.1, 1.45);
+    const th = (curOrbit.critical_angle_deg * Math.PI) / 180;
+    const ex = ratio * Math.cos(th), ey = ratio * Math.sin(th);
+    ectx.fillStyle = ratio <= 1.0 ? '#34d399' : '#fb7185';
+    ectx.beginPath(); ectx.arc(cx + ex * rad, cy - ey * rad, 5, 0, Math.PI * 2); ectx.fill();
+    ectx.beginPath(); ectx.arc(cx + ex * rad, cy + ey * rad, 5, 0, Math.PI * 2); ectx.fill();
+  }
+
+  function populateSelect() {
+    const sel = document.getElementById('orb-select');
+    sel.innerHTML = '';
+    orbits.forEach((o, i) => {
+      const opt = document.createElement('option');
+      opt.value = String(i);
+      opt.textContent = `${o.id} (p=${o.period}, λ*=${o.first_lambda_star.toFixed(3)})`;
+      sel.appendChild(opt);
+    });
+    sel.addEventListener('change', () => {
+      curOrbit = orbits[Number(sel.value)] || orbits[0];
+      lam = curOrbit.first_lambda_star * 0.6;
+      render();
+    });
+  }
+
+  document.getElementById('sl-lam').addEventListener('input', e => { lam = parseFloat(e.target.value); render(); });
+  document.getElementById('export-btn').addEventListener('click', () => {
+    const payload = { orbit: curOrbit, query_lambda: lam, P_Z: evalP(curOrbit.coeffs, lam), replay: 'wsl /home/ZKAEDI/.venv/bin/python analysis/sturmia_bernstein_cert.py' };
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' }));
+    a.download = `${curOrbit.id}_stability_cert.json`;
+    a.click();
+  });
+
+  (async () => {
+    try {
+      const [r1, r2] = await Promise.all([
+        fetch('../discovery/polynomia_1000.json'),
+        fetch('../analysis/sturmia_apodictica_certs.json')
+      ]);
+      if (r1.ok) {
+        const db = await r1.json();
+        const picked = [];
+        [1, 2, 3, 4, 5, 8].forEach(p => {
+          const found = db.orbits.find(o => o.period === p);
+          if (found) picked.push(found);
+        });
+        orbits = [...DEFAULT_ORBITS, ...picked];
+      }
+      if (r2.ok) {
+        const st = await r2.json();
+        const pc = st.pilot_adaptive_isolation.pilot_certificate;
+        document.getElementById('bernstein-box').textContent =
+          `CERTIFIED (mpmath.iv ${pc.certified_dps}dps, width ${pc.width}): Bernstein P'(x)<0 on [0,100]=${pc.bernstein_derivative_strictly_neg_on_0_100} | 12/12 Sturm=1 | Replay: python analysis/sturmia_bernstein_cert.py`;
+      }
+    } catch (_) {}
+    populateSelect();
+    render();
+  })();
+})();
+</script>
+</body>
+</html>

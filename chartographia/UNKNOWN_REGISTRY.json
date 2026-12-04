@@ -1,0 +1,25 @@
+{
+  "registry_version": "3.0.0",
+  "generated_at": "2026-12-02T09:44:08Z",
+  "total_unknowns": 2,
+  "unknowns": [
+    {
+      "unknown_id": "unk_6601d0b09b",
+      "protocol": "rest/v1",
+      "endpoint": "/admin/secrets",
+      "category": "FORBIDDEN_BY_POLICY",
+      "reason": "Blocked by ATLANTIS forbidden_path_prefixes; behavior intentionally unknown",
+      "blocking_constraint": "ATLANTIS_DENIED_PATH",
+      "detected_at": "2026-12-02T09:44:08Z"
+    },
+    {
+      "unknown_id": "unk_7766fec5a8",
+      "protocol": "rest/v1",
+      "endpoint": "/v1/token-usage-only",
+      "category": "MONETARY_PRICING",
+      "reason": "Response provides token counts without verified USD rate card",
+      "blocking_constraint": "NO_RATE_CARD_OR_INVOICE",
+      "detected_at": "2026-12-02T09:44:08Z"
+    }
+  ]
+}

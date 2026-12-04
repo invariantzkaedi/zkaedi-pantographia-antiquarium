@@ -1,0 +1,35 @@
+name: ZKAEDI KYRIARCHIA v5.0.0 Verification
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  verify-matrix:
+    name: Zero-Import Ed25519 + RFC 6962 + 60-Mutation Audit (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run KYRIARCHIA Independent Verifier (60 Mutations)
+        shell: bash
+        run: |
+          if command -v sha256sum >/dev/null 2>&1; then
+            ANCHOR=$(sha256sum kyriarchia/SHA256SUMS | awk '{print $1}')
+          else
+            ANCHOR=$(shasum -a 256 kyriarchia/SHA256SUMS | awk '{print $1}')
+          fi
+          python kyriarchia/KYRIARCHIA_INDEPENDENT_VERIFIER.py \
+            --release-root kyriarchia \
+            --trust-policy kyriarchia/EXTERNAL_TRUST_POLICY.json \
+            --manifest-anchor "$ANCHOR" \
+            --run-mutations

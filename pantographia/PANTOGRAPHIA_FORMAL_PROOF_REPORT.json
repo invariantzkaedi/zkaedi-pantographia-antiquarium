@@ -1,0 +1,90 @@
+{
+  "all_invariants_proven": true,
+  "all_non_vacuity_controls_passed": true,
+  "generated_at": "2026-12-04T11:41:04.136687Z",
+  "invariants": [
+    {
+      "invariant_id": "INV-1_UNAUTHORIZED_DISPATCH",
+      "property": "No operation can be dispatched unless scheme, host, method, SSRF, and policy guards hold.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-2_BUDGET_CONSERVATION",
+      "property": "Over any 8-step reserve/commit/release trace, spent+reserved <= B_max, reqs <= R_max, and non-negativity hold.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-3_RECURSIVE_TERMINATION",
+      "property": "Under finite depth bound D_max=4 and visited-set guard, recursive discovery must terminate within D_max steps.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-4_EPISTEMIC_NON_PROMOTION",
+      "property": "HTTP 4xx/5xx responses or invalid envelopes (e.g. HTML mimic / truncated JSON) can never promote to >= E3.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-5_SAFE_SUBSTITUTION",
+      "property": "Endpoints with differing state-mutation semantics or incompatible auth cannot become auto-substitutable.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-6_AUTHENTICATED_TRUST",
+      "property": "Artifacts failing SHA-256 integrity, HMAC verification, or hash-chain linkage cannot enter Trusted state.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-7_PINNED_DESTINATION",
+      "property": "Network connections only proceed to the exact policy-validated pinned IP and never to a blocked/TOCTOU-swapped IP.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    },
+    {
+      "invariant_id": "INV-8_CROSS_PROCESS_BUDGET_DURABILITY",
+      "property": "Serialized cross-process WAL budget commits are monotonic and cannot exceed b_max.",
+      "solver_result": "unsat",
+      "status": "PROVEN_IN_FORMAL_MODEL"
+    }
+  ],
+  "negative_controls": [
+    {
+      "control_id": "NC-Z3-1_UNCONSTRAINED_BUDGET",
+      "property": "Removing the budget guard makes budget overrun satisfiable (proves INV-2 is non-vacuous).",
+      "solver_result": "sat",
+      "status": "NON_VACUOUS_COUNTEREXAMPLE_FOUND",
+      "witness": {
+        "b_lim": "100",
+        "est": "40",
+        "sp": "80"
+      }
+    },
+    {
+      "control_id": "NC-Z3-2_COSINE_ONLY_SUBSTITUTION",
+      "property": "Removing policy gate P(A,B) allows read-only vs mutating substitution when S(A,B) is high (proves INV-5 is non-vacuous).",
+      "solver_result": "sat",
+      "status": "NON_VACUOUS_COUNTEREXAMPLE_FOUND",
+      "witness": {
+        "ma": "False",
+        "mb": "True",
+        "sim_ok": "True",
+        "sub": "True"
+      }
+    }
+  ],
+  "schema": "zkaedi.pantographia.formal_proof_report.v4",
+  "scope_boundary": {
+    "formal_model_guarantees": [
+      "Bounded state-transition and boolean/integer algebraic properties of the 8 encoded Pantographia invariants hold universally within the Z3 model."
+    ],
+    "implementation_guarantees_separate": [
+      "Python runtime behavior depends on the actual implementation in foundation.py, crypto_aead.py, synapsis.py, and omnicatalog.py matching the modeled guards, verified separately via 1,000,000 Nemesis tests, 10 Boss Battles, and 28 AST mutations."
+    ]
+  },
+  "solver": "z3-5.4.1"
+}

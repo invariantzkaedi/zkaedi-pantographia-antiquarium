@@ -1,0 +1,12 @@
+/*
+!.gitignore
+!.gitattributes
+!.github
+!pantographia
+!chartographia
+!ZKAEDI_APEIRON_III_HYPERSTASIS
+!antiquarium
+**/__pycache__/
+**/*.pyc
+.pantographia_private_keys/
+.antiquarium_runtime/

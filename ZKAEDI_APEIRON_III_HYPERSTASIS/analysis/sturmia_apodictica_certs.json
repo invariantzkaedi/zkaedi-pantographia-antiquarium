@@ -1,0 +1,193 @@
+{
+  "campaign": "STURMIA_AND_APODICTICA",
+  "elapsed_seconds": 0.424,
+  "pilot_adaptive_isolation": {
+    "adaptive_stages": [
+      {
+        "dps": 60,
+        "krawczyk_ok": true,
+        "achieved_width": "5.605e-48",
+        "target_2e_50_certified": false,
+        "elapsed_sec": 0.0094
+      },
+      {
+        "dps": 90,
+        "krawczyk_ok": true,
+        "achieved_width": "1.095e-50",
+        "target_2e_50_certified": true,
+        "elapsed_sec": 0.0113
+      }
+    ],
+    "pilot_certificate": {
+      "certified_dps": 90,
+      "pos_lambda_bracket": [
+        "0.41440268332678175711802324926360856028986232476177854035",
+        "0.414402683326781757118023249263608560289862324761789488"
+      ],
+      "neg_lambda_bracket": [
+        "-0.414402683326781757118023249263608560289862324761789488",
+        "-0.41440268332678175711802324926360856028986232476177854035"
+      ],
+      "width": "1.095e-50",
+      "bernstein_derivative_strictly_neg_on_0_100": true,
+      "bernstein_deriv_subintervals": 1,
+      "bernstein_P_Z_strictly_pos_on_0_xlo": true,
+      "bernstein_pos_subintervals": 1,
+      "bernstein_P_Z_strictly_neg_on_xhi_100": true,
+      "bernstein_neg_subintervals": 1
+    }
+  },
+  "cached_sturm_corpus_12": [
+    {
+      "id": "P1-0005",
+      "period": 1,
+      "degree_x": 1,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 1.22954657,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 5.934729841099874e-67
+    },
+    {
+      "id": "P1-0016",
+      "period": 1,
+      "degree_x": 1,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 1.00145214,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 0.0
+    },
+    {
+      "id": "P2-0001",
+      "period": 2,
+      "degree_x": 3,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 1.77731005,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 3.317614838198961e-67
+    },
+    {
+      "id": "P2-0006",
+      "period": 2,
+      "degree_x": 3,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 1.54241371,
+      "resonance_class": "RES_1_4",
+      "residual_F_p": 6.117379498589974e-67
+    },
+    {
+      "id": "P3-0002",
+      "period": 3,
+      "degree_x": 5,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.47421279,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 8.651281053089066e-67
+    },
+    {
+      "id": "P3-0007",
+      "period": 3,
+      "degree_x": 5,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.4985817,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 1.0698986374055924e-66
+    },
+    {
+      "id": "P4-0004",
+      "period": 4,
+      "degree_x": 7,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.74805634,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 4.156959477428368e-66
+    },
+    {
+      "id": "P4-0015",
+      "period": 4,
+      "degree_x": 7,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.75523376,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 1.4836824602749686e-67
+    },
+    {
+      "id": "P5-0003",
+      "period": 5,
+      "degree_x": 9,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.45954574,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 5.042883684948614e-66
+    },
+    {
+      "id": "P5-0008",
+      "period": 5,
+      "degree_x": 9,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 0.49464342,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 2.45705162048519e-66
+    },
+    {
+      "id": "P8-0012",
+      "period": 8,
+      "degree_x": 15,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 10.84821671,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 7.646724373237468e-67
+    },
+    {
+      "id": "P8-0023",
+      "period": 8,
+      "degree_x": 15,
+      "sturm_roots_in_0_xdet": 1,
+      "first_lambda_star": 10.56308896,
+      "resonance_class": "GENERIC_NS",
+      "residual_F_p": 9.86851008937738e-66
+    }
+  ],
+  "all_12_sturm_unique": true,
+  "complete_8d_trapping_enclosures": [
+    {
+      "lambda": 0.0,
+      "p_min": 1.0,
+      "p_max": 4.0705,
+      "lyapunov_residual_norm2": 4.768e-16,
+      "rho_linear_bound": 0.86852233,
+      "nonlinear_jacobian_dev_M_J": 0.028207,
+      "rho_nonlinear_interval_bound": 0.92543144,
+      "certified_ellipsoid_radius_r_P": 0.001,
+      "certified_euclidean_radius_r_2": 0.000495650035,
+      "base_residual_p_norm": 2.822e-17,
+      "self_mapping_enclosure_certified": true
+    },
+    {
+      "lambda": 0.25,
+      "p_min": 1.0,
+      "p_max": 4.0705,
+      "lyapunov_residual_norm2": 9.187e-16,
+      "rho_linear_bound": 0.86852233,
+      "nonlinear_jacobian_dev_M_J": 0.033794,
+      "rho_nonlinear_interval_bound": 0.9367029,
+      "certified_ellipsoid_radius_r_P": 0.001,
+      "certified_euclidean_radius_r_2": 0.000495650035,
+      "base_residual_p_norm": 2.822e-17,
+      "self_mapping_enclosure_certified": true
+    },
+    {
+      "lambda": 0.35,
+      "p_min": 1.0,
+      "p_max": 4.2901,
+      "lyapunov_residual_norm2": 9.885e-16,
+      "rho_linear_bound": 0.87573279,
+      "nonlinear_jacobian_dev_M_J": 0.037257,
+      "rho_nonlinear_interval_bound": 0.95290125,
+      "certified_ellipsoid_radius_r_P": 0.001,
+      "certified_euclidean_radius_r_2": 0.000482796115,
+      "base_residual_p_norm": 2.897e-17,
+      "self_mapping_enclosure_certified": true
+    }
+  ],
+  "all_trapping_enclosures_certified": true
+}
