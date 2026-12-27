@@ -17,3 +17,11 @@
 !ZKAEDI_APEIRON_III_HYPERSTASIS/analysis/__pycache__/hyperstasis_polynomial.cpython-314.pyc
 .pantographia_private_keys/
 .antiquarium_runtime/
+.*_private_keys*/
+**/*private_keys*/
+**/*.key
+**/*.pem
+!**/ANTIQUARIUM_RELEASE_PUBKEY.pem
+!**/PANTOGRAPHIA_RELEASE_PUBKEY.pem
+.dev.vars
+.env

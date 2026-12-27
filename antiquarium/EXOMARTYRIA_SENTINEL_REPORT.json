@@ -7,11 +7,11 @@
     "schemas_tracked": 3482,
     "structural_sha256": "3466cc0b540cf068b6bf13da3f53be7f7267b890e5cf6f2bb3e3754b0159c524"
   },
-  "generated_at": "2026-12-04T14:31:09.445269Z",
+  "generated_at": "2026-12-04T23:59:12.272022Z",
   "osv_dependency_intelligence": [
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:808::2013",
+      "connected_peer_ip": "2607:f8b0:4023:807::79",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "urllib3",
@@ -28,7 +28,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:808::2013",
+      "connected_peer_ip": "2607:f8b0:4023:807::79",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "cryptography",
@@ -45,7 +45,7 @@
     },
     {
       "attribution": "Data via api.osv.dev (CC-BY 4.0)",
-      "connected_peer_ip": "2607:f8b0:4005:808::2013",
+      "connected_peer_ip": "2607:f8b0:4023:807::79",
       "ecosystem": "PyPI",
       "http_status": 200,
       "package": "fastapi",

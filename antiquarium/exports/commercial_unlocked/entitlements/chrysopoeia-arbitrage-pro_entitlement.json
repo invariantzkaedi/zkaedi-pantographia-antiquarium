@@ -22,12 +22,12 @@
         "CHRYSOPOEIA_ARBITRAGE_REPORT.json",
         "commercial_rights_catalog.json"
       ],
-      "issued_at": "2026-12-04T14:31:09.960882Z",
+      "issued_at": "2026-12-04T23:59:12.916192Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-E4B346166845",
+      "order_id": "SANDBOX-AF426CA64A67",
       "sku": "chrysopoeia-arbitrage-pro",
       "tier": "PROFESSIONAL"
     },
-    "signature_b64": "qCqU3ZzMsWDZM0fYG2XKmZ523GzY6hJ7BJMIV/P+97/8EGBjZn93MTzA/GrFGACqR61wkINqr8u1zrJLm28kBQ=="
+    "signature_b64": "lFxSdIi2l6ZdfGCXREAD7+7fwbMAdI2FPOFsqqovyzG1qcf9AKpNaJueKgr53AWYNoTSS0ust8h+npvkRvPzCw=="
   }
 }

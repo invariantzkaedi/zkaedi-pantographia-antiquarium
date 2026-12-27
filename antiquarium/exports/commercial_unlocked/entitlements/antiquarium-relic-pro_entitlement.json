@@ -24,12 +24,12 @@
         "cc0_museum_manifest.json",
         "LICENSE_PROVENANCE.json"
       ],
-      "issued_at": "2026-12-04T14:31:09.683940Z",
+      "issued_at": "2026-12-04T23:59:12.611444Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-A44B37F45D48",
+      "order_id": "SANDBOX-AC3534F3EE05",
       "sku": "antiquarium-relic-pro",
       "tier": "PROFESSIONAL"
     },
-    "signature_b64": "SX10el8p63ghDgqFg/3m6hwqAfq323vsKxOj4XUYgSO5WNQLlZ8fgCw6ieESNCRqNts71c/QQIW80Prc6j9DCw=="
+    "signature_b64": "kyyTa0+XZncHTK5n/vuv4IWmlV7M/j2LHcNsngbTn0JAaLPSvlwOUkvgSW81MKV4gbo+BPGtJqau0FC/vi3oCg=="
   }
 }

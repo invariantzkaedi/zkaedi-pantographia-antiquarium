@@ -24,12 +24,12 @@
         "LICENSE_PROVENANCE.json",
         "EXOMARTYRIA_SENTINEL_REPORT.json"
       ],
-      "issued_at": "2026-12-04T14:31:10.203475Z",
+      "issued_at": "2026-12-04T23:59:13.199272Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-73C7BB479DA6",
+      "order_id": "SANDBOX-92E3429158AA",
       "sku": "pantographia-sovereign-bundle",
       "tier": "COMMERCIAL"
     },
-    "signature_b64": "2kZBLot2+AKa4CJf+T8SnxbXR5zXpTRuUF1wniyQ2vwVQOdlZoWU5uFa0ZInxFekvJS64fcbdmZ2J27+wHB3AA=="
+    "signature_b64": "fXmVirXNmT6h2VLLk6JQv0AaWgKRvKDSBU+QrnIdsSzOfi/eDQrpxIIv59rY/GxHlAsviN19c0AJGWpOXbjODg=="
   }
 }

@@ -3,57 +3,57 @@
     {
       "authorized": true,
       "bundle_sha256": "3b016adb0038d1bd1095c757ba0f2ec001a365650af258af96138bb2b1864fc1",
-      "order_id": "SANDBOX-FB626D022C57",
+      "order_id": "SANDBOX-F0246FB80DC9",
       "sku": "antiquarium-free-starter",
       "tier": "FREE"
     },
     {
       "authorized": true,
       "bundle_sha256": "2e70af2a0ce9aa20bbc94604b8f8ef680c89f56592475de1fdc4839fe7d2db79",
-      "order_id": "SANDBOX-A44B37F45D48",
+      "order_id": "SANDBOX-AC3534F3EE05",
       "sku": "antiquarium-relic-pro",
       "tier": "PROFESSIONAL"
     },
     {
       "authorized": true,
       "bundle_sha256": "831fb1916468bfdcb38969acdc26d29453e982d74d0a2fecf4843ab38596e8e1",
-      "order_id": "SANDBOX-B187C5B9FB97",
+      "order_id": "SANDBOX-D72059D789EE",
       "sku": "antiquarium-commercial-studio",
       "tier": "COMMERCIAL"
     },
     {
       "authorized": true,
       "bundle_sha256": "550fef94915ddc77770c80ff8f1490e1268a6ff3074e50d44fcbfd2746a1829d",
-      "order_id": "SANDBOX-E4B346166845",
+      "order_id": "SANDBOX-AF426CA64A67",
       "sku": "chrysopoeia-arbitrage-pro",
       "tier": "PROFESSIONAL"
     },
     {
       "authorized": true,
       "bundle_sha256": "dca03bb795af51c61b20b42a6b56f6c383cc66332d23df66cc088313f2835855",
-      "order_id": "SANDBOX-6F9FC8790B81",
+      "order_id": "SANDBOX-A58E3EDF3ACA",
       "sku": "exomartyria-sentinel-pro",
       "tier": "PROFESSIONAL"
     },
     {
       "authorized": true,
       "bundle_sha256": "e359c9d9ae2ae8738e4ed8997095dde2892cc0eba851f235dcc1a71f0556d4c8",
-      "order_id": "SANDBOX-73C7BB479DA6",
+      "order_id": "SANDBOX-92E3429158AA",
       "sku": "pantographia-sovereign-bundle",
       "tier": "COMMERCIAL"
     }
   ],
   "file_hashes": {
-    "LICENSE_PROVENANCE.json": "3675ff81fdbfca28d58f08abd81bf377910a8adb59568dfa1e0b8c1b0cfa20ad",
+    "LICENSE_PROVENANCE.json": "db08afe28e0d4f7b9b9123311297bf67fb0252b4c711ca7d4e7bd0ab2260eb9b",
     "cc0_museum_manifest.json": "c15a9137f4e8f02c3dc5bd5f5915c39206a0e3f849b88fc064fe02bb2560a6a0",
-    "chrysopoeia_arbitrage.json": "65cae024ad0a5aee63c2b5b587b3819cd9e95f98a74ca54681f1edd9d79eb5c1",
-    "entitlements/antiquarium-commercial-studio_entitlement.json": "f84bc729e05148945d12be64deeb633396eafa504b329c79f4e4ca3cd9825478",
-    "entitlements/antiquarium-free-starter_entitlement.json": "0fb1aed99cee640a6c60175a7b242749ccccd4a7d77c274f3e46581ffa9f51d1",
-    "entitlements/antiquarium-relic-pro_entitlement.json": "746e276c383205e391387a55a518ed218e8dbe1468a6be341e3684cc6cf1837b",
-    "entitlements/chrysopoeia-arbitrage-pro_entitlement.json": "790040c2044357a943ded30f20386e083f72785f53d24989924e1339bb9d0710",
-    "entitlements/exomartyria-sentinel-pro_entitlement.json": "2cfe386e590c3e9e8058687d54375c3df1620154238f4fbdfdf3cc06e1855f6a",
-    "entitlements/pantographia-sovereign-bundle_entitlement.json": "05dbe064f11e15bd9a45b1b530d132d3aed7068d63d8a385df393f99c4e93fbc",
-    "exomartyria_sentinel.json": "5767794504870bdcb6ffe3018c6768fb9677ce7423f3f7dfa93c9daad9b026bd",
+    "chrysopoeia_arbitrage.json": "1da0b69a1756292a3f4d0bf5caa6114afdb15f33149292c74fe750a576b3a531",
+    "entitlements/antiquarium-commercial-studio_entitlement.json": "08d719764447d24aea33a70d6669434a3690ae090d3750c4dc7ab4bd51350bab",
+    "entitlements/antiquarium-free-starter_entitlement.json": "af08e9c21c2d7c3888c95ab8f0736c17166661529951e1887046e5b35338b15a",
+    "entitlements/antiquarium-relic-pro_entitlement.json": "fa98d99e5e652b5da1a22ae88dca512299db5bb5b83dd59e6b4a757e4368b9da",
+    "entitlements/chrysopoeia-arbitrage-pro_entitlement.json": "9ab9929c9316ac1d9b57eef387fcbc77871616ded9c42c3665cd73250d0b53b8",
+    "entitlements/exomartyria-sentinel-pro_entitlement.json": "da73b6110f577a35c59ddae7be6bb4aee1e3a849e694f16655f4668dc26d7789",
+    "entitlements/pantographia-sovereign-bundle_entitlement.json": "b582f58dbc932ff6a7a23ec700d8a00774e21cd70906ed6dd6fbcbd28fdf8903",
+    "exomartyria_sentinel.json": "cdac1f64a94d19e9ca95d28ba1fe64df89b427df9a2a70e4552d6a9ca850bec6",
     "relics/celestial_alexandria_331bce.svg": "005759a69b8b48b47d9b745ebdf96806a40ec96791f0b6f0b1e206de72c36128",
     "relics/celestial_antikythera_100bce.svg": "7089174985eb6ad92ba77b1d51bd1f33985aa6a42f7901a8b8a8fd9491f352c2",
     "relics/celestial_copernicus_1543ce.svg": "69f0d45aba2b78b373b3a6ffccd29b9612184805a81491cb9502998bd9990156",
@@ -63,7 +63,7 @@
     "relics/relic_metatron_lattice.svg": "36965b89551251bd428dabf51c54dc9898bcc7b3d2557c20f4fd8a0418b1ec13",
     "relics/relic_phyllotaxis_phi.svg": "07b3660be985c9872e419c66f4d165be1d98544de759d9a9f3aaffcd5c13ec2e"
   },
-  "generated_at": "2026-12-04T14:31:10.312091Z",
+  "generated_at": "2026-12-04T23:59:13.335900Z",
   "mode": "LOCAL_SANDBOX_UNLOCK_REALIZED_REVENUE_0",
   "schema": "zkaedi.antiquarium.commercial_unlock.v1",
   "unlocked_skus": 6

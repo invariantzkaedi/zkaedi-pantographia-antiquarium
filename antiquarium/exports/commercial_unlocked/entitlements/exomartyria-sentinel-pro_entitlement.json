@@ -22,12 +22,12 @@
         "EXOMARTYRIA_SENTINEL_REPORT.json",
         "ed25519_verification_receipt.json"
       ],
-      "issued_at": "2026-12-04T14:31:10.074183Z",
+      "issued_at": "2026-12-04T23:59:13.066340Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-6F9FC8790B81",
+      "order_id": "SANDBOX-A58E3EDF3ACA",
       "sku": "exomartyria-sentinel-pro",
       "tier": "PROFESSIONAL"
     },
-    "signature_b64": "p+CG/t1zQyed0y+1B+XqWIR5uHXNlNdWHGjzX3cu6ZflJHlHRe+JcmJjy9EPsuxq+maPjh0tavD+rnP0RPypCQ=="
+    "signature_b64": "al2ZnZG0ZH/3DLQAvES0RRuwn5iSlaSmSBVK7HMQpfS6AopmprBSIqQxuPSDULgfT7EdLwWlkD225CFgf4VeDg=="
   }
 }

@@ -22,12 +22,12 @@
         "relic_phyllotaxis_phi.svg",
         "LICENSE_PROVENANCE.json"
       ],
-      "issued_at": "2026-12-04T14:31:09.628995Z",
+      "issued_at": "2026-12-04T23:59:12.513204Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-FB626D022C57",
+      "order_id": "SANDBOX-F0246FB80DC9",
       "sku": "antiquarium-free-starter",
       "tier": "FREE"
     },
-    "signature_b64": "+FdeKHV9bARthwo3RXm1F6XUwSlP2EXD1bm5zLHExAAoTo9dcgnKmgQSm3Py4BHDEdtkeD4KoAM4AOWXhDf8DA=="
+    "signature_b64": "R8z0Uz7bLaDkO10ganYZ3nmrgU0I0AyCDnWP3iSnDC7MtMsL/j+j8X7gQDAAHCicCcUHDTmZW/parAgGEpiCBQ=="
   }
 }

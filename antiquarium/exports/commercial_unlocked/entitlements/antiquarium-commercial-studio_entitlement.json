@@ -26,12 +26,12 @@
         "exomartyria_sentinel.json",
         "LICENSE_PROVENANCE.json"
       ],
-      "issued_at": "2026-12-04T14:31:09.817979Z",
+      "issued_at": "2026-12-04T23:59:12.755590Z",
       "mode": "SANDBOX_MODE_NO_CHARGE",
-      "order_id": "SANDBOX-B187C5B9FB97",
+      "order_id": "SANDBOX-D72059D789EE",
       "sku": "antiquarium-commercial-studio",
       "tier": "COMMERCIAL"
     },
-    "signature_b64": "y7UiDbYmFOHsdu4XwOHudX2R3lyAdZ9Y9ACjQQzqzyCxmlYq8zBPsTUEL4QSZSDjRqQavCWtO05EYV3vHWtrCA=="
+    "signature_b64": "dmHNt+34ZQPb0y01qVs83as038pi3GH3TLYocXBTDl0fpankLsyZF7ovBW4yH9pKSMrhOv0BqD+cY9GtPFdLBA=="
   }
 }
